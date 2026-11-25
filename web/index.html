@@ -4,42 +4,59 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Price search</title>
-  <meta name="description" content="Search prices published by Armenian importers and producers, each linked to the seller's own page.">
+  <meta name="description" content="Search prices published by Armenian importers, producers and supermarkets, each linked to the seller's own page.">
+  <meta name="color-scheme" content="light dark">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600;700&family=Noto+Sans+Armenian:wght@400;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
+  <link rel="preload" href="data/products.json" as="fetch" crossorigin>
 </head>
 <body>
+  <a class="skip" href="#q" data-t="search"></a>
   <header class="top">
     <div class="wrap">
       <div class="brand-row">
         <a class="home" href="https://colombo-am.github.io/" data-t="home"></a>
-        <nav class="nav"><a href="suppliers.html" data-t="suppliersLink"></a>
-          <button type="button" class="lang" id="lang" aria-label="Switch language">EN</button></nav>
+        <nav class="nav" aria-label="Pages">
+          <a href="suppliers.html" data-t="suppliersLink"></a>
+          <button type="button" class="lang" id="lang" aria-label="Switch language / Փոխել լեզուն">EN</button>
+        </nav>
       </div>
       <h1 data-t="title"></h1>
       <p class="lead" data-t="lead"></p>
     </div>
   </header>
-  <main class="wrap">
-    <label class="search"><span class="sr" data-t="search"></span>
-      <input id="q" type="search" autocomplete="off" autofocus>
-    </label>
-    <div class="controls">
-      <div class="chips" id="sellers" role="group"></div>
-      <label class="sort"><span data-t="sortLabel"></span>
-        <select id="sort"><option value="unit"></option><option value="price"></option><option value="name"></option></select>
-      </label>
+  <div class="toolbar">
+    <div class="wrap">
+      <div class="search" role="search">
+        <label for="q" class="sr" data-t="search"></label>
+        <span class="search-icon" aria-hidden="true">⌕</span>
+        <input id="q" type="search" autocomplete="off" spellcheck="false" enterkeyhint="search">
+        <button type="button" id="clear" class="clear" hidden data-t="clear"></button>
+        <kbd class="hint" aria-hidden="true">/</kbd>
+      </div>
+      <div class="controls">
+        <div class="chips" id="kinds" role="group" aria-label="Seller type"></div>
+        <div class="selects">
+          <label class="select"><span class="sr" data-t="sellerLabel"></span><select id="seller"></select></label>
+          <label class="select"><span class="sr" data-t="sortLabel"></span>
+            <select id="sort"><option value="unit"></option><option value="price"></option><option value="name"></option></select>
+          </label>
+        </div>
+      </div>
     </div>
-    <p class="muted small" id="count"></p>
-    <ul class="results" id="results"></ul>
-    <p class="muted" id="error" hidden data-t="error"></p>
+  </div>
+  <main class="wrap" id="main">
+    <p class="count" id="count" aria-live="polite"></p>
+    <div id="status" class="status" aria-live="polite"></div>
+    <ol class="results" id="results"></ol>
+    <button type="button" class="more" id="more" hidden></button>
   </main>
   <footer class="wrap muted small">
     <p data-t="footer"></p>
     <p id="generated"></p>
   </footer>
-  <script type="module" src="app.js"></script>
+  <script type="module" src="js/app.js"></script>
 </body>
 </html>

@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Supplier contacts</title>
   <meta name="description" content="Armenian importers and producers that do not publish prices online, with their contact pages, to ask for wholesale prices.">
+  <meta name="color-scheme" content="light dark">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600;700&family=Noto+Sans+Armenian:wght@400;600;700&display=swap" rel="stylesheet">
@@ -15,19 +16,28 @@
     <div class="wrap">
       <div class="brand-row">
         <a class="home" href="index.html" data-t="back"></a>
-        <button type="button" class="lang" id="lang" aria-label="Switch language">EN</button>
+        <button type="button" class="lang" id="lang" aria-label="Switch language / Փոխել լեզուն">EN</button>
       </div>
       <h1 data-t="title"></h1>
       <p class="lead" data-t="lead"></p>
     </div>
   </header>
+  <div class="toolbar">
+    <div class="wrap">
+      <div class="search" role="search">
+        <label for="q" class="sr" data-t="search"></label>
+        <span class="search-icon" aria-hidden="true">⌕</span>
+        <input id="q" type="search" autocomplete="off" spellcheck="false">
+      </div>
+      <div class="controls"><div class="chips" id="kinds" role="group" aria-label="Supplier type"></div></div>
+    </div>
+  </div>
   <main class="wrap">
-    <div class="chips" id="kinds" role="group"></div>
-    <p class="muted small" id="count"></p>
+    <p class="count" id="count" aria-live="polite"></p>
+    <div id="status" class="status"></div>
     <ul class="suppliers" id="list"></ul>
-    <p class="muted" id="error" hidden data-t="error"></p>
   </main>
   <footer class="wrap muted small"><p id="checked"></p></footer>
-  <script type="module" src="suppliers.js"></script>
+  <script type="module" src="js/suppliers.js"></script>
 </body>
 </html>
