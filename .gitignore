@@ -2,3 +2,5 @@ __pycache__/
 .pytest_cache/
 .venv/
 scraper/.cache_*/
+node_modules/
+web/js/

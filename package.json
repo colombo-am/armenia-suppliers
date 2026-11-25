@@ -1,0 +1,22 @@
+{
+  "name": "price-search",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "collect": "node scraper/collect.ts",
+    "test": "node --test \"scraper/tests/*.test.ts\" \"web/src/*.test.ts\"",
+    "typecheck": "tsc -p . && tsc -p web --noEmit",
+    "build": "tsc -p web",
+    "check": "npm run typecheck && npm test"
+  },
+  "dependencies": {
+    "entities": "9.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.3",
+    "typescript": "7.0.2"
+  }
+}
