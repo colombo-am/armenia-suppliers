@@ -25,3 +25,21 @@ def test_food_depot_reads_every_page(monkeypatch):
 
     monkeypatch.setattr(fetch, "request", fake)
     assert [i["id"] for i in C.food_depot()] == ["1", "2"] and len(pages) == 2
+
+
+def test_yerevan_city_reads_every_page_of_non_custom_categories(monkeypatch):
+    import json
+    calls = []
+
+    def fake(url, data=None, headers=None):
+        body = json.loads(data)
+        calls.append((url.rsplit("/api/", 1)[1], body.get("categoryId"), body.get("page")))
+        if url.endswith("GetParentCategories"):
+            return json.dumps({"success": True, "data": {"categories": [{"id": 9, "isCustom": True}, {"id": 22, "isCustom": False}]}})
+        return json.dumps({"success": True, "data": {"pageCount": 2, "list": [
+            {"id": body["page"], "name": f"Կաթ {body['page']} 1լ", "price": 500.0, "discountedPrice": 0}]}})
+
+    monkeypatch.setattr(fetch, "request", fake)
+    items = C.yerevan_city()
+    assert [i["id"] for i in items] == ["1", "2"] and {i["source"] for i in items} == {"yerevancity"}
+    assert ("Product/GetByCategory", 9, 1) not in calls

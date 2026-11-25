@@ -6,6 +6,8 @@ Sources (see SOURCES.md):
 - Narim (importer): the first page of every category and brand page linked from its home page.
 - SAS (supermarket, own imports and own brands only): the first page of its import and SAS-brand
   catalogue sections (robots.txt disallows paging).
+- Yerevan City (supermarket): every product of every top-level category, through its catalogue
+  service (200 per page).
 
 Writes ``data/products.json`` (by source, with ``fetched_at``) and ``web/data/products.json``, the
 flat list the search page loads. A source that fails keeps an ``error`` entry instead of products.
@@ -30,6 +32,8 @@ ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "data" / "products.json"
 WEB_OUT = ROOT / "web" / "data" / "products.json"
 FOOD_DEPOT_API = "https://api.fooddepot.am/api/products"
+YC_API = "https://apishopv2.yerevan-city.am/api"
+YC_PAGE_SIZE = 200
 # SAS import sections and SAS own-brand sections (from its sitemap-custom-catalog-sections.xml)
 SAS_SECTIONS = ["import", "importnoe", "importnoe_pivo", "importnyy_syr", "importnyy_konyak_brendi", "import_morozenoe",
                 "importseafood", "import_vino", "fruitsimport", "exclusiveassorti", "markal", "sas_home", "sas_sweet",
@@ -39,8 +43,10 @@ SELLERS = {
     "grandcandy": {"name": "Grand Candy", "kind": "producer", "site": "https://grandcandy.am"},
     "narim": {"name": "Narim", "kind": "importer", "site": "https://www.narim.am"},
     "sas": {"name": "SAS", "kind": "supermarket-import", "site": "https://www.sas.am"},
+    "yerevancity": {"name": "Yerevan City", "kind": "supermarket", "site": "https://yerevan-city.am"},
 }
 fetch.INTERVALS["api.fooddepot.am"] = 0.5
+fetch.INTERVALS["apishopv2.yerevan-city.am"] = 0.5
 
 
 def _get_or_empty(url: str) -> str:
@@ -86,7 +92,31 @@ def sas() -> list[dict]:
             for item in shops.parse_sas_section(_get_or_empty(f"{shops.SAS}/en/catalog/{slug}/"))]
 
 
-READERS: dict[str, Callable[[], list[dict]]] = {"fooddepot": food_depot, "grandcandy": grand_candy, "narim": narim, "sas": sas}
+def _yc_post(path: str, body: dict) -> dict:
+    """``data`` of one Yerevan City catalogue-service answer; raises Unreadable unless it succeeded."""
+    doc = json.loads(fetch.request(f"{YC_API}/{path}", data=json.dumps(body).encode(), headers={"Content-Type": "application/json"}))
+    if not doc.get("success"):
+        raise fetch.Unreadable(f"Yerevan City {path}")
+    return doc["data"]
+
+
+def yerevan_city() -> list[dict]:
+    """Every product of every Yerevan City top-level category (custom, seasonal collections skipped)."""
+    out = []
+    for category in _yc_post("Category/GetParentCategories", {})["categories"]:
+        if category.get("isCustom"):
+            continue
+        page, pages = 1, 1
+        while page <= pages:
+            data = _yc_post("Product/GetByCategory", {"categoryId": category["id"], "count": YC_PAGE_SIZE, "page": page})
+            pages = data.get("pageCount") or 0
+            out.extend({**i, "source": "yerevancity"} for i in shops.parse_yerevan_city_list(data.get("list") or []))
+            page += 1
+    return out
+
+
+READERS: dict[str, Callable[[], list[dict]]] = {"fooddepot": food_depot, "grandcandy": grand_candy, "narim": narim, "sas": sas,
+                                                 "yerevancity": yerevan_city}
 
 
 def _now() -> str:

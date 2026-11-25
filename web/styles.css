@@ -55,6 +55,7 @@ h1 { margin: 14px 0 0; font-size: 28px; letter-spacing: -0.01em; line-height: 1.
 .kind.grandcandy::before { background: var(--plum); }
 .kind.narim::before { background: var(--olive); }
 .kind.sas::before { background: var(--teal); }
+.kind.yerevancity::before { background: var(--basalt); }
 .suppliers { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
 .suppliers li { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
 .suppliers h2 { font-size: 17px; margin: 0 0 2px; }
