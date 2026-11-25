@@ -362,6 +362,323 @@
     "+374 93 063306"
    ],
    "emails": []
+  },
+  {
+   "name": {
+    "en": "Coca-Cola HBC Armenia",
+    "hy": "Կոկա-Կոլա Հելլենիկ Արմենիա"
+   },
+   "kind": "producer",
+   "sells": {
+    "hy": "Զովացուցիչ ըմպելիքներ, հյութեր",
+    "en": "Soft drinks, juices"
+   },
+   "site": "https://am.coca-colahellenic.com",
+   "contact": "https://am.coca-colahellenic.com/hy/contact-us",
+   "phones": [],
+   "emails": []
+  },
+  {
+   "name": {
+    "en": "Yerevan Chocolate Company",
+    "hy": "Երևանի շոկոլադի ընկերություն"
+   },
+   "kind": "producer",
+   "sells": {
+    "hy": "Շոկոլադ, հրուշակեղեն",
+    "en": "Chocolate, confectionery"
+   },
+   "site": "https://www.ycc.am/en",
+   "contact": "https://www.ycc.am/en/contact",
+   "phones": [
+    "+374 60 48 48 18"
+   ],
+   "emails": []
+  },
+  {
+   "name": {
+    "en": "Cafe Du Brazil",
+    "hy": "Կաֆե դյու Բրազիլ"
+   },
+   "kind": "producer",
+   "sells": {
+    "hy": "Սուրճ, նաև գնորդի սեփական պիտակով",
+    "en": "Coffee, also under the buyer's own label"
+   },
+   "site": "http://www.cafedubrazil.am",
+   "contact": "http://www.cafedubrazil.am/Home/Contact",
+   "phones": [],
+   "emails": []
+  },
+  {
+   "name": {
+    "en": "Mountea",
+    "hy": "Մաունթի"
+   },
+   "kind": "producer",
+   "sells": {
+    "hy": "Թեյ, բուսական թեյեր",
+    "en": "Tea, herbal teas"
+   },
+   "site": "https://mountea.am",
+   "contact": "https://mountea.am/#contact",
+   "phones": [
+    "+37496202060"
+   ],
+   "emails": [
+    "info@mountea.am"
+   ]
+  },
+  {
+   "name": {
+    "en": "Sovrano",
+    "hy": "Սովրանո"
+   },
+   "kind": "importer",
+   "sells": {
+    "hy": "Հրուշակեղեն, սուրճ, թեյ, ալկոհոլային խմիչքներ",
+    "en": "Confectionery, coffee, tea, alcoholic drinks"
+   },
+   "site": "https://www.sovrano.am",
+   "contact": "https://www.sovrano.am/contact-us/",
+   "phones": [
+    "+37460499901"
+   ],
+   "emails": [
+    "info@sovrano.am"
+   ]
+  },
+  {
+   "name": {
+    "en": "Andaco",
+    "hy": "Անդակո"
+   },
+   "kind": "importer",
+   "sells": {
+    "hy": "Ալկոհոլային խմիչքներ",
+    "en": "Alcoholic drinks"
+   },
+   "site": "https://andaco.am",
+   "contact": "https://andaco.am/#contact",
+   "phones": [
+    "+37410560046"
+   ],
+   "emails": []
+  },
+  {
+   "name": {
+    "en": "Azabu Trading",
+    "hy": "Ազաբու Թրեյդինգ"
+   },
+   "kind": "importer",
+   "sells": {
+    "hy": "Ալկոհոլային և զովացուցիչ ըմպելիքներ",
+    "en": "Spirits and soft drinks"
+   },
+   "site": "https://spirits.azabutrading.com",
+   "contact": "https://spirits.azabutrading.com/contact-us/",
+   "phones": [],
+   "emails": [
+    "info@azabuspirits.com"
+   ]
+  },
+  {
+   "name": {
+    "en": "Ocean Fish",
+    "hy": "Օուշն Ֆիշ"
+   },
+   "kind": "importer",
+   "sells": {
+    "hy": "Ձուկ և ծովամթերք (ներմուծում և վերամշակում)",
+    "en": "Fish and seafood (imports and processes)"
+   },
+   "site": "https://www.oceanfish.am",
+   "contact": "https://www.oceanfish.am/HY/ContactUs",
+   "phones": [
+    "+374 95 042222"
+   ],
+   "emails": []
+  },
+  {
+   "name": {
+    "en": "Novex Group",
+    "hy": "Նովեքս Գրուպ"
+   },
+   "kind": "importer",
+   "sells": {
+    "hy": "Կաթնամթերք և այլ փաթեթավորված սննդամթերք",
+    "en": "Dairy and other packaged food"
+   },
+   "site": "https://novexgroup.am",
+   "contact": "https://novexgroup.am/hy/contact",
+   "phones": [
+    "+37444203080"
+   ],
+   "emails": [
+    "info@novexgroup.am"
+   ]
+  },
+  {
+   "name": {
+    "en": "Marseral",
+    "hy": "Մարսերալ"
+   },
+   "kind": "importer",
+   "sells": {
+    "hy": "Շոկոլադ, սուրճ",
+    "en": "Chocolate, coffee"
+   },
+   "site": "https://marseral.am",
+   "contact": "https://marseral.am/contact-us/",
+   "phones": [],
+   "emails": [
+    "info@marseral.am"
+   ]
+  },
+  {
+   "name": {
+    "en": "Sangatrade",
+    "hy": "Սանգաթրեյդ"
+   },
+   "kind": "importer",
+   "sells": {
+    "hy": "Սուրճ, սրճեփ մեքենաներ",
+    "en": "Coffee, coffee machines"
+   },
+   "site": "https://sangatrade.com",
+   "contact": "https://sangatrade.com/contact/",
+   "phones": [
+    "+37494933099"
+   ],
+   "emails": [
+    "info@sangatrade.com"
+   ]
+  },
+  {
+   "name": {
+    "en": "KDV Armn",
+    "hy": "ՔԴՎ Արմն"
+   },
+   "kind": "importer",
+   "sells": {
+    "hy": "Հրուշակեղեն (KDV խումբ, կայքը խմբինն է)",
+    "en": "Confectionery (KDV group; site is the group's)"
+   },
+   "site": "https://kdv-group.com/ru",
+   "contact": "https://kdv-group.com/ru/contacts",
+   "phones": [],
+   "emails": []
+  },
+  {
+   "name": {
+    "en": "Esting",
+    "hy": "Էսթինգ"
+   },
+   "kind": "importer",
+   "sells": {
+    "hy": "Թեյ, կոսմետիկա",
+    "en": "Tea, cosmetics"
+   },
+   "site": "http://www.esting.am",
+   "contact": "http://www.esting.am/contacts.html",
+   "phones": [],
+   "emails": []
+  },
+  {
+   "name": {
+    "en": "VAS Group",
+    "hy": "ՎԱՍ Գրուպ"
+   },
+   "kind": "importer",
+   "sells": {
+    "hy": "Սննդամթերքի ներմուծում և բաշխում",
+    "en": "Food import and distribution"
+   },
+   "site": "https://www.vas.am",
+   "contact": "https://www.vas.am/contacts.html",
+   "phones": [],
+   "emails": []
+  },
+  {
+   "name": {
+    "en": "ARDIS",
+    "hy": "ԱՐԴԻՍ"
+   },
+   "kind": "importer",
+   "sells": {
+    "hy": "Սննդամթերք (կայքում մոտ 980 ապրանք, առանց գների)",
+    "en": "Food products (about 980 listed on its site, no prices)"
+   },
+   "site": "https://ardis.am",
+   "contact": "https://ardis.am/en/contacts",
+   "phones": [],
+   "emails": []
+  },
+  {
+   "name": {
+    "en": "SDM",
+    "hy": "ՍԴՄ"
+   },
+   "kind": "importer",
+   "sells": {
+    "hy": "Կենցաղային և հիգիենայի ապրանքներ (Tork)",
+    "en": "Household and hygiene supplies (Tork)"
+   },
+   "site": "https://www.sdm.am/hy",
+   "contact": "https://www.sdm.am/hy/contacts",
+   "phones": [
+    "+374 12 900 111"
+   ],
+   "emails": []
+  },
+  {
+   "name": {
+    "en": "Arva Prof",
+    "hy": "ԱրվաՊրոֆ"
+   },
+   "kind": "importer",
+   "sells": {
+    "hy": "Սանիտարական և հիգիենայի ապրանքներ",
+    "en": "Sanitary and hygiene products"
+   },
+   "site": "https://arvaprof.am",
+   "contact": "https://arvaprof.am/contact-us/",
+   "phones": [
+    "+374 11 777 555"
+   ],
+   "emails": [
+    "info@arvaprof.am"
+   ]
+  },
+  {
+   "name": {
+    "en": "Starke",
+    "hy": "Սթարկե"
+   },
+   "kind": "importer",
+   "sells": {
+    "hy": "Սափրվելու, հիգիենայի և տնային ապրանքներ",
+    "en": "Shaving, hygiene and household goods"
+   },
+   "site": "https://starke-asia.com/en",
+   "contact": "https://starke-asia.com/en/contact",
+   "phones": [],
+   "emails": []
+  },
+  {
+   "name": {
+    "en": "C & F Co",
+    "hy": "Սի ընդ Էֆ Քո"
+   },
+   "kind": "importer",
+   "sells": {
+    "hy": "Հիգիենայի ապրանքներ, կոսմետիկա",
+    "en": "Hygiene products, cosmetics"
+   },
+   "site": "https://www.cfcom.am",
+   "contact": null,
+   "phones": [],
+   "emails": []
   }
  ]
 }
