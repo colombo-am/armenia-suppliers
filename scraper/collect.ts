@@ -146,15 +146,29 @@ export async function collect(readers = READERS): Promise<Record<string, SourceR
   return result;
 }
 
-export type Row = [string, string, number, number | null, string | null, string, string | null];
+export type Row = [string, string, number, number | null, string | null, string, string | null, string | null];
 
-/** The search page's data: sellers and one flat, compact product list. */
+/** Longest start shared by every string (`""` for none). */
+export function commonPrefix(values: string[]): string {
+  if (!values.length) return "";
+  let prefix = values[0]!;
+  for (const v of values) while (!v.startsWith(prefix)) prefix = prefix.slice(0, -1);
+  return prefix;
+}
+
+/**
+ * The search page's data: sellers and one flat, compact product list. Image addresses are stored
+ * without their seller's shared start (`sellers[k].image_base`), which keeps the file small.
+ */
 export function forWeb(result: Record<string, SourceResult>) {
+  const bases = Object.fromEntries(Object.entries(result).map(([k, r]) =>
+    [k, commonPrefix(r.products.flatMap((p) => (p.image ? [p.image] : [])))]));
   const rows: Row[] = Object.entries(result).flatMap(([key, r]) => r.products.map((p): Row =>
-    [key, p.name, p.price, p.unit_price?.[0] ?? null, p.unit_price?.[1] ?? null, p.url, p.category ?? null]));
+    [key, p.name, p.price, p.unit_price?.[0] ?? null, p.unit_price?.[1] ?? null, p.url, p.category ?? null,
+      p.image ? p.image.slice(bases[key]!.length) : null]));
   const sellers = Object.fromEntries(Object.entries(SELLERS).filter(([k]) => k in result)
-    .map(([k, v]) => [k, { ...v, fetched_at: result[k]!.fetched_at, count: result[k]!.products.length }]));
-  return { fields: ["seller", "name", "price", "unit_price", "unit", "url", "category"], sellers, products: rows };
+    .map(([k, v]) => [k, { ...v, fetched_at: result[k]!.fetched_at, count: result[k]!.products.length, image_base: bases[k]! }]));
+  return { fields: ["seller", "name", "price", "unit_price", "unit", "url", "category", "image"], sellers, products: rows };
 }
 
 async function main(): Promise<number> {

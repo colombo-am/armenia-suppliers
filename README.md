@@ -10,18 +10,29 @@ Items are never merged by name: each result is one seller's listing, linked to i
 
 | Path | Role |
 |---|---|
-| `scraper/sources.py` | Parsers for Food Depot (product service), Grand Candy and Narim (listing pages) |
-| `scraper/shops.py` | SAS and Yerevan City parsers, pack size and unit price |
-| `scraper/collect.py` | Reads every source into `data/products.json` and `web/data/products.json` (`python3 scraper/collect.py`, ~15 min) |
-| `scraper/fetch.py` | Polite requests, per-host intervals, 429/5xx backoff, atomic JSON writes |
-| `scraper/tests/` | pytest on small hand-written samples of each source's markup |
-| `web/index.html` | Global search |
+| `scraper/sources.ts` | Parsers for Food Depot (product service), Grand Candy and Narim (listing pages) |
+| `scraper/shops.ts` | SAS and Yerevan City parsers, pack size and unit price |
+| `scraper/collect.ts` | Reads every source into `data/products.json` and `web/data/products.json` (`npm run collect`, ~15 min) |
+| `scraper/fetch.ts` | Polite requests, per-host intervals, 429/5xx backoff, atomic JSON writes |
+| `scraper/tests/` | `node:test` on small hand-written samples of each source's markup |
+| `web/index.html`, `web/src/` | Global search (TypeScript, compiled to `web/js/` by `npm run build`) |
 | `web/suppliers.html` | Importers and producers without public prices, with contact pages (`web/data/suppliers.json`, kept by hand) |
 
-View locally: `cd web && python3 -m http.server 8766`, then open http://localhost:8766
+Needs Node 24+.
 
 ```bash
-python3 -m pytest -q scraper/tests
+npm install
+npm run build        # web/src -> web/js
+npm run check        # typecheck + tests
+npm run collect      # refresh the data (~15 min)
 ```
+
+View locally with pm2 (see `ecosystem.config.cjs`):
+
+```bash
+pm2 start ecosystem.config.cjs --only price-search-web,price-search-build   # http://localhost:8766
+```
+
+or without pm2: `npm run build && cd web && python3 -m http.server 8766`.
 
 Code MIT (`LICENSE`), data CC BY 4.0 (`LICENSE-DATA.md`).

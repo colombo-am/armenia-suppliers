@@ -3,7 +3,7 @@
 export type Kind = "importer" | "producer" | "supermarket";
 export type Sort = "unit" | "price" | "name";
 
-export interface Seller { name: string; kind: string; site: string; fetched_at: string; count: number }
+export interface Seller { name: string; kind: string; site: string; fetched_at: string; count: number; image_base?: string }
 export interface Data { fields: string[]; sellers: Record<string, Seller>; products: unknown[][] }
 
 export interface Product {
@@ -14,6 +14,8 @@ export interface Product {
   unit: string | null;
   url: string;
   category: string | null;
+  /** Full address of the seller's product image, or null. */
+  image: string | null;
   kind: Kind;
   /** Normalised name, seller and category, matched against the query. */
   text: string;
@@ -38,8 +40,9 @@ export function load(data: Data): Product[] {
     const get = (f: string) => row[at[f]!] as never;
     const seller = data.sellers[get("seller") as string];
     const p = { seller: get("seller"), name: get("name"), price: get("price"), unit_price: get("unit_price"), unit: get("unit"),
-      url: get("url"), category: get("category") } as Omit<Product, "kind" | "text">;
-    return { ...p, kind: kindOf(seller?.kind ?? ""), text: normalize(`${p.name} ${seller?.name ?? ""} ${p.category ?? ""}`) };
+      url: get("url"), category: get("category") } as Omit<Product, "kind" | "text" | "image">;
+    const image = at.image === undefined ? null : (row[at.image] as string | null);
+    return { ...p, image: image == null ? null : (seller?.image_base ?? "") + image, kind: kindOf(seller?.kind ?? ""), text: normalize(`${p.name} ${seller?.name ?? ""} ${p.category ?? ""}`) };
   });
 }
 

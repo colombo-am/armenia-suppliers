@@ -78,7 +78,14 @@ h1 { margin: 12px 0 0; font-size: 1.625rem; letter-spacing: -0.01em; line-height
 
 .results { list-style: none; margin: 0; padding: 0; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
 .results:empty { display: none; }
-.result { display: grid; grid-template-columns: 1fr; gap: 2px 16px; padding: 12px 14px; border-bottom: 1px solid var(--line); }
+.result { display: grid; grid-template-columns: 64px minmax(0, 1fr); grid-template-areas: "thumb name" "thumb prices" "thumb meta";
+  gap: 2px 12px; padding: 12px 14px; border-bottom: 1px solid var(--line); align-items: start; }
+.result .name { grid-area: name; }
+.result .prices { grid-area: prices; }
+.result .meta { grid-area: meta; }
+.thumb { grid-area: thumb; display: block; width: 64px; height: 64px; border-radius: 8px; overflow: hidden;
+  background: #fff linear-gradient(135deg, var(--teal-wash), var(--bg)); border: 1px solid var(--line); }
+.thumb img { display: block; width: 100%; height: 100%; object-fit: contain; background: #fff; }
 .result:last-child { border-bottom: 0; }
 .result .name { font-weight: 600; text-decoration: none; color: var(--basalt); overflow-wrap: anywhere; }
 .result .name:hover { color: var(--teal); text-decoration: underline; }
@@ -88,10 +95,9 @@ h1 { margin: 12px 0 0; font-size: 1.625rem; letter-spacing: -0.01em; line-height
 .prices .pack { font-size: 0.8125rem; }
 .meta { display: flex; flex-wrap: wrap; gap: 2px 10px; font-size: 0.8125rem; }
 @media (min-width: 720px) {
-  .result { grid-template-columns: minmax(0, 1fr) 190px; grid-template-areas: "name prices" "meta prices"; align-items: center; }
-  .result .name { grid-area: name; }
-  .result .meta { grid-area: meta; }
-  .result .prices { grid-area: prices; flex-direction: column; align-items: flex-end; text-align: right; }
+  .result { grid-template-columns: 72px minmax(0, 1fr) 190px; grid-template-areas: "thumb name prices" "thumb meta prices"; align-items: center; }
+  .thumb { width: 72px; height: 72px; }
+  .result .prices { flex-direction: column; align-items: flex-end; text-align: right; }
 }
 mark { background: var(--mark); color: inherit; border-radius: 2px; padding: 0 1px; }
 .seller { font-weight: 600; }

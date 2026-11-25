@@ -3,13 +3,13 @@ import { test } from "node:test";
 import * as S from "./search.ts";
 
 const data: S.Data = {
-  fields: ["seller", "name", "price", "unit_price", "unit", "url", "category"],
+  fields: ["seller", "name", "price", "unit_price", "unit", "url", "category", "image"],
   sellers: {
-    narim: { name: "Narim", kind: "importer", site: "", fetched_at: "", count: 2 },
+    narim: { name: "Narim", kind: "importer", site: "", fetched_at: "", count: 2, image_base: "https://n.am/i/" },
     sas: { name: "SAS", kind: "supermarket-import", site: "", fetched_at: "", count: 1 },
   },
   products: [
-    ["narim", "Սուրճ «Lavazza» 250գ", 3000, 12000, "kg", "u1", null],
+    ["narim", "Սուրճ «Lavazza» 250գ", 3000, 12000, "kg", "u1", null, "1.jpg"],
     ["narim", "Frosch մաքրող միջոց 1լ", 1450, 1450, "l", "u2", "clean"],
     ["sas", "Սուրճ Jacobs 100գ", 900, 9000, "kg", "u3", "import"],
   ],
@@ -50,4 +50,9 @@ test("per-kg and per-litre prices sort before per-piece ones", () => {
     ["narim", "Սուրճ 1կգ", 9000, 9000, "kg", "c", null],
     ["narim", "Սուրճ առանց չափի", 100, null, null, "n", null]] });
   assert.deepEqual(S.search(rows, q({ q: "սուրճ" })).map((p) => p.url), ["c", "f", "n"]);
+});
+
+test("image addresses are rebuilt from the seller's base", () => {
+  assert.equal(all[0]!.image, "https://n.am/i/1.jpg");
+  assert.equal(all[1]!.image, null);
 });

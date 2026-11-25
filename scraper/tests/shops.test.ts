@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import { test } from "node:test";
 import * as S from "../shops.ts";
 
-const SAS_CARD = '<a class="product__cover-link" href="/en/catalog/moloko/592290/"></a> <img alt="x">'
+const SAS_CARD = '<a class="product__cover-link" href="/en/catalog/moloko/592290/"></a> <img class="v-image image product__image" src="/upload/Sh/x.webp" alt="x">'
   + '<div class="product__name hidden-sm">Milk &quot;Dili&quot; 750ml, richness: 3.2%</div>'
   + '<div class="price__new"> <span class="price__text">1\xa0090 <span class="price__currency">AMD</span></span>'
   + '</div> <span class="card__kg-price"> 1&nbsp;453 <span class="price__currency"> AMD/1l </span> </span>';
@@ -29,6 +29,7 @@ test("SAS section card", () => {
   assert.equal(item!.url, "https://www.sas.am/en/catalog/moloko/592290/");
   assert.equal(item!.barcode, null);
   assert.equal(item!.id, "592290");
+  assert.equal(item!.image, "https://www.sas.am/upload/Sh/x.webp");
 });
 
 test("SAS card without the shop's unit price falls back to pack size", () => {
@@ -61,7 +62,7 @@ test("Yerevan City internal code is not a barcode", () => {
 
 test("Yerevan City list uses discount and kg flag", () => {
   const items = S.parseYerevanCityList([
-    { id: 1, name: "Պանիր «Լոռի» կգ", price: 4000.0, discountedPrice: 3600.0, isKilogram: true, categoryName: "Cheese" },
+    { id: 1, name: "Պանիր «Լոռի» կգ", price: 4000.0, discountedPrice: 3600.0, isKilogram: true, categoryName: "Cheese", photo: "https://media.yerevan-city.am/1.png" },
     { id: 2, name: "Կաթ «Դիլի» 900մլ", price: 900.0, discountedPrice: 0, isKilogram: false },
     { id: 3, name: "", price: 5.0 }, { id: 4, name: "X", price: 0 }]);
   assert.deepEqual(items.map((i) => i.id), ["1", "2"]);
@@ -70,6 +71,8 @@ test("Yerevan City list uses discount and kg flag", () => {
   assert.deepEqual(items[0]!.unit_price, [3600, "kg"]);
   assert.deepEqual(items[1]!.unit_price, [1000, "l"]);
   assert.equal(items[1]!.url, "https://yerevan-city.am/shop/product-details/2");
+  assert.equal(items[0]!.image, "https://media.yerevan-city.am/1.png");
+  assert.equal(items[1]!.image, null);
 });
 
 test("pack size ignores weight tolerance and reads Armenian pieces", () => {
@@ -92,4 +95,10 @@ test("round matches Python: exact ties go to the even digit", () => {
     [-0.625, 2, -0.62], [889.956, 2, 889.96], [1453.3333, 2, 1453.33], [0.1 + 0.2, 2, 0.3]] as const) {
     assert.equal(S.round(x, d), want, `${x}`);
   }
+});
+
+test("SAS lazy card takes its image from the picture sources", () => {
+  const lazy = SAS_CARD.replace('<img class="v-image image product__image" src="/upload/Sh/x.webp" alt="x">',
+    '<v-picture addclass="product__image" loading="lazy" :sources="{&quot;small&quot;:&quot;\\/upload\\/Sh\\/y.webp&quot;,&quot;big&quot;:&quot;z&quot;}">');
+  assert.equal(S.parseSasSection(lazy)[0]!.image, "https://www.sas.am/upload/Sh/y.webp");
 });

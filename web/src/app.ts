@@ -63,11 +63,23 @@ function marked(name: string): DocumentFragment {
   return frag;
 }
 
+/** The seller's own product image, loaded lazily; a neutral tile when there is none or it fails. */
+function thumb(p: S.Product): HTMLElement {
+  const box = el("a", { className: "thumb", href: p.url, target: "_blank", rel: "noopener", tabIndex: -1, attrs: { "aria-hidden": "true" } });
+  if (p.image) {
+    const img = el("img", { src: p.image, alt: "", loading: "lazy", decoding: "async", width: 72, height: 72, referrerPolicy: "no-referrer" });
+    img.addEventListener("error", () => img.remove(), { once: true });
+    box.append(img);
+  }
+  return box;
+}
+
 function result(p: S.Product): HTMLLIElement {
   const t = TEXT[state.lang];
   const seller = state.data!.sellers[p.seller]!;
   const per = p.unit ? t.per[p.unit as keyof typeof t.per] ?? p.unit : "";
   return el("li", { className: "result" },
+    thumb(p),
     el("a", { className: "name", href: p.url, target: "_blank", rel: "noopener" }, marked(p.name)),
     el("div", { className: "prices" },
       p.unit_price != null

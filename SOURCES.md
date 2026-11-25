@@ -2,7 +2,8 @@
 
 Rule: a page is used only when robots.txt allows it; one request a second with the project user agent
 `colombo-am-research/0.1 (+https://github.com/colombo-am)`; no browser-like headers. Only facts are
-stored (name, pack size, price, unit price, barcode, link) — never images or descriptions.
+stored (name, pack size, price, unit price, barcode, link, and the address of the seller's own product
+image, which the page shows by linking to it; images are never copied) — never descriptions.
 
 | Shop | robots.txt | Prices without login | Barcode | Where the data is | Status |
 |---|---|---|---|---|---|

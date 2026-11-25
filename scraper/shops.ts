@@ -2,7 +2,8 @@
  * Parsers for Armenian supermarkets that publish prices on their own sites (see SOURCES.md).
  *
  * Only facts are kept per product: name, pack size, price, unit price, barcode when the shop shows one,
- * and the product page address. Images and descriptions are never stored.
+ * the product page address and the address of the shop's own product image (linked, never copied).
+ * Descriptions are never stored.
  *
  * - SAS (sas.am): a catalogue section page lists each product's name, price and the shop's own price
  *   per kg / l / piece. No barcode is shown.
@@ -25,6 +26,8 @@ export interface Item {
   category?: string | null;
   regular_price?: number;
   barcode?: string | null;
+  /** Address of the seller's own product image, shown by linking to it. */
+  image?: string | null;
   size: Amount | null;
   unit_price: Amount | null;
 }
@@ -34,6 +37,9 @@ const SAS_SPLIT = '<a class="product__cover-link" href="';
 const SAS_PATH = /^(\/en\/catalog\/[\p{L}\p{N}_-]+\/(\d+)\/)"/u;
 const SAS_NAME = /class="product__name[^"]*">([^<]+)<\/div>/u;
 const SAS_PRICE = /class="price__text">([\d\s]+)<span class="price__currency">AMD<\/span>/u;
+const SAS_IMAGE = /<img[^>]*class="[^"]*product__image[^"]*"[^>]*src="(\/[^"]+)"/u;
+/** Lazy cards keep the image in a `v-picture` element's `:sources` JSON (slashes escaped). */
+const SAS_LAZY_IMAGE = /<v-picture[^>]*:sources="\{"small":"((?:\\\/|[^"\\])+)"/u;
 const SAS_PER = /class="card__kg-price">\s*([\d\s.,]+?)\s*<span class="price__currency">\s*AMD\/1?\s*([\p{L}\p{N}_]+)\s*<\/span>/u;
 const LD = /<script type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/gu;
 const UNITS = "կգ|գր?|լ|մլ|kg|g|gr|l|ml|pcs|հատ|հտ";
@@ -97,8 +103,10 @@ export function parseSasSection(page: string): Item[] {
     const size = packSize(title);
     const amount = toNumber(price[1]!);
     const per = SAS_PER.exec(card);
+    const image = (SAS_IMAGE.exec(card) ?? SAS_LAZY_IMAGE.exec(card))?.[1]?.replaceAll("\\/", "/");
     out.push({
       shop: "sas", id: path[2]!, name: title, price: amount, url: SAS + path[1], barcode: null, size,
+      image: image ? SAS + image : null,
       unit_price: per ? [round(toNumber(per[1]!), 2), per[2]!.toLowerCase()] : unitPrice(amount, size),
     });
   }
@@ -115,6 +123,7 @@ export interface YerevanCityRaw {
   discountedPrice?: number | null;
   isKilogram?: boolean;
   categoryName?: string | null;
+  photo?: string | null;
 }
 
 /**
@@ -131,6 +140,7 @@ export function parseYerevanCityList(items: YerevanCityRaw[]): Item[] {
     out.push({
       shop: "yerevan-city", id: String(raw.id), name, price, regular_price: round(Number(regular), 2),
       category: raw.categoryName ?? null, url: `${YEREVAN_CITY}/shop/product-details/${raw.id}`, barcode: null,
+      image: raw.photo || null,
       size, unit_price: unitPrice(price, size),
     });
   }
