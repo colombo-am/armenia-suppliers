@@ -70,3 +70,10 @@ def test_yerevan_city_list_uses_discount_and_kg_flag():
     assert [i["id"] for i in items] == ["1", "2"]
     assert items[0]["price"] == 3600.0 and items[0]["regular_price"] == 4000.0 and items[0]["unit_price"] == (3600.0, "kg")
     assert items[1]["unit_price"] == (1000.0, "l") and items[1]["url"] == "https://yerevan-city.am/shop/product-details/2"
+
+
+def test_pack_size_ignores_weight_tolerance_and_reads_armenian_pieces():
+    assert S.pack_size("Հաց «Աշորա» Բորոդինսկի 500±10գր") == (0.5, "kg")
+    assert S.pack_size('Bread "Hrazdan" 430g±10g') == (0.43, "kg")
+    assert S.pack_size("Հաց «Արմել» թեփով 300±3%") is None
+    assert S.pack_size("Հավկիթ «Արզնի» #0-1 10հտ") == (10.0, "pcs")

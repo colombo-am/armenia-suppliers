@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="hy">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Staple prices</title>
+  <meta name="description" content="Cheapest price per kg or litre of everyday staples at Yerevan City and SAS, each linked to the shop's product page.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600;700&family=Noto+Sans+Armenian:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="top">
+    <div class="wrap">
+      <div class="brand-row">
+        <a class="home" href="https://colombo-am.github.io/" data-t="home"></a>
+        <button type="button" class="lang" id="lang" aria-label="Switch language">EN</button>
+      </div>
+      <h1 data-t="title"></h1>
+      <p class="lead" data-t="lead"></p>
+      <p class="note" data-t="note"></p>
+    </div>
+  </header>
+  <main class="wrap">
+    <p class="muted small" id="summary"></p>
+    <div class="table-wrap">
+      <table class="basket">
+        <thead><tr><th scope="col" data-t="item"></th><th scope="col">Yerevan City</th><th scope="col">SAS</th><th scope="col" data-t="diff"></th></tr></thead>
+        <tbody id="rows"></tbody>
+      </table>
+    </div>
+    <p class="muted" id="error" hidden data-t="error"></p>
+  </main>
+  <footer class="wrap muted small">
+    <p data-t="footer"></p>
+    <p id="generated"></p>
+  </footer>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

@@ -1,6 +1,6 @@
 {
  "yerevan-city": {
-  "fetched_at": "2026-11-25T07:33:38+00:00",
+  "fetched_at": "2026-11-25T07:37:55+00:00",
   "products": [
    {
     "shop": "yerevan-city",
@@ -1830,11 +1830,11 @@
     "url": "https://yerevan-city.am/shop/product-details/16780",
     "barcode": null,
     "size": [
-     0.01,
+     0.12,
      "kg"
     ],
     "unit_price": [
-     22000.0,
+     1833.33,
      "kg"
     ]
    },
@@ -1866,11 +1866,11 @@
     "url": "https://yerevan-city.am/shop/product-details/13646",
     "barcode": null,
     "size": [
-     0.01,
+     0.12,
      "kg"
     ],
     "unit_price": [
-     14500.0,
+     1208.33,
      "kg"
     ]
    },
@@ -1956,11 +1956,11 @@
     "url": "https://yerevan-city.am/shop/product-details/14353",
     "barcode": null,
     "size": [
-     0.01,
+     0.17,
      "kg"
     ],
     "unit_price": [
-     18000.0,
+     1058.82,
      "kg"
     ]
    },
@@ -2513,8 +2513,14 @@
     "category": "Exotic fruits",
     "url": "https://yerevan-city.am/shop/product-details/3232",
     "barcode": null,
-    "size": null,
-    "unit_price": null
+    "size": [
+     2.0,
+     "pcs"
+    ],
+    "unit_price": [
+     795.0,
+     "pcs"
+    ]
    },
    {
     "shop": "yerevan-city",
@@ -3942,11 +3948,11 @@
     "url": "https://yerevan-city.am/shop/product-details/4246",
     "barcode": null,
     "size": [
-     0.01,
+     0.18,
      "kg"
     ],
     "unit_price": [
-     34500.0,
+     1916.67,
      "kg"
     ]
    },
@@ -3959,8 +3965,14 @@
     "category": "French bread",
     "url": "https://yerevan-city.am/shop/product-details/7857",
     "barcode": null,
-    "size": null,
-    "unit_price": null
+    "size": [
+     1.0,
+     "pcs"
+    ],
+    "unit_price": [
+     280.0,
+     "pcs"
+    ]
    },
    {
     "shop": "yerevan-city",
@@ -3989,8 +4001,14 @@
     "category": "French bread",
     "url": "https://yerevan-city.am/shop/product-details/180829",
     "barcode": null,
-    "size": null,
-    "unit_price": null
+    "size": [
+     1.0,
+     "pcs"
+    ],
+    "unit_price": [
+     380.0,
+     "pcs"
+    ]
    },
    {
     "shop": "yerevan-city",
@@ -4001,8 +4019,14 @@
     "category": "French bread",
     "url": "https://yerevan-city.am/shop/product-details/180832",
     "barcode": null,
-    "size": null,
-    "unit_price": null
+    "size": [
+     1.0,
+     "pcs"
+    ],
+    "unit_price": [
+     580.0,
+     "pcs"
+    ]
    },
    {
     "shop": "yerevan-city",
@@ -4326,11 +4350,11 @@
     "url": "https://yerevan-city.am/shop/product-details/3072",
     "barcode": null,
     "size": [
-     0.01,
+     0.4,
      "kg"
     ],
     "unit_price": [
-     35000.0,
+     875.0,
      "kg"
     ]
    },
@@ -4344,11 +4368,11 @@
     "url": "https://yerevan-city.am/shop/product-details/2792",
     "barcode": null,
     "size": [
-     0.01,
+     0.32,
      "kg"
     ],
     "unit_price": [
-     35000.0,
+     1093.75,
      "kg"
     ]
    },
@@ -4398,11 +4422,11 @@
     "url": "https://yerevan-city.am/shop/product-details/47884",
     "barcode": null,
     "size": [
-     0.01,
+     0.3,
      "kg"
     ],
     "unit_price": [
-     16000.0,
+     533.33,
      "kg"
     ]
    },
@@ -4416,11 +4440,11 @@
     "url": "https://yerevan-city.am/shop/product-details/54951",
     "barcode": null,
     "size": [
-     0.015,
+     0.32,
      "kg"
     ],
     "unit_price": [
-     23333.33,
+     1093.75,
      "kg"
     ]
    },
@@ -4434,11 +4458,11 @@
     "url": "https://yerevan-city.am/shop/product-details/47883",
     "barcode": null,
     "size": [
-     0.01,
+     0.25,
      "kg"
     ],
     "unit_price": [
-     16000.0,
+     640.0,
      "kg"
     ]
    },
@@ -5448,11 +5472,11 @@
     "url": "https://yerevan-city.am/shop/product-details/17301",
     "barcode": null,
     "size": [
-     0.01,
+     0.22,
      "kg"
     ],
     "unit_price": [
-     34500.0,
+     1568.18,
      "kg"
     ]
    },
@@ -5466,11 +5490,11 @@
     "url": "https://yerevan-city.am/shop/product-details/13420",
     "barcode": null,
     "size": [
-     0.01,
+     0.4,
      "kg"
     ],
     "unit_price": [
-     33500.0,
+     837.5,
      "kg"
     ]
    },
@@ -5484,11 +5508,11 @@
     "url": "https://yerevan-city.am/shop/product-details/16936",
     "barcode": null,
     "size": [
-     0.01,
+     0.43,
      "kg"
     ],
     "unit_price": [
-     33500.0,
+     779.07,
      "kg"
     ]
    },
@@ -5502,11 +5526,11 @@
     "url": "https://yerevan-city.am/shop/product-details/9840",
     "barcode": null,
     "size": [
-     0.01,
+     0.4,
      "kg"
     ],
     "unit_price": [
-     33500.0,
+     837.5,
      "kg"
     ]
    },
@@ -13589,8 +13613,14 @@
     "category": "Cupcake, croissants, donuts",
     "url": "https://yerevan-city.am/shop/product-details/132090",
     "barcode": null,
-    "size": null,
-    "unit_price": null
+    "size": [
+     2.0,
+     "pcs"
+    ],
+    "unit_price": [
+     197.5,
+     "pcs"
+    ]
    },
    {
     "shop": "yerevan-city",
@@ -19055,8 +19085,14 @@
     "category": "Fresh chicken",
     "url": "https://yerevan-city.am/shop/product-details/99313",
     "barcode": null,
-    "size": null,
-    "unit_price": null
+    "size": [
+     3.0,
+     "pcs"
+    ],
+    "unit_price": [
+     996.67,
+     "pcs"
+    ]
    },
    {
     "shop": "yerevan-city",
@@ -19067,8 +19103,14 @@
     "category": "Fresh chicken",
     "url": "https://yerevan-city.am/shop/product-details/166103",
     "barcode": null,
-    "size": null,
-    "unit_price": null
+    "size": [
+     3.0,
+     "pcs"
+    ],
+    "unit_price": [
+     1050.0,
+     "pcs"
+    ]
    },
    {
     "shop": "yerevan-city",
@@ -19079,8 +19121,14 @@
     "category": "Fresh chicken",
     "url": "https://yerevan-city.am/shop/product-details/165810",
     "barcode": null,
-    "size": null,
-    "unit_price": null
+    "size": [
+     2.0,
+     "pcs"
+    ],
+    "unit_price": [
+     1190.0,
+     "pcs"
+    ]
    },
    {
     "shop": "yerevan-city",
@@ -19091,8 +19139,14 @@
     "category": "Fresh chicken",
     "url": "https://yerevan-city.am/shop/product-details/129549",
     "barcode": null,
-    "size": null,
-    "unit_price": null
+    "size": [
+     3.0,
+     "pcs"
+    ],
+    "unit_price": [
+     916.67,
+     "pcs"
+    ]
    },
    {
     "shop": "yerevan-city",
@@ -19103,8 +19157,14 @@
     "category": "Frozen chicken",
     "url": "https://yerevan-city.am/shop/product-details/197316",
     "barcode": null,
-    "size": null,
-    "unit_price": null
+    "size": [
+     3.0,
+     "pcs"
+    ],
+    "unit_price": [
+     963.33,
+     "pcs"
+    ]
    },
    {
     "shop": "yerevan-city",
@@ -19493,8 +19553,14 @@
     "category": "Tea set",
     "url": "https://yerevan-city.am/shop/product-details/17220",
     "barcode": null,
-    "size": null,
-    "unit_price": null
+    "size": [
+     18.0,
+     "pcs"
+    ],
+    "unit_price": [
+     532.78,
+     "pcs"
+    ]
    },
    {
     "shop": "yerevan-city",
@@ -21557,8 +21623,14 @@
     "category": "Tea bags",
     "url": "https://yerevan-city.am/shop/product-details/20675",
     "barcode": null,
-    "size": null,
-    "unit_price": null
+    "size": [
+     25.0,
+     "pcs"
+    ],
+    "unit_price": [
+     64.8,
+     "pcs"
+    ]
    },
    {
     "shop": "yerevan-city",
@@ -21911,8 +21983,14 @@
     "category": "Tea set",
     "url": "https://yerevan-city.am/shop/product-details/165149",
     "barcode": null,
-    "size": null,
-    "unit_price": null
+    "size": [
+     36.0,
+     "pcs"
+    ],
+    "unit_price": [
+     98.61,
+     "pcs"
+    ]
    },
    {
     "shop": "yerevan-city",
@@ -26165,8 +26243,14 @@
     "category": "Lavash",
     "url": "https://yerevan-city.am/shop/product-details/26369",
     "barcode": null,
-    "size": null,
-    "unit_price": null
+    "size": [
+     4.0,
+     "pcs"
+    ],
+    "unit_price": [
+     140.0,
+     "pcs"
+    ]
    },
    {
     "shop": "yerevan-city",
@@ -26178,11 +26262,11 @@
     "url": "https://yerevan-city.am/shop/product-details/2693",
     "barcode": null,
     "size": [
-     0.02,
+     0.29,
      "kg"
     ],
     "unit_price": [
-     24000.0,
+     1655.17,
      "kg"
     ]
    },
@@ -26718,11 +26802,11 @@
     "url": "https://yerevan-city.am/shop/product-details/75590",
     "barcode": null,
     "size": [
-     0.01,
+     0.5,
      "kg"
     ],
     "unit_price": [
-     57500.0,
+     1150.0,
      "kg"
     ]
    },
@@ -28152,11 +28236,11 @@
     "url": "https://yerevan-city.am/shop/product-details/16757",
     "barcode": null,
     "size": [
-     0.01,
+     0.4,
      "kg"
     ],
     "unit_price": [
-     56500.0,
+     1412.5,
      "kg"
     ]
    },
@@ -28170,11 +28254,11 @@
     "url": "https://yerevan-city.am/shop/product-details/98831",
     "barcode": null,
     "size": [
-     0.01,
+     0.5,
      "kg"
     ],
     "unit_price": [
-     59500.0,
+     1190.0,
      "kg"
     ]
    },
@@ -28205,8 +28289,14 @@
     "category": "Quail egg",
     "url": "https://yerevan-city.am/shop/product-details/155285",
     "barcode": null,
-    "size": null,
-    "unit_price": null
+    "size": [
+     20.0,
+     "pcs"
+    ],
+    "unit_price": [
+     34.5,
+     "pcs"
+    ]
    },
    {
     "shop": "yerevan-city",
@@ -28217,8 +28307,14 @@
     "category": "Quail egg",
     "url": "https://yerevan-city.am/shop/product-details/129715",
     "barcode": null,
-    "size": null,
-    "unit_price": null
+    "size": [
+     20.0,
+     "pcs"
+    ],
+    "unit_price": [
+     34.5,
+     "pcs"
+    ]
    },
    {
     "shop": "yerevan-city",
@@ -28229,8 +28325,14 @@
     "category": "Quail egg",
     "url": "https://yerevan-city.am/shop/product-details/48957",
     "barcode": null,
-    "size": null,
-    "unit_price": null
+    "size": [
+     20.0,
+     "pcs"
+    ],
+    "unit_price": [
+     31.0,
+     "pcs"
+    ]
    },
    {
     "shop": "yerevan-city",
@@ -28241,8 +28343,14 @@
     "category": "Quail egg",
     "url": "https://yerevan-city.am/shop/product-details/93633",
     "barcode": null,
-    "size": null,
-    "unit_price": null
+    "size": [
+     20.0,
+     "pcs"
+    ],
+    "unit_price": [
+     44.5,
+     "pcs"
+    ]
    },
    {
     "shop": "yerevan-city",
@@ -29766,11 +29874,11 @@
     "url": "https://yerevan-city.am/shop/product-details/165006",
     "barcode": null,
     "size": [
-     0.02,
+     0.53,
      "kg"
     ],
     "unit_price": [
-     28250.0,
+     1066.04,
      "kg"
     ]
    },
@@ -36161,8 +36269,14 @@
     "category": "Bread sandwich and sticks",
     "url": "https://yerevan-city.am/shop/product-details/12862",
     "barcode": null,
-    "size": null,
-    "unit_price": null
+    "size": [
+     50.0,
+     "pcs"
+    ],
+    "unit_price": [
+     14.3,
+     "pcs"
+    ]
    },
    {
     "shop": "yerevan-city",
@@ -37499,8 +37613,14 @@
     "category": "Industrial bread",
     "url": "https://yerevan-city.am/shop/product-details/25773",
     "barcode": null,
-    "size": null,
-    "unit_price": null
+    "size": [
+     1.0,
+     "pcs"
+    ],
+    "unit_price": [
+     265.0,
+     "pcs"
+    ]
    },
    {
     "shop": "yerevan-city",
@@ -40169,8 +40289,14 @@
     "category": "Baklava, dry cake and muffine",
     "url": "https://yerevan-city.am/shop/product-details/117150",
     "barcode": null,
-    "size": null,
-    "unit_price": null
+    "size": [
+     6.0,
+     "pcs"
+    ],
+    "unit_price": [
+     111.67,
+     "pcs"
+    ]
    },
    {
     "shop": "yerevan-city",
@@ -40895,8 +41021,14 @@
     "category": "Citrus fruit",
     "url": "https://yerevan-city.am/shop/product-details/134086",
     "barcode": null,
-    "size": null,
-    "unit_price": null
+    "size": [
+     3.0,
+     "pcs"
+    ],
+    "unit_price": [
+     263.33,
+     "pcs"
+    ]
    },
    {
     "shop": "yerevan-city",
@@ -46265,8 +46397,14 @@
     "category": "Tea set",
     "url": "https://yerevan-city.am/shop/product-details/18132",
     "barcode": null,
-    "size": null,
-    "unit_price": null
+    "size": [
+     120.0,
+     "pcs"
+    ],
+    "unit_price": [
+     46.58,
+     "pcs"
+    ]
    },
    {
     "shop": "yerevan-city",
@@ -47465,8 +47603,14 @@
     "category": "Eggs 10pcs",
     "url": "https://yerevan-city.am/shop/product-details/16223",
     "barcode": null,
-    "size": null,
-    "unit_price": null
+    "size": [
+     10.0,
+     "pcs"
+    ],
+    "unit_price": [
+     83.0,
+     "pcs"
+    ]
    },
    {
     "shop": "yerevan-city",
@@ -47477,8 +47621,14 @@
     "category": "Eggs 15pcs",
     "url": "https://yerevan-city.am/shop/product-details/16236",
     "barcode": null,
-    "size": null,
-    "unit_price": null
+    "size": [
+     15.0,
+     "pcs"
+    ],
+    "unit_price": [
+     83.33,
+     "pcs"
+    ]
    },
    {
     "shop": "yerevan-city",
@@ -47489,8 +47639,14 @@
     "category": "Eggs 6pcs",
     "url": "https://yerevan-city.am/shop/product-details/105482",
     "barcode": null,
-    "size": null,
-    "unit_price": null
+    "size": [
+     6.0,
+     "pcs"
+    ],
+    "unit_price": [
+     82.5,
+     "pcs"
+    ]
    },
    {
     "shop": "yerevan-city",
@@ -47501,8 +47657,14 @@
     "category": "Eggs 10pcs",
     "url": "https://yerevan-city.am/shop/product-details/15622",
     "barcode": null,
-    "size": null,
-    "unit_price": null
+    "size": [
+     10.0,
+     "pcs"
+    ],
+    "unit_price": [
+     88.0,
+     "pcs"
+    ]
    },
    {
     "shop": "yerevan-city",
@@ -47513,8 +47675,14 @@
     "category": "Eggs 15pcs",
     "url": "https://yerevan-city.am/shop/product-details/3231",
     "barcode": null,
-    "size": null,
-    "unit_price": null
+    "size": [
+     15.0,
+     "pcs"
+    ],
+    "unit_price": [
+     88.0,
+     "pcs"
+    ]
    },
    {
     "shop": "yerevan-city",
@@ -47525,8 +47693,14 @@
     "category": "Eggs 6pcs",
     "url": "https://yerevan-city.am/shop/product-details/16196",
     "barcode": null,
-    "size": null,
-    "unit_price": null
+    "size": [
+     6.0,
+     "pcs"
+    ],
+    "unit_price": [
+     88.33,
+     "pcs"
+    ]
    },
    {
     "shop": "yerevan-city",
@@ -47537,8 +47711,14 @@
     "category": "Eggs 10pcs",
     "url": "https://yerevan-city.am/shop/product-details/100794",
     "barcode": null,
-    "size": null,
-    "unit_price": null
+    "size": [
+     10.0,
+     "pcs"
+    ],
+    "unit_price": [
+     88.0,
+     "pcs"
+    ]
    },
    {
     "shop": "yerevan-city",
@@ -47549,8 +47729,14 @@
     "category": "Eggs 15pcs",
     "url": "https://yerevan-city.am/shop/product-details/100795",
     "barcode": null,
-    "size": null,
-    "unit_price": null
+    "size": [
+     15.0,
+     "pcs"
+    ],
+    "unit_price": [
+     88.0,
+     "pcs"
+    ]
    },
    {
     "shop": "yerevan-city",
@@ -47561,8 +47747,14 @@
     "category": "Eggs 6pcs",
     "url": "https://yerevan-city.am/shop/product-details/100792",
     "barcode": null,
-    "size": null,
-    "unit_price": null
+    "size": [
+     6.0,
+     "pcs"
+    ],
+    "unit_price": [
+     88.33,
+     "pcs"
+    ]
    },
    {
     "shop": "yerevan-city",
@@ -47573,8 +47765,14 @@
     "category": "Eggs 20pcs",
     "url": "https://yerevan-city.am/shop/product-details/106095",
     "barcode": null,
-    "size": null,
-    "unit_price": null
+    "size": [
+     20.0,
+     "pcs"
+    ],
+    "unit_price": [
+     84.75,
+     "pcs"
+    ]
    },
    {
     "shop": "yerevan-city",
@@ -47585,8 +47783,14 @@
     "category": "Eggs 30pcs",
     "url": "https://yerevan-city.am/shop/product-details/106096",
     "barcode": null,
-    "size": null,
-    "unit_price": null
+    "size": [
+     30.0,
+     "pcs"
+    ],
+    "unit_price": [
+     85.0,
+     "pcs"
+    ]
    },
    {
     "shop": "yerevan-city",
@@ -47597,8 +47801,14 @@
     "category": "Eggs 10pcs",
     "url": "https://yerevan-city.am/shop/product-details/84308",
     "barcode": null,
-    "size": null,
-    "unit_price": null
+    "size": [
+     10.0,
+     "pcs"
+    ],
+    "unit_price": [
+     135.0,
+     "pcs"
+    ]
    },
    {
     "shop": "yerevan-city",
@@ -47609,8 +47819,14 @@
     "category": "Eggs 10pcs",
     "url": "https://yerevan-city.am/shop/product-details/17993",
     "barcode": null,
-    "size": null,
-    "unit_price": null
+    "size": [
+     10.0,
+     "pcs"
+    ],
+    "unit_price": [
+     85.0,
+     "pcs"
+    ]
    },
    {
     "shop": "yerevan-city",
@@ -47621,8 +47837,14 @@
     "category": "Eggs 10pcs",
     "url": "https://yerevan-city.am/shop/product-details/9970",
     "barcode": null,
-    "size": null,
-    "unit_price": null
+    "size": [
+     10.0,
+     "pcs"
+    ],
+    "unit_price": [
+     85.0,
+     "pcs"
+    ]
    },
    {
     "shop": "yerevan-city",
@@ -47633,8 +47855,14 @@
     "category": "Eggs 15pcs",
     "url": "https://yerevan-city.am/shop/product-details/2368",
     "barcode": null,
-    "size": null,
-    "unit_price": null
+    "size": [
+     15.0,
+     "pcs"
+    ],
+    "unit_price": [
+     85.0,
+     "pcs"
+    ]
    },
    {
     "shop": "yerevan-city",
@@ -47645,8 +47873,14 @@
     "category": "Eggs 6pcs",
     "url": "https://yerevan-city.am/shop/product-details/8082",
     "barcode": null,
-    "size": null,
-    "unit_price": null
+    "size": [
+     6.0,
+     "pcs"
+    ],
+    "unit_price": [
+     85.0,
+     "pcs"
+    ]
    },
    {
     "shop": "yerevan-city",
@@ -47657,8 +47891,14 @@
     "category": "Eggs 10pcs",
     "url": "https://yerevan-city.am/shop/product-details/14140",
     "barcode": null,
-    "size": null,
-    "unit_price": null
+    "size": [
+     10.0,
+     "pcs"
+    ],
+    "unit_price": [
+     111.0,
+     "pcs"
+    ]
    },
    {
     "shop": "yerevan-city",
@@ -47669,8 +47909,14 @@
     "category": "Eggs 15pcs",
     "url": "https://yerevan-city.am/shop/product-details/14129",
     "barcode": null,
-    "size": null,
-    "unit_price": null
+    "size": [
+     15.0,
+     "pcs"
+    ],
+    "unit_price": [
+     111.33,
+     "pcs"
+    ]
    },
    {
     "shop": "yerevan-city",
@@ -47681,8 +47927,14 @@
     "category": "Eggs 6pcs",
     "url": "https://yerevan-city.am/shop/product-details/14183",
     "barcode": null,
-    "size": null,
-    "unit_price": null
+    "size": [
+     6.0,
+     "pcs"
+    ],
+    "unit_price": [
+     111.67,
+     "pcs"
+    ]
    },
    {
     "shop": "yerevan-city",
@@ -47693,8 +47945,14 @@
     "category": "Eggs 10pcs",
     "url": "https://yerevan-city.am/shop/product-details/52963",
     "barcode": null,
-    "size": null,
-    "unit_price": null
+    "size": [
+     10.0,
+     "pcs"
+    ],
+    "unit_price": [
+     159.5,
+     "pcs"
+    ]
    },
    {
     "shop": "yerevan-city",
@@ -47705,8 +47963,14 @@
     "category": "Eggs 30pcs",
     "url": "https://yerevan-city.am/shop/product-details/74097",
     "barcode": null,
-    "size": null,
-    "unit_price": null
+    "size": [
+     30.0,
+     "pcs"
+    ],
+    "unit_price": [
+     95.0,
+     "pcs"
+    ]
    },
    {
     "shop": "yerevan-city",
@@ -47717,8 +47981,14 @@
     "category": "Eggs 10pcs",
     "url": "https://yerevan-city.am/shop/product-details/52972",
     "barcode": null,
-    "size": null,
-    "unit_price": null
+    "size": [
+     10.0,
+     "pcs"
+    ],
+    "unit_price": [
+     179.5,
+     "pcs"
+    ]
    },
    {
     "shop": "yerevan-city",
@@ -47729,8 +47999,14 @@
     "category": "Eggs 10pcs",
     "url": "https://yerevan-city.am/shop/product-details/62689",
     "barcode": null,
-    "size": null,
-    "unit_price": null
+    "size": [
+     9.0,
+     "pcs"
+    ],
+    "unit_price": [
+     121.11,
+     "pcs"
+    ]
    },
    {
     "shop": "yerevan-city",
@@ -47741,8 +48017,14 @@
     "category": "Eggs 10pcs",
     "url": "https://yerevan-city.am/shop/product-details/67249",
     "barcode": null,
-    "size": null,
-    "unit_price": null
+    "size": [
+     10.0,
+     "pcs"
+    ],
+    "unit_price": [
+     96.0,
+     "pcs"
+    ]
    },
    {
     "shop": "yerevan-city",
@@ -47753,8 +48035,14 @@
     "category": "Eggs 15pcs",
     "url": "https://yerevan-city.am/shop/product-details/65706",
     "barcode": null,
-    "size": null,
-    "unit_price": null
+    "size": [
+     15.0,
+     "pcs"
+    ],
+    "unit_price": [
+     96.67,
+     "pcs"
+    ]
    },
    {
     "shop": "yerevan-city",
@@ -47765,8 +48053,14 @@
     "category": "Eggs 6pcs",
     "url": "https://yerevan-city.am/shop/product-details/65707",
     "barcode": null,
-    "size": null,
-    "unit_price": null
+    "size": [
+     6.0,
+     "pcs"
+    ],
+    "unit_price": [
+     96.67,
+     "pcs"
+    ]
    },
    {
     "shop": "yerevan-city",
@@ -47777,8 +48071,14 @@
     "category": "Eggs 10pcs",
     "url": "https://yerevan-city.am/shop/product-details/173054",
     "barcode": null,
-    "size": null,
-    "unit_price": null
+    "size": [
+     10.0,
+     "pcs"
+    ],
+    "unit_price": [
+     80.0,
+     "pcs"
+    ]
    },
    {
     "shop": "yerevan-city",
@@ -47789,8 +48089,14 @@
     "category": "Eggs 6pcs",
     "url": "https://yerevan-city.am/shop/product-details/173053",
     "barcode": null,
-    "size": null,
-    "unit_price": null
+    "size": [
+     6.0,
+     "pcs"
+    ],
+    "unit_price": [
+     80.0,
+     "pcs"
+    ]
    },
    {
     "shop": "yerevan-city",
@@ -47801,8 +48107,14 @@
     "category": "Eggs 10pcs",
     "url": "https://yerevan-city.am/shop/product-details/173052",
     "barcode": null,
-    "size": null,
-    "unit_price": null
+    "size": [
+     10.0,
+     "pcs"
+    ],
+    "unit_price": [
+     91.0,
+     "pcs"
+    ]
    },
    {
     "shop": "yerevan-city",
@@ -47813,8 +48125,14 @@
     "category": "Eggs 6pcs",
     "url": "https://yerevan-city.am/shop/product-details/173051",
     "barcode": null,
-    "size": null,
-    "unit_price": null
+    "size": [
+     6.0,
+     "pcs"
+    ],
+    "unit_price": [
+     90.0,
+     "pcs"
+    ]
    },
    {
     "shop": "yerevan-city",
@@ -47825,8 +48143,14 @@
     "category": "Eggs 10pcs",
     "url": "https://yerevan-city.am/shop/product-details/72223",
     "barcode": null,
-    "size": null,
-    "unit_price": null
+    "size": [
+     10.0,
+     "pcs"
+    ],
+    "unit_price": [
+     101.0,
+     "pcs"
+    ]
    },
    {
     "shop": "yerevan-city",
@@ -47837,8 +48161,14 @@
     "category": "Eggs 6pcs",
     "url": "https://yerevan-city.am/shop/product-details/72222",
     "barcode": null,
-    "size": null,
-    "unit_price": null
+    "size": [
+     6.0,
+     "pcs"
+    ],
+    "unit_price": [
+     101.67,
+     "pcs"
+    ]
    },
    {
     "shop": "yerevan-city",
@@ -47849,8 +48179,14 @@
     "category": "Eggs 20pcs",
     "url": "https://yerevan-city.am/shop/product-details/62684",
     "barcode": null,
-    "size": null,
-    "unit_price": null
+    "size": [
+     20.0,
+     "pcs"
+    ],
+    "unit_price": [
+     95.5,
+     "pcs"
+    ]
    },
    {
     "shop": "yerevan-city",
@@ -47861,8 +48197,14 @@
     "category": "Eggs 10pcs",
     "url": "https://yerevan-city.am/shop/product-details/52970",
     "barcode": null,
-    "size": null,
-    "unit_price": null
+    "size": [
+     10.0,
+     "pcs"
+    ],
+    "unit_price": [
+     169.5,
+     "pcs"
+    ]
    },
    {
     "shop": "yerevan-city",
@@ -47873,8 +48215,14 @@
     "category": "Eggs 10pcs",
     "url": "https://yerevan-city.am/shop/product-details/52968",
     "barcode": null,
-    "size": null,
-    "unit_price": null
+    "size": [
+     10.0,
+     "pcs"
+    ],
+    "unit_price": [
+     91.0,
+     "pcs"
+    ]
    },
    {
     "shop": "yerevan-city",
@@ -47885,8 +48233,14 @@
     "category": "Eggs 15pcs",
     "url": "https://yerevan-city.am/shop/product-details/83084",
     "barcode": null,
-    "size": null,
-    "unit_price": null
+    "size": [
+     15.0,
+     "pcs"
+    ],
+    "unit_price": [
+     91.33,
+     "pcs"
+    ]
    },
    {
     "shop": "yerevan-city",
@@ -47897,8 +48251,14 @@
     "category": "Eggs 6pcs",
     "url": "https://yerevan-city.am/shop/product-details/83081",
     "barcode": null,
-    "size": null,
-    "unit_price": null
+    "size": [
+     6.0,
+     "pcs"
+    ],
+    "unit_price": [
+     91.67,
+     "pcs"
+    ]
    },
    {
     "shop": "yerevan-city",
@@ -47909,8 +48269,14 @@
     "category": "Eggs 10pcs",
     "url": "https://yerevan-city.am/shop/product-details/6083",
     "barcode": null,
-    "size": null,
-    "unit_price": null
+    "size": [
+     10.0,
+     "pcs"
+    ],
+    "unit_price": [
+     79.5,
+     "pcs"
+    ]
    },
    {
     "shop": "yerevan-city",
@@ -47921,8 +48287,14 @@
     "category": "Eggs 15pcs",
     "url": "https://yerevan-city.am/shop/product-details/2741",
     "barcode": null,
-    "size": null,
-    "unit_price": null
+    "size": [
+     15.0,
+     "pcs"
+    ],
+    "unit_price": [
+     79.67,
+     "pcs"
+    ]
    },
    {
     "shop": "yerevan-city",
@@ -47933,8 +48305,14 @@
     "category": "Eggs 6pcs",
     "url": "https://yerevan-city.am/shop/product-details/11618",
     "barcode": null,
-    "size": null,
-    "unit_price": null
+    "size": [
+     6.0,
+     "pcs"
+    ],
+    "unit_price": [
+     80.0,
+     "pcs"
+    ]
    },
    {
     "shop": "yerevan-city",
@@ -47945,8 +48323,14 @@
     "category": "Eggs 10pcs",
     "url": "https://yerevan-city.am/shop/product-details/15387",
     "barcode": null,
-    "size": null,
-    "unit_price": null
+    "size": [
+     10.0,
+     "pcs"
+    ],
+    "unit_price": [
+     85.0,
+     "pcs"
+    ]
    },
    {
     "shop": "yerevan-city",
@@ -47957,8 +48341,14 @@
     "category": "Eggs 6pcs",
     "url": "https://yerevan-city.am/shop/product-details/5212",
     "barcode": null,
-    "size": null,
-    "unit_price": null
+    "size": [
+     6.0,
+     "pcs"
+    ],
+    "unit_price": [
+     85.0,
+     "pcs"
+    ]
    },
    {
     "shop": "yerevan-city",
@@ -47969,8 +48359,14 @@
     "category": "Eggs 10pcs",
     "url": "https://yerevan-city.am/shop/product-details/15240",
     "barcode": null,
-    "size": null,
-    "unit_price": null
+    "size": [
+     10.0,
+     "pcs"
+    ],
+    "unit_price": [
+     90.0,
+     "pcs"
+    ]
    },
    {
     "shop": "yerevan-city",
@@ -47981,8 +48377,14 @@
     "category": "Eggs 15pcs",
     "url": "https://yerevan-city.am/shop/product-details/6921",
     "barcode": null,
-    "size": null,
-    "unit_price": null
+    "size": [
+     15.0,
+     "pcs"
+    ],
+    "unit_price": [
+     90.0,
+     "pcs"
+    ]
    },
    {
     "shop": "yerevan-city",
@@ -47993,8 +48395,14 @@
     "category": "Eggs 6pcs",
     "url": "https://yerevan-city.am/shop/product-details/2066",
     "barcode": null,
-    "size": null,
-    "unit_price": null
+    "size": [
+     6.0,
+     "pcs"
+    ],
+    "unit_price": [
+     90.0,
+     "pcs"
+    ]
    },
    {
     "shop": "yerevan-city",
@@ -48005,8 +48413,14 @@
     "category": "Eggs 10pcs",
     "url": "https://yerevan-city.am/shop/product-details/166085",
     "barcode": null,
-    "size": null,
-    "unit_price": null
+    "size": [
+     10.0,
+     "pcs"
+    ],
+    "unit_price": [
+     94.5,
+     "pcs"
+    ]
    },
    {
     "shop": "yerevan-city",
@@ -48017,8 +48431,14 @@
     "category": "Eggs 15pcs",
     "url": "https://yerevan-city.am/shop/product-details/166086",
     "barcode": null,
-    "size": null,
-    "unit_price": null
+    "size": [
+     15.0,
+     "pcs"
+    ],
+    "unit_price": [
+     95.33,
+     "pcs"
+    ]
    },
    {
     "shop": "yerevan-city",
@@ -48029,8 +48449,14 @@
     "category": "Eggs 6pcs",
     "url": "https://yerevan-city.am/shop/product-details/166084",
     "barcode": null,
-    "size": null,
-    "unit_price": null
+    "size": [
+     6.0,
+     "pcs"
+    ],
+    "unit_price": [
+     95.0,
+     "pcs"
+    ]
    },
    {
     "shop": "yerevan-city",
@@ -48041,8 +48467,14 @@
     "category": "Eggs 10pcs",
     "url": "https://yerevan-city.am/shop/product-details/178240",
     "barcode": null,
-    "size": null,
-    "unit_price": null
+    "size": [
+     10.0,
+     "pcs"
+    ],
+    "unit_price": [
+     89.5,
+     "pcs"
+    ]
    },
    {
     "shop": "yerevan-city",
@@ -48053,8 +48485,14 @@
     "category": "Eggs 15pcs",
     "url": "https://yerevan-city.am/shop/product-details/178241",
     "barcode": null,
-    "size": null,
-    "unit_price": null
+    "size": [
+     15.0,
+     "pcs"
+    ],
+    "unit_price": [
+     90.0,
+     "pcs"
+    ]
    },
    {
     "shop": "yerevan-city",
@@ -48065,8 +48503,14 @@
     "category": "Eggs 6pcs",
     "url": "https://yerevan-city.am/shop/product-details/179532",
     "barcode": null,
-    "size": null,
-    "unit_price": null
+    "size": [
+     6.0,
+     "pcs"
+    ],
+    "unit_price": [
+     90.0,
+     "pcs"
+    ]
    },
    {
     "shop": "yerevan-city",
@@ -48077,8 +48521,14 @@
     "category": "Eggs 10pcs",
     "url": "https://yerevan-city.am/shop/product-details/54639",
     "barcode": null,
-    "size": null,
-    "unit_price": null
+    "size": [
+     10.0,
+     "pcs"
+    ],
+    "unit_price": [
+     90.0,
+     "pcs"
+    ]
    },
    {
     "shop": "yerevan-city",
@@ -48089,8 +48539,14 @@
     "category": "Eggs 15pcs",
     "url": "https://yerevan-city.am/shop/product-details/54640",
     "barcode": null,
-    "size": null,
-    "unit_price": null
+    "size": [
+     15.0,
+     "pcs"
+    ],
+    "unit_price": [
+     90.0,
+     "pcs"
+    ]
    },
    {
     "shop": "yerevan-city",
@@ -48101,8 +48557,14 @@
     "category": "Eggs 20pcs",
     "url": "https://yerevan-city.am/shop/product-details/165835",
     "barcode": null,
-    "size": null,
-    "unit_price": null
+    "size": [
+     20.0,
+     "pcs"
+    ],
+    "unit_price": [
+     90.0,
+     "pcs"
+    ]
    },
    {
     "shop": "yerevan-city",
@@ -48113,8 +48575,14 @@
     "category": "Eggs 6pcs",
     "url": "https://yerevan-city.am/shop/product-details/54641",
     "barcode": null,
-    "size": null,
-    "unit_price": null
+    "size": [
+     6.0,
+     "pcs"
+    ],
+    "unit_price": [
+     90.0,
+     "pcs"
+    ]
    },
    {
     "shop": "yerevan-city",
@@ -48125,8 +48593,14 @@
     "category": "Eggs 10pcs",
     "url": "https://yerevan-city.am/shop/product-details/165836",
     "barcode": null,
-    "size": null,
-    "unit_price": null
+    "size": [
+     10.0,
+     "pcs"
+    ],
+    "unit_price": [
+     95.0,
+     "pcs"
+    ]
    },
    {
     "shop": "yerevan-city",
@@ -48137,8 +48611,14 @@
     "category": "Eggs 6pcs",
     "url": "https://yerevan-city.am/shop/product-details/165837",
     "barcode": null,
-    "size": null,
-    "unit_price": null
+    "size": [
+     6.0,
+     "pcs"
+    ],
+    "unit_price": [
+     95.0,
+     "pcs"
+    ]
    },
    {
     "shop": "yerevan-city",
@@ -48149,8 +48629,14 @@
     "category": "Eggs 10pcs",
     "url": "https://yerevan-city.am/shop/product-details/4553",
     "barcode": null,
-    "size": null,
-    "unit_price": null
+    "size": [
+     10.0,
+     "pcs"
+    ],
+    "unit_price": [
+     99.5,
+     "pcs"
+    ]
    },
    {
     "shop": "yerevan-city",
@@ -48161,8 +48647,14 @@
     "category": "Eggs 6pcs",
     "url": "https://yerevan-city.am/shop/product-details/4546",
     "barcode": null,
-    "size": null,
-    "unit_price": null
+    "size": [
+     6.0,
+     "pcs"
+    ],
+    "unit_price": [
+     99.17,
+     "pcs"
+    ]
    },
    {
     "shop": "yerevan-city",
@@ -48173,8 +48665,14 @@
     "category": "Eggs 10pcs",
     "url": "https://yerevan-city.am/shop/product-details/22697",
     "barcode": null,
-    "size": null,
-    "unit_price": null
+    "size": [
+     10.0,
+     "pcs"
+    ],
+    "unit_price": [
+     130.0,
+     "pcs"
+    ]
    },
    {
     "shop": "yerevan-city",
@@ -48185,8 +48683,14 @@
     "category": "Eggs 10pcs",
     "url": "https://yerevan-city.am/shop/product-details/106086",
     "barcode": null,
-    "size": null,
-    "unit_price": null
+    "size": [
+     10.0,
+     "pcs"
+    ],
+    "unit_price": [
+     83.0,
+     "pcs"
+    ]
    },
    {
     "shop": "yerevan-city",
@@ -48197,8 +48701,14 @@
     "category": "Eggs 15pcs",
     "url": "https://yerevan-city.am/shop/product-details/106087",
     "barcode": null,
-    "size": null,
-    "unit_price": null
+    "size": [
+     15.0,
+     "pcs"
+    ],
+    "unit_price": [
+     83.33,
+     "pcs"
+    ]
    },
    {
     "shop": "yerevan-city",
@@ -48209,8 +48719,14 @@
     "category": "Eggs 20pcs",
     "url": "https://yerevan-city.am/shop/product-details/155726",
     "barcode": null,
-    "size": null,
-    "unit_price": null
+    "size": [
+     20.0,
+     "pcs"
+    ],
+    "unit_price": [
+     83.0,
+     "pcs"
+    ]
    },
    {
     "shop": "yerevan-city",
@@ -48221,8 +48737,14 @@
     "category": "Eggs 6pcs",
     "url": "https://yerevan-city.am/shop/product-details/106085",
     "barcode": null,
-    "size": null,
-    "unit_price": null
+    "size": [
+     6.0,
+     "pcs"
+    ],
+    "unit_price": [
+     82.5,
+     "pcs"
+    ]
    },
    {
     "shop": "yerevan-city",
@@ -48233,8 +48755,14 @@
     "category": "Eggs 10pcs",
     "url": "https://yerevan-city.am/shop/product-details/106089",
     "barcode": null,
-    "size": null,
-    "unit_price": null
+    "size": [
+     10.0,
+     "pcs"
+    ],
+    "unit_price": [
+     88.0,
+     "pcs"
+    ]
    },
    {
     "shop": "yerevan-city",
@@ -48245,8 +48773,14 @@
     "category": "Eggs 15pcs",
     "url": "https://yerevan-city.am/shop/product-details/106090",
     "barcode": null,
-    "size": null,
-    "unit_price": null
+    "size": [
+     15.0,
+     "pcs"
+    ],
+    "unit_price": [
+     88.0,
+     "pcs"
+    ]
    },
    {
     "shop": "yerevan-city",
@@ -48257,8 +48791,14 @@
     "category": "Eggs 6pcs",
     "url": "https://yerevan-city.am/shop/product-details/106088",
     "barcode": null,
-    "size": null,
-    "unit_price": null
+    "size": [
+     6.0,
+     "pcs"
+    ],
+    "unit_price": [
+     88.33,
+     "pcs"
+    ]
    },
    {
     "shop": "yerevan-city",
@@ -48269,8 +48809,14 @@
     "category": "Eggs 10pcs",
     "url": "https://yerevan-city.am/shop/product-details/195221",
     "barcode": null,
-    "size": null,
-    "unit_price": null
+    "size": [
+     10.0,
+     "pcs"
+    ],
+    "unit_price": [
+     214.0,
+     "pcs"
+    ]
    },
    {
     "shop": "yerevan-city",
@@ -48281,8 +48827,14 @@
     "category": "Eggs 6pcs",
     "url": "https://yerevan-city.am/shop/product-details/195222",
     "barcode": null,
-    "size": null,
-    "unit_price": null
+    "size": [
+     6.0,
+     "pcs"
+    ],
+    "unit_price": [
+     215.0,
+     "pcs"
+    ]
    },
    {
     "shop": "yerevan-city",
@@ -48293,8 +48845,14 @@
     "category": "Eggs 10pcs",
     "url": "https://yerevan-city.am/shop/product-details/13741",
     "barcode": null,
-    "size": null,
-    "unit_price": null
+    "size": [
+     10.0,
+     "pcs"
+    ],
+    "unit_price": [
+     264.0,
+     "pcs"
+    ]
    },
    {
     "shop": "yerevan-city",
@@ -48305,8 +48863,14 @@
     "category": "Eggs 6pcs",
     "url": "https://yerevan-city.am/shop/product-details/904",
     "barcode": null,
-    "size": null,
-    "unit_price": null
+    "size": [
+     6.0,
+     "pcs"
+    ],
+    "unit_price": [
+     265.0,
+     "pcs"
+    ]
    },
    {
     "shop": "yerevan-city",
@@ -48317,8 +48881,14 @@
     "category": "Eggs 10pcs",
     "url": "https://yerevan-city.am/shop/product-details/22757",
     "barcode": null,
-    "size": null,
-    "unit_price": null
+    "size": [
+     10.0,
+     "pcs"
+    ],
+    "unit_price": [
+     115.0,
+     "pcs"
+    ]
    },
    {
     "shop": "yerevan-city",
@@ -48329,8 +48899,14 @@
     "category": "Eggs 6pcs",
     "url": "https://yerevan-city.am/shop/product-details/22682",
     "barcode": null,
-    "size": null,
-    "unit_price": null
+    "size": [
+     6.0,
+     "pcs"
+    ],
+    "unit_price": [
+     115.0,
+     "pcs"
+    ]
    },
    {
     "shop": "yerevan-city",
@@ -48432,11 +49008,11 @@
     "url": "https://yerevan-city.am/shop/product-details/2714",
     "barcode": null,
     "size": [
-     0.01,
+     0.5,
      "kg"
     ],
     "unit_price": [
-     38000.0,
+     760.0,
      "kg"
     ]
    },
@@ -48450,11 +49026,11 @@
     "url": "https://yerevan-city.am/shop/product-details/18035",
     "barcode": null,
     "size": [
-     0.01,
+     0.42,
      "kg"
     ],
     "unit_price": [
-     29500.0,
+     702.38,
      "kg"
     ]
    },
@@ -48468,11 +49044,11 @@
     "url": "https://yerevan-city.am/shop/product-details/5404",
     "barcode": null,
     "size": [
-     0.01,
+     0.5,
      "kg"
     ],
     "unit_price": [
-     34500.0,
+     690.0,
      "kg"
     ]
    },
@@ -48498,11 +49074,11 @@
     "url": "https://yerevan-city.am/shop/product-details/13948",
     "barcode": null,
     "size": [
-     0.01,
+     0.36,
      "kg"
     ],
     "unit_price": [
-     22500.0,
+     625.0,
      "kg"
     ]
    },
@@ -48516,11 +49092,11 @@
     "url": "https://yerevan-city.am/shop/product-details/5552",
     "barcode": null,
     "size": [
-     0.01,
+     0.36,
      "kg"
     ],
     "unit_price": [
-     26000.0,
+     722.22,
      "kg"
     ]
    },
@@ -48570,11 +49146,11 @@
     "url": "https://yerevan-city.am/shop/product-details/4229",
     "barcode": null,
     "size": [
-     0.01,
+     0.18,
      "kg"
     ],
     "unit_price": [
-     33000.0,
+     1833.33,
      "kg"
     ]
    },
@@ -48588,11 +49164,11 @@
     "url": "https://yerevan-city.am/shop/product-details/4236",
     "barcode": null,
     "size": [
-     0.01,
+     0.4,
      "kg"
     ],
     "unit_price": [
-     33500.0,
+     837.5,
      "kg"
     ]
    },
@@ -48606,11 +49182,11 @@
     "url": "https://yerevan-city.am/shop/product-details/5730",
     "barcode": null,
     "size": [
-     0.01,
+     0.4,
      "kg"
     ],
     "unit_price": [
-     33500.0,
+     837.5,
      "kg"
     ]
    },
@@ -48624,11 +49200,11 @@
     "url": "https://yerevan-city.am/shop/product-details/11637",
     "barcode": null,
     "size": [
-     0.01,
+     0.35,
      "kg"
     ],
     "unit_price": [
-     33500.0,
+     957.14,
      "kg"
     ]
    },
@@ -48714,11 +49290,11 @@
     "url": "https://yerevan-city.am/shop/product-details/11827",
     "barcode": null,
     "size": [
-     0.01,
+     0.32,
      "kg"
     ],
     "unit_price": [
-     35000.0,
+     1093.75,
      "kg"
     ]
    },
@@ -48732,11 +49308,11 @@
     "url": "https://yerevan-city.am/shop/product-details/11848",
     "barcode": null,
     "size": [
-     0.015,
+     0.32,
      "kg"
     ],
     "unit_price": [
-     22666.67,
+     1062.5,
      "kg"
     ]
    },
@@ -48750,11 +49326,11 @@
     "url": "https://yerevan-city.am/shop/product-details/4248",
     "barcode": null,
     "size": [
-     0.02,
+     0.43,
      "kg"
     ],
     "unit_price": [
-     17500.0,
+     813.95,
      "kg"
     ]
    },
@@ -48768,11 +49344,11 @@
     "url": "https://yerevan-city.am/shop/product-details/11841",
     "barcode": null,
     "size": [
-     0.01,
+     0.4,
      "kg"
     ],
     "unit_price": [
-     35000.0,
+     875.0,
      "kg"
     ]
    },
@@ -48786,11 +49362,11 @@
     "url": "https://yerevan-city.am/shop/product-details/11939",
     "barcode": null,
     "size": [
-     0.01,
+     0.3,
      "kg"
     ],
     "unit_price": [
-     35000.0,
+     1166.67,
      "kg"
     ]
    },
@@ -48803,8 +49379,14 @@
     "category": "Bread sandwich and sticks",
     "url": "https://yerevan-city.am/shop/product-details/13309",
     "barcode": null,
-    "size": null,
-    "unit_price": null
+    "size": [
+     10.0,
+     "pcs"
+    ],
+    "unit_price": [
+     35.0,
+     "pcs"
+    ]
    },
    {
     "shop": "yerevan-city",
@@ -48816,11 +49398,11 @@
     "url": "https://yerevan-city.am/shop/product-details/4908",
     "barcode": null,
     "size": [
-     0.02,
+     0.37,
      "kg"
     ],
     "unit_price": [
-     23750.0,
+     1283.78,
      "kg"
     ]
    },
@@ -48834,11 +49416,11 @@
     "url": "https://yerevan-city.am/shop/product-details/14838",
     "barcode": null,
     "size": [
-     0.02,
+     0.43,
      "kg"
     ],
     "unit_price": [
-     17500.0,
+     813.95,
      "kg"
     ]
    },
@@ -48852,11 +49434,11 @@
     "url": "https://yerevan-city.am/shop/product-details/11931",
     "barcode": null,
     "size": [
-     0.01,
+     0.2,
      "kg"
     ],
     "unit_price": [
-     28000.0,
+     1400.0,
      "kg"
     ]
    },
@@ -48870,11 +49452,11 @@
     "url": "https://yerevan-city.am/shop/product-details/11959",
     "barcode": null,
     "size": [
-     0.02,
+     0.45,
      "kg"
     ],
     "unit_price": [
-     31500.0,
+     1400.0,
      "kg"
     ]
    },
@@ -48887,8 +49469,14 @@
     "category": "Bread sandwich and sticks",
     "url": "https://yerevan-city.am/shop/product-details/13501",
     "barcode": null,
-    "size": null,
-    "unit_price": null
+    "size": [
+     6.0,
+     "pcs"
+    ],
+    "unit_price": [
+     46.67,
+     "pcs"
+    ]
    },
    {
     "shop": "yerevan-city",
@@ -48899,8 +49487,14 @@
     "category": "Bread sandwich and sticks",
     "url": "https://yerevan-city.am/shop/product-details/26392",
     "barcode": null,
-    "size": null,
-    "unit_price": null
+    "size": [
+     6.0,
+     "pcs"
+    ],
+    "unit_price": [
+     46.67,
+     "pcs"
+    ]
    },
    {
     "shop": "yerevan-city",
@@ -49092,11 +49686,11 @@
     "url": "https://yerevan-city.am/shop/product-details/12281",
     "barcode": null,
     "size": [
-     0.02,
+     0.35,
      "kg"
     ],
     "unit_price": [
-     24250.0,
+     1385.71,
      "kg"
     ]
    },
@@ -49110,11 +49704,11 @@
     "url": "https://yerevan-city.am/shop/product-details/74491",
     "barcode": null,
     "size": [
-     0.01,
+     0.4,
      "kg"
     ],
     "unit_price": [
-     48500.0,
+     1212.5,
      "kg"
     ]
    },
@@ -49128,11 +49722,11 @@
     "url": "https://yerevan-city.am/shop/product-details/180360",
     "barcode": null,
     "size": [
-     0.012,
+     0.4,
      "kg"
     ],
     "unit_price": [
-     60000.0,
+     1800.0,
      "kg"
     ]
    },
@@ -49146,11 +49740,11 @@
     "url": "https://yerevan-city.am/shop/product-details/74486",
     "barcode": null,
     "size": [
-     0.01,
+     0.5,
      "kg"
     ],
     "unit_price": [
-     48500.0,
+     970.0,
      "kg"
     ]
    },
@@ -49542,11 +50136,11 @@
     "url": "https://yerevan-city.am/shop/product-details/4937",
     "barcode": null,
     "size": [
-     0.01,
+     0.15,
      "kg"
     ],
     "unit_price": [
-     22000.0,
+     1466.67,
      "kg"
     ]
    },
@@ -49560,11 +50154,11 @@
     "url": "https://yerevan-city.am/shop/product-details/18508",
     "barcode": null,
     "size": [
-     0.01,
+     0.15,
      "kg"
     ],
     "unit_price": [
-     27000.0,
+     1800.0,
      "kg"
     ]
    },
@@ -49686,11 +50280,11 @@
     "url": "https://yerevan-city.am/shop/product-details/49783",
     "barcode": null,
     "size": [
-     0.01,
+     0.19,
      "kg"
     ],
     "unit_price": [
-     29000.0,
+     1526.32,
      "kg"
     ]
    },
@@ -49866,11 +50460,11 @@
     "url": "https://yerevan-city.am/shop/product-details/11838",
     "barcode": null,
     "size": [
-     0.01,
+     0.27,
      "kg"
     ],
     "unit_price": [
-     35000.0,
+     1296.3,
      "kg"
     ]
    },
@@ -49902,11 +50496,11 @@
     "url": "https://yerevan-city.am/shop/product-details/130663",
     "barcode": null,
     "size": [
-     0.01,
+     0.27,
      "kg"
     ],
     "unit_price": [
-     46000.0,
+     1703.7,
      "kg"
     ]
    },
@@ -49992,11 +50586,11 @@
     "url": "https://yerevan-city.am/shop/product-details/166321",
     "barcode": null,
     "size": [
-     0.005,
+     0.28,
      "kg"
     ],
     "unit_price": [
-     138000.0,
+     2464.29,
      "kg"
     ]
    },
@@ -50010,11 +50604,11 @@
     "url": "https://yerevan-city.am/shop/product-details/86886",
     "barcode": null,
     "size": [
-     0.005,
+     0.28,
      "kg"
     ],
     "unit_price": [
-     150000.0,
+     2678.57,
      "kg"
     ]
    },
@@ -50028,11 +50622,11 @@
     "url": "https://yerevan-city.am/shop/product-details/2573",
     "barcode": null,
     "size": [
-     0.01,
+     0.12,
      "kg"
     ],
     "unit_price": [
-     51000.0,
+     4250.0,
      "kg"
     ]
    },
@@ -50046,11 +50640,11 @@
     "url": "https://yerevan-city.am/shop/product-details/4969",
     "barcode": null,
     "size": [
-     0.01,
+     0.12,
      "kg"
     ],
     "unit_price": [
-     51000.0,
+     4250.0,
      "kg"
     ]
    },
@@ -50064,11 +50658,11 @@
     "url": "https://yerevan-city.am/shop/product-details/4945",
     "barcode": null,
     "size": [
-     0.01,
+     0.12,
      "kg"
     ],
     "unit_price": [
-     51000.0,
+     4250.0,
      "kg"
     ]
    },
@@ -50082,11 +50676,11 @@
     "url": "https://yerevan-city.am/shop/product-details/4961",
     "barcode": null,
     "size": [
-     0.01,
+     0.12,
      "kg"
     ],
     "unit_price": [
-     51000.0,
+     4250.0,
      "kg"
     ]
    },
@@ -50135,8 +50729,14 @@
     "category": "Dry cookies",
     "url": "https://yerevan-city.am/shop/product-details/26590",
     "barcode": null,
-    "size": null,
-    "unit_price": null
+    "size": [
+     18.0,
+     "pcs"
+    ],
+    "unit_price": [
+     62.5,
+     "pcs"
+    ]
    },
    {
     "shop": "yerevan-city",
@@ -50147,8 +50747,14 @@
     "category": "Dry cookies",
     "url": "https://yerevan-city.am/shop/product-details/26587",
     "barcode": null,
-    "size": null,
-    "unit_price": null
+    "size": [
+     18.0,
+     "pcs"
+    ],
+    "unit_price": [
+     41.67,
+     "pcs"
+    ]
    },
    {
     "shop": "yerevan-city",
@@ -62951,8 +63557,14 @@
     "category": "Other industrial pastry",
     "url": "https://yerevan-city.am/shop/product-details/54970",
     "barcode": null,
-    "size": null,
-    "unit_price": null
+    "size": [
+     7.0,
+     "pcs"
+    ],
+    "unit_price": [
+     255.71,
+     "pcs"
+    ]
    },
    {
     "shop": "yerevan-city",
@@ -64553,8 +65165,14 @@
     "category": "Exotic fruits",
     "url": "https://yerevan-city.am/shop/product-details/57316",
     "barcode": null,
-    "size": null,
-    "unit_price": null
+    "size": [
+     2.0,
+     "pcs"
+    ],
+    "unit_price": [
+     695.0,
+     "pcs"
+    ]
    },
    {
     "shop": "yerevan-city",
@@ -64698,11 +65316,11 @@
     "url": "https://yerevan-city.am/shop/product-details/12768",
     "barcode": null,
     "size": [
-     0.01,
+     0.5,
      "kg"
     ],
     "unit_price": [
-     42500.0,
+     850.0,
      "kg"
     ]
    },
@@ -75989,8 +76607,14 @@
     "category": "",
     "url": "https://yerevan-city.am/shop/product-details/11948",
     "barcode": null,
-    "size": null,
-    "unit_price": null
+    "size": [
+     10.0,
+     "pcs"
+    ],
+    "unit_price": [
+     54.0,
+     "pcs"
+    ]
    },
    {
     "shop": "yerevan-city",
@@ -76001,8 +76625,14 @@
     "category": "",
     "url": "https://yerevan-city.am/shop/product-details/178120",
     "barcode": null,
-    "size": null,
-    "unit_price": null
+    "size": [
+     10.0,
+     "pcs"
+    ],
+    "unit_price": [
+     99.0,
+     "pcs"
+    ]
    },
    {
     "shop": "yerevan-city",
@@ -89490,11 +90120,11 @@
     "url": "https://yerevan-city.am/shop/product-details/16787",
     "barcode": null,
     "size": [
-     0.01,
+     0.26,
      "kg"
     ],
     "unit_price": [
-     28000.0,
+     1076.92,
      "kg"
     ]
    },
@@ -89508,11 +90138,11 @@
     "url": "https://yerevan-city.am/shop/product-details/49788",
     "barcode": null,
     "size": [
-     0.01,
+     0.25,
      "kg"
     ],
     "unit_price": [
-     29000.0,
+     1160.0,
      "kg"
     ]
    },
@@ -89526,11 +90156,11 @@
     "url": "https://yerevan-city.am/shop/product-details/18336",
     "barcode": null,
     "size": [
-     0.01,
+     0.25,
      "kg"
     ],
     "unit_price": [
-     28000.0,
+     1120.0,
      "kg"
     ]
    },
@@ -89544,11 +90174,11 @@
     "url": "https://yerevan-city.am/shop/product-details/1274",
     "barcode": null,
     "size": [
-     0.01,
+     0.22,
      "kg"
     ],
     "unit_price": [
-     19000.0,
+     863.64,
      "kg"
     ]
    },
@@ -89616,11 +90246,11 @@
     "url": "https://yerevan-city.am/shop/product-details/2499",
     "barcode": null,
     "size": [
-     0.01,
+     0.3,
      "kg"
     ],
     "unit_price": [
-     32500.0,
+     1083.33,
      "kg"
     ]
    },
@@ -89634,11 +90264,11 @@
     "url": "https://yerevan-city.am/shop/product-details/704",
     "barcode": null,
     "size": [
-     0.01,
+     0.3,
      "kg"
     ],
     "unit_price": [
-     39000.0,
+     1300.0,
      "kg"
     ]
    },
@@ -108353,8 +108983,14 @@
     "category": "Confectionery",
     "url": "https://yerevan-city.am/shop/product-details/54659",
     "barcode": null,
-    "size": null,
-    "unit_price": null
+    "size": [
+     1.0,
+     "pcs"
+    ],
+    "unit_price": [
+     4450.0,
+     "pcs"
+    ]
    },
    {
     "shop": "yerevan-city",
@@ -109967,8 +110603,14 @@
     "category": "Exotic fruits",
     "url": "https://yerevan-city.am/shop/product-details/153544",
     "barcode": null,
-    "size": null,
-    "unit_price": null
+    "size": [
+     2.0,
+     "pcs"
+    ],
+    "unit_price": [
+     795.0,
+     "pcs"
+    ]
    },
    {
     "shop": "yerevan-city",
@@ -113880,11 +114522,11 @@
     "url": "https://yerevan-city.am/shop/product-details/165011",
     "barcode": null,
     "size": [
-     0.015,
+     0.3,
      "kg"
     ],
     "unit_price": [
-     30666.67,
+     1533.33,
      "kg"
     ]
    },
@@ -113898,12 +114540,12 @@
     "url": "https://yerevan-city.am/shop/product-details/153545",
     "barcode": null,
     "size": [
-     0.18,
-     "kg"
+     3.0,
+     "pcs"
     ],
     "unit_price": [
-     4944.44,
-     "kg"
+     296.67,
+     "pcs"
     ]
    },
    {
@@ -114689,8 +115331,14 @@
     "category": "Baklava, dry cake and muffine",
     "url": "https://yerevan-city.am/shop/product-details/8016",
     "barcode": null,
-    "size": null,
-    "unit_price": null
+    "size": [
+     1.0,
+     "pcs"
+    ],
+    "unit_price": [
+     840.0,
+     "pcs"
+    ]
    },
    {
     "shop": "yerevan-city",
@@ -114737,8 +115385,14 @@
     "category": "Baklava, dry cake and muffine",
     "url": "https://yerevan-city.am/shop/product-details/8002",
     "barcode": null,
-    "size": null,
-    "unit_price": null
+    "size": [
+     1.0,
+     "pcs"
+    ],
+    "unit_price": [
+     420.0,
+     "pcs"
+    ]
    },
    {
     "shop": "yerevan-city",
@@ -114786,11 +115440,11 @@
     "url": "https://yerevan-city.am/shop/product-details/100690",
     "barcode": null,
     "size": [
-     0.01,
+     0.1,
      "kg"
     ],
     "unit_price": [
-     33000.0,
+     3300.0,
      "kg"
     ]
    },
@@ -114804,11 +115458,11 @@
     "url": "https://yerevan-city.am/shop/product-details/52034",
     "barcode": null,
     "size": [
-     0.01,
+     0.1,
      "kg"
     ],
     "unit_price": [
-     33000.0,
+     3300.0,
      "kg"
     ]
    },
@@ -114911,8 +115565,14 @@
     "category": "Cupcake, croissants, donuts",
     "url": "https://yerevan-city.am/shop/product-details/25598",
     "barcode": null,
-    "size": null,
-    "unit_price": null
+    "size": [
+     1.0,
+     "pcs"
+    ],
+    "unit_price": [
+     175.0,
+     "pcs"
+    ]
    },
    {
     "shop": "yerevan-city",
@@ -114923,8 +115583,14 @@
     "category": "Cupcake, croissants, donuts",
     "url": "https://yerevan-city.am/shop/product-details/132091",
     "barcode": null,
-    "size": null,
-    "unit_price": null
+    "size": [
+     2.0,
+     "pcs"
+    ],
+    "unit_price": [
+     197.5,
+     "pcs"
+    ]
    },
    {
     "shop": "yerevan-city",
@@ -114935,8 +115601,14 @@
     "category": "Cupcake, croissants, donuts",
     "url": "https://yerevan-city.am/shop/product-details/132088",
     "barcode": null,
-    "size": null,
-    "unit_price": null
+    "size": [
+     2.0,
+     "pcs"
+    ],
+    "unit_price": [
+     197.5,
+     "pcs"
+    ]
    },
    {
     "shop": "yerevan-city",
@@ -116922,11 +117594,11 @@
     "url": "https://yerevan-city.am/shop/product-details/2084",
     "barcode": null,
     "size": [
-     0.02,
+     0.4,
      "kg"
     ],
     "unit_price": [
-     18750.0,
+     937.5,
      "kg"
     ]
    },
@@ -117221,7 +117893,7 @@
   ]
  },
  "sas": {
-  "fetched_at": "2026-11-25T07:34:03+00:00",
+  "fetched_at": "2026-11-25T07:38:18+00:00",
   "products": [
    {
     "shop": "sas",
@@ -117358,7 +118030,7 @@
     "url": "https://www.sas.am/en/catalog/chernyy_seryy/419980/",
     "barcode": null,
     "size": [
-     0.02,
+     0.41,
      "kg"
     ],
     "unit_price": [
@@ -117677,7 +118349,7 @@
     "url": "https://www.sas.am/en/catalog/belyy/8067/",
     "barcode": null,
     "size": [
-     0.01,
+     0.43,
      "kg"
     ],
     "unit_price": [
@@ -117725,7 +118397,7 @@
     "url": "https://www.sas.am/en/catalog/chernyy_seryy/756940/",
     "barcode": null,
     "size": [
-     0.02,
+     0.15,
      "kg"
     ],
     "unit_price": [
@@ -117831,7 +118503,7 @@
     "url": "https://www.sas.am/en/catalog/belyy/8083/",
     "barcode": null,
     "size": [
-     0.02,
+     0.5,
      "kg"
     ],
     "unit_price": [
@@ -119325,7 +119997,7 @@
     "url": "https://www.sas.am/en/catalog/belyy/636379/",
     "barcode": null,
     "size": [
-     0.02,
+     0.1,
      "kg"
     ],
     "unit_price": [
@@ -119409,7 +120081,7 @@
     "url": "https://www.sas.am/en/catalog/belyy/6259/",
     "barcode": null,
     "size": [
-     0.01,
+     0.055,
      "kg"
     ],
     "unit_price": [
@@ -122159,7 +122831,7 @@
     "url": "https://www.sas.am/en/catalog/belyy/286014/",
     "barcode": null,
     "size": [
-     0.02,
+     0.4,
      "kg"
     ],
     "unit_price": [
@@ -122223,7 +122895,7 @@
     "url": "https://www.sas.am/en/catalog/chernyy_seryy/195505/",
     "barcode": null,
     "size": [
-     0.02,
+     0.47,
      "kg"
     ],
     "unit_price": [
@@ -122320,7 +122992,7 @@
     "url": "https://www.sas.am/en/catalog/belyy/285995/",
     "barcode": null,
     "size": [
-     0.01,
+     0.12,
      "kg"
     ],
     "unit_price": [
@@ -122769,7 +123441,7 @@
     "url": "https://www.sas.am/en/catalog/belyy/462992/",
     "barcode": null,
     "size": [
-     0.02,
+     0.31,
      "kg"
     ],
     "unit_price": [
@@ -123022,7 +123694,7 @@
     "url": "https://www.sas.am/en/catalog/belyy/567471/",
     "barcode": null,
     "size": [
-     0.01,
+     0.22,
      "kg"
     ],
     "unit_price": [

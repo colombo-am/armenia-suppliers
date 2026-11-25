@@ -22,10 +22,12 @@ _SAS_NAME = re.compile(r'class="product__name[^"]*">([^<]+)</div>')
 _SAS_PRICE = re.compile(r'class="price__text">([\d\s\xa0]+)<span class="price__currency">AMD</span>')
 _SAS_PER = re.compile(r'class="card__kg-price">\s*([\d\s\xa0.,]+?)\s*<span class="price__currency">\s*AMD/1?\s*(\w+)\s*</span>')
 _LD = re.compile(r'<script type="application/ld\+json"[^>]*>(.*?)</script>', re.S)
-_SIZE = re.compile(r"(\d+(?:[.,]\d+)?)\s*(կգ|գր?|լ|մլ|kg|g|gr|l|ml|pcs|հատ)\b", re.I)
+_SIZE = re.compile(r"(\d+(?:[.,]\d+)?)\s*(կգ|գր?|լ|մլ|kg|g|gr|l|ml|pcs|հատ|հտ)(?![\w\u0561-\u0587])", re.I)
+_SHARED_UNIT = re.compile(r"(\d+(?:[.,]\d+)?)\s*±\s*\d+(?:[.,]\d+)?\s*(կգ|գր?|kg|g|gr)", re.I)
+_TOLERANCE = re.compile(r"\s*±\s*\d+(?:[.,]\d+)?\s*(?:%|կգ|գր?|kg|g|gr)?", re.I)
 _UNIT = {"կգ": ("kg", 1), "kg": ("kg", 1), "գ": ("kg", 0.001), "գր": ("kg", 0.001), "g": ("kg", 0.001),
          "gr": ("kg", 0.001), "լ": ("l", 1), "l": ("l", 1), "մլ": ("l", 0.001), "ml": ("l", 0.001),
-         "pcs": ("pcs", 1), "հատ": ("pcs", 1)}
+         "pcs": ("pcs", 1), "հատ": ("pcs", 1), "հտ": ("pcs", 1)}
 
 
 def _number(text: str) -> float:
@@ -35,9 +37,10 @@ def _number(text: str) -> float:
 def pack_size(name: str) -> tuple[float, str] | None:
     """Pack size in base units from a product name: ``("Milk 750ml")`` -> ``(0.75, "l")``; None if absent.
 
-    The last size in the name wins ("2 x 500ml" style multipacks are not multiplied and give 0.5 l).
+    The last size in the name wins ("2 x 500ml" style multipacks are not multiplied and give 0.5 l);
+    weight tolerances ("500±10գր") are ignored.
     """
-    found = _SIZE.findall(name)
+    found = _SIZE.findall(_TOLERANCE.sub("", _SHARED_UNIT.sub(r"\1\2", name)))
     if not found:
         return None
     amount, unit = found[-1]
