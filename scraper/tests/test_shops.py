@@ -60,3 +60,13 @@ def test_yerevan_city_without_usable_price(product):
 def test_yerevan_city_internal_code_is_not_a_barcode():
     page = ld({"@type": "Product", "name": "X", "sku": "12345", "offers": {"price": 5, "priceCurrency": "AMD"}})
     assert S.parse_yerevan_city_product(page, "u/1")["barcode"] is None
+
+
+def test_yerevan_city_list_uses_discount_and_kg_flag():
+    items = S.parse_yerevan_city_list([
+        {"id": 1, "name": "Պանիր «Լոռի» կգ", "price": 4000.0, "discountedPrice": 3600.0, "isKilogram": True, "categoryName": "Cheese"},
+        {"id": 2, "name": "Կաթ «Դիլի» 900մլ", "price": 900.0, "discountedPrice": 0, "isKilogram": False},
+        {"id": 3, "name": "", "price": 5.0}, {"id": 4, "name": "X", "price": 0}])
+    assert [i["id"] for i in items] == ["1", "2"]
+    assert items[0]["price"] == 3600.0 and items[0]["regular_price"] == 4000.0 and items[0]["unit_price"] == (3600.0, "kg")
+    assert items[1]["unit_price"] == (1000.0, "l") and items[1]["url"] == "https://yerevan-city.am/shop/product-details/2"

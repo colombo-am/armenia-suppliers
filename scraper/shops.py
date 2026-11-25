@@ -5,8 +5,9 @@ and the product page address. Images and descriptions are never stored.
 
 - SAS (sas.am): a catalogue section page lists each product's name, price and the shop's own price
   per kg / l / piece. No barcode is shown.
-- Yerevan City (yerevan-city.am): every product page embeds schema.org ``Product`` data whose ``sku``
-  is the EAN barcode.
+- Yerevan City (yerevan-city.am): its catalogue pages list products through the shop's own JSON
+  service (``api/Product/GetByCategory``): name, price, discounted price, sold-by-kg flag. Every
+  product page also embeds schema.org ``Product`` data whose ``sku`` is the EAN barcode.
 """
 from __future__ import annotations
 
@@ -64,6 +65,28 @@ def parse_sas_section(page: str) -> list[dict]:
         per = _SAS_PER.search(card)
         item["unit_price"] = (round(_number(per.group(1)), 2), per.group(2).lower()) if per else unit_price(item["price"], item["size"])
         out.append(item)
+    return out
+
+
+YEREVAN_CITY = "https://yerevan-city.am"
+
+
+def parse_yerevan_city_list(items: list[dict]) -> list[dict]:
+    """Products from one ``GetByCategory`` answer; the discounted price is the price when there is one.
+
+    Products sold by weight (``isKilogram``) are priced per kg.
+    """
+    out = []
+    for raw in items:
+        name, regular = (raw.get("name") or "").strip(), raw.get("price")
+        if not name or not regular:
+            continue
+        price = round(float(raw.get("discountedPrice") or regular), 2)
+        size = (1.0, "kg") if raw.get("isKilogram") else pack_size(name)
+        out.append({"shop": "yerevan-city", "id": str(raw["id"]), "name": name, "price": price,
+                    "regular_price": round(float(regular), 2), "category": raw.get("categoryName"),
+                    "url": f"{YEREVAN_CITY}/shop/product-details/{raw['id']}", "barcode": None,
+                    "size": size, "unit_price": unit_price(price, size)})
     return out
 
 
