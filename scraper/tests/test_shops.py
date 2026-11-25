@@ -77,3 +77,7 @@ def test_pack_size_ignores_weight_tolerance_and_reads_armenian_pieces():
     assert S.pack_size('Bread "Hrazdan" 430g±10g') == (0.43, "kg")
     assert S.pack_size("Հաց «Արմել» թեփով 300±3%") is None
     assert S.pack_size("Հավկիթ «Արզնի» #0-1 10հտ") == (10.0, "pcs")
+
+
+def test_pack_size_reads_the_armenian_full_stop_as_decimal_point():
+    assert S.pack_size("Լիկյոր “Noces Royales” 0․7 լ") == (0.7, "l")

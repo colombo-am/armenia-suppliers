@@ -6,8 +6,8 @@ stored (name, pack size, price, unit price, barcode, link) — never images or d
 
 | Shop | robots.txt | Prices without login | Barcode | Where the data is | Status |
 |---|---|---|---|---|---|
-| SAS (sas.am) | allows `/catalog/`; disallows `*/search/`, `/ajax/`, `*PAGEN*` (paging) | yes | no (internal "product code" only) | section pages list name, price and the shop's own price per kg/l/pcs (~25 per page, first page only because paging is disallowed) | collected: first page of 17 staple sections; terms (.docx) not read, owner chose to proceed |
-| Yerevan City (yerevan-city.am) | `Allow: /`, product sitemaps | yes | yes — schema.org `sku` is the EAN | each product page embeds schema.org Product data; category lists load from `apishopv2.yerevan-city.am` (robots there has no rules) | collected: staple categories through the catalogue service `api/Product/GetByCategory` (200 per page, 2 requests/s, approved 2026-11-25); product-page parser kept for barcodes |
+| SAS (sas.am) | allows `/catalog/`; disallows `*/search/`, `/ajax/`, `*PAGEN*` (paging) | yes | no (internal "product code" only) | section pages list name, price and the shop's own price per kg/l/pcs (~25 per page, first page only because paging is disallowed) | collected: own-import and own-brand sections only (see below); terms (.docx) not read, owner chose to proceed |
+| Yerevan City (yerevan-city.am) | `Allow: /`, product sitemaps | yes | yes — schema.org `sku` is the EAN | each product page embeds schema.org Product data; category lists load from `apishopv2.yerevan-city.am` (robots there has no rules) | catalogue service `api/Product/GetByCategory` read once (2026-11-25); no longer collected — retail is out of scope and imports can't be told apart |
 | Nor Zovq (zovq.am) | `www.zovq.am` disallows all; `zovq.am` has only content-signal comments | — | — | — | not used (conflicting robots) |
 | Carrefour Armenia | `www.carrefour.am` answers "Unknown Carrefour Host" | — | — | — | no own online shop found |
 
@@ -15,4 +15,19 @@ Terms: Yerevan City's terms (§6.3) reserve the shop's content, design, text and
 decision (2026-11-25): names and prices are stored for comparison only, never resold; images and
 descriptions are not stored.
 
-Importers and local manufacturers directory: not started; needs an official source (to be chosen).
+## Importers and producers (2026-11-25)
+
+Owner's direction: importers/distributors and local producers (direct prices); supermarkets only for
+goods they import themselves.
+
+| Seller | Kind | robots.txt | Where the data is | Status |
+|---|---|---|---|---|
+| Food Depot (fooddepot.am) | importer | `Disallow:` (empty) on site and `api.fooddepot.am` | public product service `api/products?limit=100&page=N` (name, price, url_key) | collected: all ~2,800 products, 2 requests/s |
+| Grand Candy (grandcandy.am) | producer | disallows /cart/, /login, /assets/, /compare/; categories allowed | category pages (with `?page=N&category_id=` paging) list name, pack size, price | collected: all categories in its sitemap |
+| Narim (narim.am) | importer | `Disallow: /*?`, /catalog/, /checkout/ | category and brand pages list name and price; paging uses `?p=`, so first page only | collected: first page of each category/brand linked from the home page |
+| SAS (sas.am) | supermarket, own imports | as above | import sections (`import*`) and own-brand sections (`sas_*`, `SASProduct`, `exclusiveassorti`, `markal`…) from its sitemap | collected: first page of 19 sections |
+| Yerevan City | supermarket | as above | no country of origin or "own import" marker in its public data (country filter ignored by the product service) | not collected until its own-import brands are known |
+
+Not usable: list.am (robots.txt disallows ClaudeBot; 403), menu.am (captcha), wildberries.am (498),
+tashir.am and martinstar.am (`Disallow: /`). Most importers and producers publish no prices
+(catalogue or "price on request"); they are listed with contacts on `web/suppliers.html`.

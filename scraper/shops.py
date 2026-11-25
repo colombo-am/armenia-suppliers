@@ -40,6 +40,7 @@ def pack_size(name: str) -> tuple[float, str] | None:
     The last size in the name wins ("2 x 500ml" style multipacks are not multiplied and give 0.5 l);
     weight tolerances ("500±10գր") are ignored.
     """
+    name = name.replace("\u2024", ".")  # Armenian full stop used as a decimal point
     found = _SIZE.findall(_TOLERANCE.sub("", _SHARED_UNIT.sub(r"\1\2", name)))
     if not found:
         return None

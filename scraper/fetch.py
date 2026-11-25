@@ -33,6 +33,7 @@ def request(url: str, *, data: bytes | None = None, headers: dict | None = None,
 
     Example: ``request("https://example.am/page", headers={"Accept-Language": "hy"})``
     """
+    url = urllib.parse.quote(url, safe=":/?&=%#+,;@!$'()*~[]")  # percent-encode non-ASCII paths
     host = urllib.parse.urlsplit(url).netloc
     for attempt in range(RETRIES):
         pause = 5 * (attempt + 1)

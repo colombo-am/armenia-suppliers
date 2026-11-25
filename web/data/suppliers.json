@@ -1,0 +1,367 @@
+{
+ "checked": "2026-11-25",
+ "suppliers": [
+  {
+   "name": {
+    "en": "Ashtarak Kat",
+    "hy": "Աշտարակ Կաթ"
+   },
+   "kind": "producer",
+   "sells": {
+    "hy": "Կաթնամթերք",
+    "en": "Dairy"
+   },
+   "site": "https://ashtarakkat.am",
+   "contact": "https://ashtarakkat.am/contacts/",
+   "phones": [
+    "8014"
+   ],
+   "emails": []
+  },
+  {
+   "name": {
+    "en": "Dili",
+    "hy": "Դիլի"
+   },
+   "kind": "producer",
+   "sells": {
+    "hy": "Կաթնամթերք",
+    "en": "Dairy"
+   },
+   "site": "https://dili.am",
+   "contact": "https://dili.am/hy/contacts",
+   "phones": [
+    "+37460505544",
+    "+37460505599"
+   ],
+   "emails": []
+  },
+  {
+   "name": {
+    "en": "Marianna",
+    "hy": "Մարիաննա"
+   },
+   "kind": "producer",
+   "sells": {
+    "hy": "Կաթնամթերք",
+    "en": "Dairy"
+   },
+   "site": "https://mariannadairy.com",
+   "contact": "https://mariannadairy.com/contacts",
+   "phones": [
+    "+374 10 73 12 62"
+   ],
+   "emails": []
+  },
+  {
+   "name": {
+    "en": "Kilikia",
+    "hy": "Կիլիկիա"
+   },
+   "kind": "producer",
+   "sells": {
+    "hy": "Գարեջուր",
+    "en": "Beer"
+   },
+   "site": "https://kilikia.am",
+   "contact": null,
+   "phones": [
+    "+374 10 52 21 30",
+    "+374 10 54 21 41"
+   ],
+   "emails": [
+    "info@kilikia.am",
+    "export@kilikia.am"
+   ]
+  },
+  {
+   "name": {
+    "en": "Jermuk Group",
+    "hy": "Ջերմուկ Գրուպ"
+   },
+   "kind": "producer",
+   "sells": {
+    "hy": "Հանքային ջուր",
+    "en": "Mineral water"
+   },
+   "site": "https://jermukgroup.am",
+   "contact": "https://jermukgroup.am/contact/",
+   "phones": [],
+   "emails": []
+  },
+  {
+   "name": {
+    "en": "Tam-Grain (Echmiadzin flour mill)",
+    "hy": "Տ.Ա.Մ.-Գրեյն (Էջմիածնի ալրաղաց)"
+   },
+   "kind": "producer",
+   "sells": {
+    "hy": "Ալյուր (մեծածախ և մանրածախ)",
+    "en": "Flour (wholesale and retail)"
+   },
+   "site": "https://tamgrain.am",
+   "contact": "https://tamgrain.am/hy/contact",
+   "phones": [
+    "095284499"
+   ],
+   "emails": [
+    "info@tamgrain.am"
+   ]
+  },
+  {
+   "name": {
+    "en": "Modus Granum",
+    "hy": "Մոդուս Գրանում"
+   },
+   "kind": "producer",
+   "sells": {
+    "hy": "Ալյուր, կեր",
+    "en": "Flour, animal feed"
+   },
+   "site": "https://modusgranum.am",
+   "contact": null,
+   "phones": [],
+   "emails": []
+  },
+  {
+   "name": {
+    "en": "Sunfood",
+    "hy": "Սանֆուդ"
+   },
+   "kind": "producer",
+   "sells": {
+    "hy": "Սննդամթերք",
+    "en": "Food products"
+   },
+   "site": "https://sunfood.am",
+   "contact": "https://sunfood.am/contactner/",
+   "phones": [],
+   "emails": []
+  },
+  {
+   "name": {
+    "en": "Kaffa",
+    "hy": "Կաֆֆա"
+   },
+   "kind": "producer",
+   "sells": {
+    "hy": "Սուրճ",
+    "en": "Coffee"
+   },
+   "site": "https://www.kaffa.am",
+   "contact": null,
+   "phones": [
+    "+374 44 505151",
+    "+374 60 505151"
+   ],
+   "emails": [
+    "sales@kaffa.am",
+    "info@kaffa.am"
+   ]
+  },
+  {
+   "name": {
+    "en": "Royal Armenia",
+    "hy": "Ռոյալ Արմենիա"
+   },
+   "kind": "producer",
+   "sells": {
+    "hy": "Սուրճ",
+    "en": "Coffee"
+   },
+   "site": "https://royalarmenia.coffee",
+   "contact": "https://royalarmenia.coffee/en/contact-us/",
+   "phones": [
+    "+37410740861"
+   ],
+   "emails": []
+  },
+  {
+   "name": {
+    "en": "Grom",
+    "hy": "ԳՌՕՄ"
+   },
+   "kind": "producer",
+   "sells": {
+    "hy": "Լվացող և մաքրող միջոցներ",
+    "en": "Detergents and cleaning products"
+   },
+   "site": "https://grom.am",
+   "contact": "https://grom.am/contact/",
+   "phones": [
+    "+37494692208"
+   ],
+   "emails": []
+  },
+  {
+   "name": {
+    "en": "Lilus",
+    "hy": "Լիլուս"
+   },
+   "kind": "producer",
+   "sells": {
+    "hy": "Մաքրող և ախտահանող միջոցներ",
+    "en": "Cleaning and disinfecting products"
+   },
+   "site": "https://lilus.am",
+   "contact": "https://lilus.am/arm/Հետադարձ-Կապ",
+   "phones": [
+    "+37493424115"
+   ],
+   "emails": [
+    "info@lilus.am"
+   ]
+  },
+  {
+   "name": {
+    "en": "Ecoform",
+    "hy": "Էկոֆորմ"
+   },
+   "kind": "producer",
+   "sells": {
+    "hy": "Փաթեթավորում, տնային ապրանքներ",
+    "en": "Packaging, household goods"
+   },
+   "site": "https://www.ecoform.am",
+   "contact": "https://www.ecoform.am/hy/contact-us",
+   "phones": [],
+   "emails": []
+  },
+  {
+   "name": {
+    "en": "Premier Foods",
+    "hy": "Պրեմիեր Ֆուդս"
+   },
+   "kind": "importer",
+   "sells": {
+    "hy": "Nestlé-ի բաշխում՝ սուրճ, փաթիլներ, շոկոլադ",
+    "en": "Nestlé distribution: coffee, cereals, chocolate"
+   },
+   "site": "https://premierfoods.am",
+   "contact": null,
+   "phones": [],
+   "emails": []
+  },
+  {
+   "name": {
+    "en": "Megafood",
+    "hy": "Մեգաֆուդ"
+   },
+   "kind": "importer",
+   "sells": {
+    "hy": "30+ ապրանքանիշ 12 երկրից",
+    "en": "30+ food brands from 12 countries"
+   },
+   "site": "https://megafood.am",
+   "contact": "https://megafood.am/contact-us",
+   "phones": [],
+   "emails": []
+  },
+  {
+   "name": {
+    "en": "Alpha Food Service",
+    "hy": "Ալֆա Ֆուդ Սերվիս"
+   },
+   "kind": "importer",
+   "sells": {
+    "hy": "HoReCa. իտալական, ռուսական, իսպանական մթերք և գինի",
+    "en": "HoReCa: Italian, Russian, Spanish food and wine"
+   },
+   "site": "http://foodservice.am",
+   "contact": "http://foodservice.am#contact",
+   "phones": [
+    "+37410728799",
+    "+37491727799"
+   ],
+   "emails": [
+    "info@foodservice.am"
+   ]
+  },
+  {
+   "name": {
+    "en": "Maranik",
+    "hy": "Մառանիկ"
+   },
+   "kind": "importer",
+   "sells": {
+    "hy": "Հացահատիկ, համեմունք, թեյ",
+    "en": "Grains, spices, tea"
+   },
+   "site": "https://www.maranik.am",
+   "contact": "https://www.maranik.am#contact",
+   "phones": [],
+   "emails": [
+    "info@maranik.am"
+   ]
+  },
+  {
+   "name": {
+    "en": "Aras Food",
+    "hy": "Արաս Ֆուդ"
+   },
+   "kind": "importer",
+   "sells": {
+    "hy": "Սննդամթերք",
+    "en": "Food products"
+   },
+   "site": "https://arasfood.am/en",
+   "contact": "https://arasfood.am/en/contact",
+   "phones": [
+    "+37495443044"
+   ],
+   "emails": []
+  },
+  {
+   "name": {
+    "en": "Sedars Group",
+    "hy": "Սեդարս Գրուպ"
+   },
+   "kind": "importer",
+   "sells": {
+    "hy": "Առանց գլյուտենի և դիետիկ մթերք (Schär, Nordic)",
+    "en": "Gluten-free and dietary food (Schär, Nordic)"
+   },
+   "site": "https://sedarsgroup.com/en/",
+   "contact": "https://sedarsgroup.com/en/contacts",
+   "phones": [
+    "+37455116555"
+   ],
+   "emails": []
+  },
+  {
+   "name": {
+    "en": "Arge Business",
+    "hy": "Արգե Բիզնես"
+   },
+   "kind": "importer",
+   "sells": {
+    "hy": "P&G ապրանքանիշեր (Ariel, Fairy, Always), շարժիչի յուղեր",
+    "en": "P&G brands (Ariel, Fairy, Always), engine oils"
+   },
+   "site": "https://arge.am",
+   "contact": "https://arge.am/contact/",
+   "phones": [
+    "+374 10 464622"
+   ],
+   "emails": []
+  },
+  {
+   "name": {
+    "en": "Gava Group",
+    "hy": "Գավա Գրուպ"
+   },
+   "kind": "importer",
+   "sells": {
+    "hy": "Կենցաղային քիմիա, տնային ապրանքներ",
+    "en": "Household chemicals, home goods"
+   },
+   "site": "https://gava.am",
+   "contact": "https://gava.am/hy/contact",
+   "phones": [
+    "+374 10 455554",
+    "+374 93 063306"
+   ],
+   "emails": []
+  }
+ ]
+}

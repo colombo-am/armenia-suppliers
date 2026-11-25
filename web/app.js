@@ -1,89 +1,75 @@
-const SHOPS = ["yerevan-city", "sas"];
+import { initialLang, el, money, setupLang } from "./common.js";
+
+const LIMIT = 200;
 const TEXT = {
   hy: {
-    home: "← Colombo նախագծեր", other: "EN",
-    title: "Հիմնական ապրանքների գները",
-    lead: "Ամենօրյա ապրանքների ամենացածր գինը մեկ կգ կամ լիտրի համար Yerevan City և SAS խանութներում՝ յուրաքանչյուրը խանութի էջի հղումով։",
-    note: "Համեմատվում են նման ապրանքներ, ոչ թե նույն ապրանքը։ Բացեք տողը՝ տեսնելու յուրաքանչյուր խանութի երեք ամենաէժան տարբերակները։ SAS-ից կարդացվում է յուրաքանչյուր բաժնի միայն առաջին էջը։",
-    item: "Ապրանք", diff: "Տարբերություն", none: "չի գտնվել",
-    cheaper: (shop, pct) => `${shop}-ը՝ ${pct}%-ով էժան`, same: "նույն գինը",
-    matched: (n) => `${n} համընկնող ապրանք`,
-    summary: (a, b, n) => `${n} ապրանքից Yerevan City-ն էժան է ${a}-ում, SAS-ը՝ ${b}-ում։`,
-    per: { kg: "կգ", l: "լ" }, shelf: "գինը դարակին",
+    home: "← Colombo նախագծեր", other: "EN", suppliersLink: "Մատակարարներ",
+    title: "Գների որոնում",
+    lead: "Ներմուծողների և արտադրողների հրապարակած գները մեկ որոնման մեջ՝ յուրաքանչյուրը վաճառողի էջի հղումով։",
+    search: "Որոնել ապրանք", placeholder: "Օր.՝ սուրճ, մակարոն, Frosch…",
+    sortLabel: "Դասավորել՝ ", sort: { unit: "գինը մեկ կգ/լ", price: "գինը", name: "անունը" },
+    all: "Բոլորը", kinds: { importer: "ներմուծող", producer: "արտադրող", "supermarket-import": "սուպերմարկետի ներմուծում" },
+    count: (total) => (total > LIMIT ? `${total} արդյունք, ցուցադրվում է առաջին ${LIMIT}-ը` : `${total} արդյունք`),
+    per: { kg: "կգ", l: "լ", pcs: "հատ" },
     generated: (d) => `Գները կարդացվել են՝ ${d}`,
-    footer: "Գները վերցված են խանութների կայքերից համեմատության համար. դրանք կարող են տարբերվել խանութում։",
+    footer: "Գները վերցված են վաճառողների կայքերից. դրանք կարող են փոխվել։ Մեծածախ գների համար դիմեք մատակարարին։",
     error: "Տվյալները չհաջողվեց բեռնել։",
   },
   en: {
-    home: "← Colombo projects", other: "ՀՅ",
-    title: "Staple prices",
-    lead: "Cheapest price per kg or litre of everyday staples at Yerevan City and SAS, each linked to the shop's product page.",
-    note: "Similar products are compared, not the same product. Open a row to see each shop's three cheapest options. Only the first page of each SAS section is read.",
-    item: "Item", diff: "Difference", none: "not found",
-    cheaper: (shop, pct) => `${shop} ${pct}% cheaper`, same: "same price",
-    matched: (n) => `${n} matching products`,
-    summary: (a, b, n) => `Of ${n} items, Yerevan City is cheaper for ${a} and SAS for ${b}.`,
-    per: { kg: "kg", l: "l" }, shelf: "shelf price",
+    home: "← Colombo projects", other: "ՀՅ", suppliersLink: "Suppliers",
+    title: "Price search",
+    lead: "Prices published by Armenian importers and producers in one search, each linked to the seller's own page.",
+    search: "Search products", placeholder: "e.g. coffee, pasta, Frosch…",
+    sortLabel: "Sort by ", sort: { unit: "price per kg/l", price: "price", name: "name" },
+    all: "All", kinds: { importer: "importer", producer: "producer", "supermarket-import": "supermarket import" },
+    count: (total) => (total > LIMIT ? `${total} results, showing the first ${LIMIT}` : `${total} results`),
+    per: { kg: "kg", l: "l", pcs: "pc" },
     generated: (d) => `Prices read: ${d}`,
-    footer: "Prices are taken from the shops' websites for comparison and may differ in store.",
+    footer: "Prices are taken from the sellers' websites and may change. Ask the supplier for wholesale prices.",
     error: "Could not load the data.",
   },
 };
-const NAMES = { "yerevan-city": "Yerevan City", sas: "SAS" };
-const state = { lang: initialLang(), basket: null };
+const state = { lang: initialLang(), data: null, rows: [], seller: "", sort: "unit" };
 
-/** Language from ?lang=, then the saved choice, then Armenian. */
-function initialLang() {
-  const q = new URLSearchParams(location.search).get("lang");
-  if (q === "en" || q === "hy") return q;
-  try { return localStorage.getItem("lang") === "en" ? "en" : "hy"; } catch { return "hy"; }
+/** Lower case with Armenian "և" spelled out, so "եվ" and "և" both match. */
+const norm = (s) => s.toLocaleLowerCase("hy").replaceAll("և", "եվ");
+
+/** Products whose name, seller or category contains every word of the query. */
+function search(query) {
+  const words = norm(query).split(/\s+/).filter(Boolean);
+  return state.rows.filter((r) => (!state.seller || r.seller === state.seller) && words.every((w) => r.text.includes(w)));
 }
 
-function el(tag, props = {}, ...children) {
-  const node = Object.assign(document.createElement(tag), props);
-  node.append(...children.filter((c) => c !== null && c !== undefined && c !== false));
-  return node;
-}
+const ORDER = {
+  unit: (a, b) => (a.unit_price ?? Infinity) - (b.unit_price ?? Infinity) || a.price - b.price,
+  price: (a, b) => a.price - b.price,
+  name: (a, b) => a.name.localeCompare(b.name, "hy"),
+};
 
-const money = (v) => new Intl.NumberFormat(state.lang === "hy" ? "hy-AM" : "en-GB", { maximumFractionDigits: 0 }).format(v);
-const perUnit = (o) => `${money(o.unit_price)} ֏/${TEXT[state.lang].per[o.unit] ?? o.unit}`;
-
-/** The cheaper shop and by how many percent, or null when either shop has no offer. */
-function compare(item) {
-  const [a, b] = SHOPS.map((s) => item.shops[s].offers[0]?.unit_price);
-  if (a == null || b == null) return null;
-  if (a === b) return { shop: null, pct: 0 };
-  const [lo, hi, shop] = a < b ? [a, b, SHOPS[0]] : [b, a, SHOPS[1]];
-  return { shop, pct: Math.round((1 - lo / hi) * 100) };
-}
-
-function cell(item, shop, winner) {
+function result(r) {
   const t = TEXT[state.lang];
-  const { matched, offers } = item.shops[shop];
-  if (!offers.length) return el("td", { className: "muted" }, t.none);
-  const best = offers[0];
-  return el("td", { className: winner === shop ? "win" : "" },
-    el("span", { className: "unit" }, perUnit(best)),
-    el("details", {},
-      el("summary", { className: "small" }, t.matched(matched)),
-      el("ol", { className: "offers" }, ...offers.map((o) => el("li", {},
-        el("a", { href: o.url, target: "_blank", rel: "noopener" }, o.name),
-        el("span", { className: "muted" }, ` · ${perUnit(o)} · ${t.shelf} ${money(o.price)} ֏`))))));
+  const seller = state.data.sellers[r.seller];
+  return el("li", {},
+    el("a", { className: "name", href: r.url, target: "_blank", rel: "noopener" }, r.name),
+    el("div", { className: "line" },
+      el("span", { className: "price" }, `${money(state.lang, r.price)} ֏`),
+      r.unit_price != null ? el("span", { className: "muted" }, `${money(state.lang, r.unit_price)} ֏/${t.per[r.unit] ?? r.unit}`) : null,
+      el("span", { className: `kind ${r.seller}` }, `${seller.name} · ${t.kinds[seller.kind]}`)));
 }
 
-function renderRows() {
+function renderResults() {
   const t = TEXT[state.lang];
-  const rows = state.basket.items.map((item) => {
-    const c = compare(item);
-    return el("tr", {},
-      el("th", { scope: "row" }, item[state.lang]),
-      ...SHOPS.map((s) => cell(item, s, c?.shop)),
-      el("td", { className: "small" }, !c ? "–" : c.shop ? t.cheaper(NAMES[c.shop], c.pct) : t.same));
-  });
-  document.getElementById("rows").replaceChildren(...rows);
-  const wins = state.basket.items.map(compare).filter(Boolean);
-  document.getElementById("summary").textContent =
-    t.summary(wins.filter((c) => c.shop === SHOPS[0]).length, wins.filter((c) => c.shop === SHOPS[1]).length, wins.length);
+  const found = search(document.getElementById("q").value).sort(ORDER[state.sort]);
+  document.getElementById("count").textContent = t.count(found.length);
+  document.getElementById("results").replaceChildren(...found.slice(0, LIMIT).map(result));
+}
+
+function renderSellers() {
+  const t = TEXT[state.lang];
+  const chip = (key, label) => el("button", { type: "button", className: key === state.seller ? "on" : "", ariaPressed: String(key === state.seller),
+    onclick: () => { state.seller = key; renderSellers(); renderResults(); } }, label);
+  document.getElementById("sellers").replaceChildren(chip("", t.all),
+    ...Object.entries(state.data.sellers).filter(([, s]) => s.count).map(([k, s]) => chip(k, `${s.name} (${s.count})`)));
 }
 
 function render() {
@@ -91,27 +77,33 @@ function render() {
   document.documentElement.lang = state.lang;
   document.querySelectorAll("[data-t]").forEach((n) => { n.textContent = t[n.dataset.t]; });
   document.getElementById("lang").textContent = t.other;
-  if (!state.basket) return;
-  const dates = [...new Set(Object.values(state.basket.fetched_at).map((d) => d.slice(0, 10)))].join(", ");
+  document.getElementById("q").placeholder = t.placeholder;
+  for (const o of document.getElementById("sort").options) o.textContent = t.sort[o.value];
+  if (!state.data) return;
+  const dates = [...new Set(Object.values(state.data.sellers).map((s) => s.fetched_at.slice(0, 10)))].join(", ");
   document.getElementById("generated").textContent = t.generated(dates);
-  renderRows();
+  renderSellers();
+  renderResults();
 }
 
 async function main() {
-  render();
-  document.getElementById("lang").addEventListener("click", () => {
-    state.lang = state.lang === "hy" ? "en" : "hy";
-    try { localStorage.setItem("lang", state.lang); } catch { /* storage unavailable */ }
-    render();
-  });
+  setupLang(state, render);
+  document.getElementById("q").addEventListener("input", renderResults);
+  document.getElementById("sort").addEventListener("change", (e) => { state.sort = e.target.value; renderResults(); });
   try {
-    const res = await fetch("data/basket.json");
+    const res = await fetch("data/products.json");
     if (!res.ok) throw new Error(res.status);
-    state.basket = await res.json();
+    state.data = await res.json();
   } catch {
     document.getElementById("error").hidden = false;
     return;
   }
+  const f = state.data.fields;
+  state.rows = state.data.products.map((p) => {
+    const r = Object.fromEntries(f.map((k, i) => [k, p[i]]));
+    r.text = norm(`${r.name} ${state.data.sellers[r.seller].name} ${r.category ?? ""}`);
+    return r;
+  });
   render();
 }
 

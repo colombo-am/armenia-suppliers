@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Staple prices</title>
-  <meta name="description" content="Cheapest price per kg or litre of everyday staples at Yerevan City and SAS, each linked to the shop's product page.">
+  <title>Price search</title>
+  <meta name="description" content="Search prices published by Armenian importers and producers, each linked to the seller's own page.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600;700&family=Noto+Sans+Armenian:wght@400;600;700&display=swap" rel="stylesheet">
@@ -15,21 +15,25 @@
     <div class="wrap">
       <div class="brand-row">
         <a class="home" href="https://colombo-am.github.io/" data-t="home"></a>
-        <button type="button" class="lang" id="lang" aria-label="Switch language">EN</button>
+        <nav class="nav"><a href="suppliers.html" data-t="suppliersLink"></a>
+          <button type="button" class="lang" id="lang" aria-label="Switch language">EN</button></nav>
       </div>
       <h1 data-t="title"></h1>
       <p class="lead" data-t="lead"></p>
-      <p class="note" data-t="note"></p>
     </div>
   </header>
   <main class="wrap">
-    <p class="muted small" id="summary"></p>
-    <div class="table-wrap">
-      <table class="basket">
-        <thead><tr><th scope="col" data-t="item"></th><th scope="col">Yerevan City</th><th scope="col">SAS</th><th scope="col" data-t="diff"></th></tr></thead>
-        <tbody id="rows"></tbody>
-      </table>
+    <label class="search"><span class="sr" data-t="search"></span>
+      <input id="q" type="search" autocomplete="off" autofocus>
+    </label>
+    <div class="controls">
+      <div class="chips" id="sellers" role="group"></div>
+      <label class="sort"><span data-t="sortLabel"></span>
+        <select id="sort"><option value="unit"></option><option value="price"></option><option value="name"></option></select>
+      </label>
     </div>
+    <p class="muted small" id="count"></p>
+    <ul class="results" id="results"></ul>
     <p class="muted" id="error" hidden data-t="error"></p>
   </main>
   <footer class="wrap muted small">

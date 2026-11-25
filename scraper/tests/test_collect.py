@@ -1,27 +1,27 @@
-import json
-
 import collect as C
 import fetch
 
 
-def test_yerevan_city_category_reads_every_page(monkeypatch):
-    calls = []
+def test_a_failing_source_is_reported_and_duplicates_are_dropped(monkeypatch):
+    def broken():
+        raise fetch.Unreadable("down")
+    item = {"source": "narim", "id": "1", "name": "A", "price": 5.0, "unit_price": (10.0, "kg"), "url": "u"}
+    monkeypatch.setattr(C, "READERS", {"fooddepot": broken, "narim": lambda: [item, dict(item)]})
+    r = C.collect()
+    assert r["fooddepot"]["error"] == "down" and r["fooddepot"]["products"] == []
+    assert len(r["narim"]["products"]) == 1
+    web = C.for_web(r)
+    assert web["products"] == [["narim", "A", 5.0, 10.0, "kg", "u", None]]
+    assert web["sellers"]["narim"]["count"] == 1 and web["sellers"]["fooddepot"]["count"] == 0
 
-    def fake(url, data=None, headers=None):
-        page = json.loads(data)["page"]
-        calls.append(page)
-        return json.dumps({"success": True, "data": {"pageCount": 2, "list": [
-            {"id": page, "name": f"P{page} 1լ", "price": 100.0, "discountedPrice": 0}]}})
+
+def test_food_depot_reads_every_page(monkeypatch):
+    pages = []
+
+    def fake(url):
+        pages.append(url)
+        page = int(url.split("page=")[1].split("&")[0])
+        return '{"data":[{"id":%d,"name":"P%d","price":"10"}],"meta":{"last_page":2}}' % (page, page)
 
     monkeypatch.setattr(fetch, "request", fake)
-    assert [i["id"] for i in C.yerevan_city_category(22)] == ["1", "2"] and calls == [1, 2]
-
-
-def test_a_failing_shop_is_reported_not_fatal(monkeypatch):
-    def broken(_):
-        raise fetch.Unreadable("down")
-    monkeypatch.setattr(C, "yerevan_city_category", broken)
-    monkeypatch.setattr(C, "sas_section", lambda slug: [{"shop": "sas", "id": "1", "name": "A"}, {"shop": "sas", "id": "1", "name": "A"}])
-    r = C.collect()
-    assert r["yerevan-city"]["error"] == "down" and r["yerevan-city"]["products"] == []
-    assert len(r["sas"]["products"]) == 1
+    assert [i["id"] for i in C.food_depot()] == ["1", "2"] and len(pages) == 2
