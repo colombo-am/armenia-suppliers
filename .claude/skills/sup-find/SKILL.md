@@ -24,7 +24,7 @@ The registry is `web/data/suppliers.json`; the page `web/suppliers.html` shows i
 
 ## 1. Pick targets
 - **Answer from the registry first.** For "where can I buy X", search `web/data/suppliers.json` (names, `sells`, `brands`, `aisles`) and give the matches, sellers to private buyers first. Search the web only when nothing fits or the user wants more.
-- Sellers whose prices the search collects (Food Depot, Grand Candy, Narim, see `scraper/collect.ts` `SELLERS`) are not registry entries yet. `leads` may list them (Grand Candy) and `check` reports them as new; don't add them until the user decides.
+- Importers and producers whose prices the search collects (`scraper/collect.ts` `SELLERS`) are registry entries too; when a new price source is added, add its seller to the registry.
 - If the user gave a product, brand or aisle, use it. Otherwise run `gaps` and take the aisles with the fewest suppliers, then run `leads` for those aisles' categories.
 - Supermarket aisles, with search terms (en / ru / hy):
   - dairy: milk, cheese, matsun / молочная продукция / կաթնամթերք
@@ -46,28 +46,29 @@ The registry is `web/data/suppliers.json`; the page `web/suppliers.html` shows i
   - pet: pet food / корм для животных / կենդանիների կեր
 
 ## 2. Find candidates (cheap first)
-1. **Brand → importer.** Look at the brand owner's "where to buy" or "distributors" page. Then search the web for `"<brand>" дистрибьютор Армения`, `"<brand>" official distributor Armenia` and `"<brand>" ներմուծող`. Producers' own sites often name their distributor in Armenia.
-2. **Aisle → producers.** Search in Armenian, Russian and English for producer lists in that aisle. Good places to look:
+1. **Brand → own site.** For each `leads` brand, try `<brand>.am` (and `.com`) with `check`; it is the most productive method.
+2. **Brand → importer.** Look at the brand owner's "where to buy" or "distributors" page. Then search the web for `"<brand>" дистрибьютор Армения`, `"<brand>" official distributor Armenia` and `"<brand>" ներմուծող`. Producers' own sites often name their distributor in Armenia.
+3. **Aisle → producers.** Search in Armenian, Russian and English for producer lists in that aisle. Good places to look:
    - lists of trade-fair exhibitors (for example Armenia Expo and food fairs)
    - the members list of the manufacturers' union
    - "Made in Armenia" and export catalogues
    - news about factories opening
-3. **Supermarket labels.** A product page that names its importer or producer is a lead. Read only pages that robots.txt allows (check them with `check`).
-4. Compare every candidate with the registry by host (`check` reports `inRegistry`) and by name before you spend more time on it.
+4. **Supermarket labels.** A product page that names its importer or producer is a lead. Read only pages that robots.txt allows (check them with `check`).
+5. Compare every candidate with the registry by host (`check` reports `inRegistry`) and by name before you spend more time on it.
 
 You can work on several aisles at once by giving each subagent its own aisle. Each subagent returns entries plus the dead ends it found. Merge them yourself, then run `add` once.
 
 ## 3. Verify each candidate (on its own site)
 - Run `check` on the home page, then on the contact page it found. Take phones and emails **only from the company's own site**, never from directories or aggregators. A phone or email that `check` didn't find, but that you can see on the page, is fine to add.
 - Decide `kind`. An `importer` imports or distributes; a `producer` makes the goods in Armenia. A shop that only resells goods is not a supplier, so skip it.
-- **Sells to private buyers?** This is what the user cares about, because they buy for their home. Look for an online shop with a cart, a factory outlet or company stores, or a stated retail or minimum order. Record it as `retail: { public: true|false, shop?: <URL>, note?: "<terms as stated>" }`. Leave `retail` out when the site doesn't say.
+- **Sells to private buyers?** This is what the user cares about, because they buy for their home. Look for an online shop with a cart, a factory outlet or company stores, or a stated retail or minimum order. Record it as `retail: { public: true|false, shop?: <URL>, note?: { en, hy } }` (the terms as the site states them, in both languages). Leave `retail` out when the site doesn't say.
 - `sells` is a short description in en and hy. Set `aisles` from the list above. Put the main brands in `brands`, each in its Latin spelling **and** its Armenian spelling as supermarkets write it (`"Nivea", "Նիվեա"`): `leads` matches the Armenian one, so a brand without it keeps showing up as a lead.
 
 Entry shape (see the `Supplier` type in `scraper/suppliers.ts`):
 ```json
 {"name": {"en": "…", "hy": "…"}, "kind": "importer", "sells": {"en": "…", "hy": "…"}, "aisles": ["grocery"],
  "brands": ["…"], "site": "https://…", "contact": "https://…/contacts", "phones": ["+374 …"], "emails": ["…"],
- "retail": {"public": true, "shop": "https://…", "note": "delivery in Yerevan, min. 10,000 ֏"}}
+ "retail": {"public": true, "shop": "https://…", "note": {"en": "delivery in Yerevan, min. 10,000 ֏", "hy": "առաքում Երևանում, նվազագույնը՝ 10000 ֏"}}}
 ```
 
 ## 4. Add and check
@@ -87,7 +88,7 @@ Run `add <scratchpad>/new.json`, then `validate`. If a supplier is already liste
 - Don't commit or push unless the user asks.
 
 ## Rules
-- Respect robots.txt (`check` enforces it). Send at most one request per second per host with the project user agent (`scraper/fetch.ts`). No logins, captchas or paywalls.
+- Respect robots.txt (`check` enforces it). Send at most one request per second per host with the project user agent (`scraper/fetch.ts`). No logins, captchas or paywalls. Never switch to a browser-like user agent when a site answers 403: record it as a dead end.
 - Don't use list.am (its robots.txt disallows us). Don't use menu.am (captcha). Don't use the Yerevan City JS-bundle API key.
 - Store facts only: names, contacts, what they sell, retail terms. Don't store descriptions or images.
 - Every contact must come from the supplier's own site, so a user calling it reaches the company.

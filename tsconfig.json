@@ -14,5 +14,5 @@
     "noEmit": true,
     "skipLibCheck": true
   },
-  "include": ["scraper/**/*.ts", "web/src/search.ts", "web/src/search.test.ts"]
+  "include": ["scraper/**/*.ts", "web/src/search.ts", "web/src/search.test.ts", "web/src/directory.ts", "web/src/directory.test.ts"]
 }

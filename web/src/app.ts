@@ -5,7 +5,7 @@ const PAGE = 50;
 const EXAMPLES = { hy: ["սուրճ", "մակարոն", "ձեթ", "պանիր", "շոկոլադ", "Frosch"], en: ["coffee", "Lavazza", "Barilla", "Frosch", "Nutella", "Mutti"] };
 const TEXT = {
   hy: {
-    home: "← Colombo նախագծեր", other: "EN", suppliersLink: "Մատակարարներ",
+    home: "← Colombo նախագծեր", other: "EN", tabSuppliers: "Մատակարարներ", tabPrices: "Գներ",
     title: "Գների որոնում",
     lead: "Ներմուծողների, արտադրողների և սուպերմարկետների հրապարակած գները մեկ տեղում։ Համեմատեք մեկ կգ-ի կամ լիտրի գինը։",
     search: "Որոնել ապրանք", placeholder: "Ապրանք, ապրանքանիշ կամ վաճառող…", clear: "Մաքրել",
@@ -22,7 +22,7 @@ const TEXT = {
     error: "Տվյալները չհաջողվեց բեռնել։ Թարմացրեք էջը։", shortcut: "Սեղմեք / որոնելու համար",
   },
   en: {
-    home: "← Colombo projects", other: "ՀՅ", suppliersLink: "Suppliers",
+    home: "← Colombo projects", other: "ՀՅ", tabSuppliers: "Suppliers", tabPrices: "Prices",
     title: "Price search",
     lead: "Prices published by Armenian importers, producers and supermarkets in one place. Compare the price per kg or litre.",
     search: "Search products", placeholder: "Product, brand or seller…", clear: "Clear",
@@ -54,6 +54,10 @@ function syncUrl(push: boolean): void {
   const params = S.toParams(state.query, state.lang).toString();
   const url = `${location.pathname}${params ? `?${params}` : ""}`;
   if (url !== `${location.pathname}${location.search}`) history[push ? "pushState" : "replaceState"](null, "", url);
+  const suppliers = new URLSearchParams();
+  if (state.query.q.trim()) suppliers.set("q", state.query.q.trim());
+  if (state.lang === "en") suppliers.set("lang", "en");
+  $<HTMLAnchorElement>("tab-suppliers").href = `suppliers.html${suppliers.size ? `?${suppliers}` : ""}`;
 }
 
 /** Name with the query's words marked. */

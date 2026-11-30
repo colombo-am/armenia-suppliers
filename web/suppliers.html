@@ -3,21 +3,27 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Supplier contacts</title>
-  <meta name="description" content="Armenian importers and producers that do not publish prices online, with their contact pages, to ask for wholesale prices.">
+  <title>Armenian suppliers</title>
+  <meta name="description" content="Armenian producers and importers of everyday supermarket goods, by aisle, with phone numbers and online shops checked on their own websites.">
   <meta name="color-scheme" content="light dark">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600;700&family=Noto+Sans+Armenian:wght@400;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
+  <link rel="preload" href="data/suppliers.json" as="fetch" crossorigin>
 </head>
 <body>
+  <a class="skip" href="#q" data-t="search"></a>
   <header class="top">
     <div class="wrap">
       <div class="brand-row">
-        <a class="home" href="index.html" data-t="back"></a>
+        <a class="home" href="https://colombo-am.github.io/" data-t="home"></a>
         <button type="button" class="lang" id="lang" aria-label="Switch language / Փոխել լեզուն">EN</button>
       </div>
+      <nav class="tabs" aria-label="Pages">
+        <a href="suppliers.html" aria-current="page" data-t="tabSuppliers"></a>
+        <a href="index.html" id="tab-prices" data-t="tabPrices"></a>
+      </nav>
       <h1 data-t="title"></h1>
       <p class="lead" data-t="lead"></p>
     </div>
@@ -27,17 +33,32 @@
       <div class="search" role="search">
         <label for="q" class="sr" data-t="search"></label>
         <span class="search-icon" aria-hidden="true">⌕</span>
-        <input id="q" type="search" autocomplete="off" spellcheck="false">
+        <input id="q" type="search" autocomplete="off" spellcheck="false" enterkeyhint="search">
+        <button type="button" id="clear" class="clear" hidden data-t="clear"></button>
+        <kbd class="hint" aria-hidden="true">/</kbd>
       </div>
-      <div class="controls"><div class="chips" id="kinds" role="group" aria-label="Supplier type"></div></div>
+      <div class="controls">
+        <label class="switch" id="pub-wrap"><input type="checkbox" id="pub"><span class="track" aria-hidden="true"></span><span id="pub-label"></span></label>
+        <div class="chips" id="kinds" role="group"></div>
+      </div>
     </div>
   </div>
-  <main class="wrap">
-    <p class="count" id="count" aria-live="polite"></p>
-    <div id="status" class="status"></div>
+  <main class="wrap" id="main">
+    <section class="aisles" aria-labelledby="aisles-h">
+      <h2 id="aisles-h" class="section-h" data-t="aislesTitle"></h2>
+      <div class="aisle-grid" id="aisles" role="group"></div>
+    </section>
+    <div class="result-head">
+      <p class="count" id="count" aria-live="polite"></p>
+      <button type="button" id="reset" class="link-btn" hidden data-t="reset"></button>
+    </div>
+    <div id="status" class="status" aria-live="polite"></div>
     <ul class="suppliers" id="list"></ul>
   </main>
-  <footer class="wrap muted small"><p id="checked"></p></footer>
+  <footer class="wrap muted small">
+    <p data-t="footer"></p>
+    <p id="checked"></p>
+  </footer>
   <script type="module" src="js/suppliers.js"></script>
 </body>
 </html>

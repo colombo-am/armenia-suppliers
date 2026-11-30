@@ -19,7 +19,7 @@ export interface Retail {
   /** Where a private buyer orders or finds the shops. */
   shop?: string;
   /** Minimum order, delivery terms and similar, as the seller states them. */
-  note?: string;
+  note?: { en: string; hy: string };
 }
 export interface Supplier {
   name: { en: string; hy: string };
@@ -69,7 +69,7 @@ function retailProblems(v: unknown): string[] {
   if (!isObj(v) || typeof v.public !== "boolean") return ["retail.public must be true or false"];
   const out: string[] = [];
   if (v.shop !== undefined && !isUrl(v.shop)) out.push("retail.shop must be a URL");
-  if (v.note !== undefined && !isText(v.note)) out.push("retail.note must be non-empty text");
+  if (v.note !== undefined) out.push(...bilingualProblems(v.note, "retail.note"));
   return out;
 }
 

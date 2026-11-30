@@ -11,7 +11,8 @@ const reg = (...suppliers: unknown[]) => ({ checked: "2026-11-30", suppliers });
 
 test("valid entry has no problems", () => {
   assert.deepEqual(S.supplierProblems(entry()), []);
-  assert.deepEqual(S.supplierProblems(entry({ retail: { public: true, shop: "https://shop.am/", note: "delivery in Yerevan" } })), []);
+  assert.deepEqual(S.supplierProblems(entry({ retail: { public: true, shop: "https://shop.am/", note: { en: "delivery in Yerevan", hy: "առաքում Երևանում" } } })), []);
+  assert.deepEqual(S.supplierProblems(entry({ retail: { public: true, note: "delivery" } })), ["retail.note needs non-empty en and hy"]);
 });
 
 test("entry problems are named", () => {

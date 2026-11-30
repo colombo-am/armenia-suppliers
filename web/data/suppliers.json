@@ -151,13 +151,25 @@
    },
    "kind": "producer",
    "sells": {
-    "hy": "Սննդամթերք",
-    "en": "Food products"
+    "en": "Margarine, spreads, melted vegetable blends, tomato paste, mayonnaise, ketchup, sauces, yeast, baking soda, salt, condensed milk; exclusive distributor of FECO and Cargill",
+    "hy": "Մարգարին, սփրեդ, հալած բուսական խառնուրդ, տոմատի մածուկ, մայոնեզ, կետչուպ, սոուսներ, խմորիչ, սոդա, աղ, խտացրած կաթ; ԷՖԿՈ-ի և Cargill-ի բացառիկ դիստրիբյուտոր"
    },
+   "aisles": [
+    "grocery"
+   ],
+   "brands": [
+    "Imperia Vkusa",
+    "Իմպերիա Վկուսա",
+    "Masello",
+    "Մասելկո",
+    "Avelin",
+    "Ավելին"
+   ],
    "site": "https://sunfood.am",
    "contact": "https://sunfood.am/contactner/",
    "phones": [],
-   "emails": []
+   "emails": [],
+   "checked": "2026-11-30"
   },
   {
    "name": {
@@ -291,13 +303,25 @@
    },
    "kind": "importer",
    "sells": {
-    "hy": "30+ ապրանքանիշ 12 երկրից",
-    "en": "30+ food brands from 12 countries"
+    "en": "Importer and distributor: pasta, dairy, grains, sweets and snacks, chocolate, coffee and tea, soft and alcoholic drinks, sauces, meat products, frozen food, oil; supplies about 3,500 outlets",
+    "hy": "Ներմուծող և բաշխող՝ մակարոնեղեն, կաթնամթերք, ձավարեղեն, հրուշակեղեն և նախաճաշիկներ, շոկոլադ, սուրճ և թեյ, ըմպելիքներ և ալկոհոլ, սոուսներ, մսամթերք, սառեցված սնունդ, յուղ; սպասարկում է 3500+ վաճառակետ"
    },
+   "aisles": [
+    "grocery",
+    "dairy",
+    "meat",
+    "frozen",
+    "sweets",
+    "snacks",
+    "coffee-tea",
+    "drinks",
+    "alcohol"
+   ],
    "site": "https://megafood.am",
    "contact": "https://megafood.am/contact-us",
    "phones": [],
-   "emails": []
+   "emails": [],
+   "checked": "2026-11-30"
   },
   {
    "name": {
@@ -351,15 +375,44 @@
    },
    "kind": "importer",
    "sells": {
-    "hy": "Սննդամթերք",
-    "en": "Food products"
+    "en": "Distributor of food and drinks (canned fish and vegetables, dates, butter, chocolate, juices), household products (detergents, cleaners, paper) and beauty/health goods (shampoos, deodorants, soaps, baby products)",
+    "hy": "Սննդամթերքի և ըմպելիքների (պահածոյացված ձուկ և բանջարեղեն, արմավ, կարագ, շոկոլադ, հյութեր), կենցաղային քիմիայի և թղթե արտադրանքի, հիգիենայի ապրանքների (շամպուն, դեզոդորանտ, օճառ, մանկական) դիստրիբյուտոր"
    },
+   "aisles": [
+    "grocery",
+    "sweets",
+    "drinks",
+    "household",
+    "hygiene",
+    "baby"
+   ],
+   "brands": [
+    "Rexona",
+    "Ռեքսոնա",
+    "Dove",
+    "Դով",
+    "Clear",
+    "Քլիր",
+    "Domestos",
+    "Դոմեստոս",
+    "Cif",
+    "Սիֆ",
+    "Airwick",
+    "Էյրվիք",
+    "Hellmann's",
+    "Հելմանս",
+    "Lipton",
+    "Լիպտոն",
+    "Maestro Massimo",
+    "Մաեստրո Մասիմո"
+   ],
    "site": "https://arasfood.am/en",
    "contact": "https://arasfood.am/en/contact",
    "phones": [
     "+37495443044"
    ],
-   "emails": []
+   "emails": [],
+   "checked": "2026-11-30"
   },
   {
    "name": {
@@ -697,13 +750,41 @@
    },
    "kind": "importer",
    "sells": {
-    "hy": "Սննդամթերքի ներմուծում և բաշխում",
-    "en": "Food import and distribution"
+    "en": "Importer and distributor of Polish cheeses (Mlekovita), Italian vegetable oil, frozen fries and other food; also runs its own supermarkets",
+    "hy": "Լեհական պանիրների (Մլեկովիտա), իտալական բուսական յուղի, սառեցված կարտոֆիլի և այլ սննդամթերքի ներմուծող և բաշխող; ունի սեփական սուպերմարկետներ"
    },
+   "aisles": [
+    "dairy",
+    "grocery",
+    "frozen"
+   ],
+   "brands": [
+    "Mlekovita",
+    "Մլեկովիտա",
+    "Goleto",
+    "Գոլետո",
+    "Farm Fries",
+    "Ֆարմ Ֆրիթս",
+    "Fabbianelli",
+    "Ֆաբիանելլի",
+    "Quality Ceylon",
+    "Քվոլիթի Ցեյլոն",
+    "Vitako",
+    "Վիտակո"
+   ],
    "site": "https://www.vas.am",
    "contact": "https://www.vas.am/contacts.html",
    "phones": [],
-   "emails": []
+   "emails": [],
+   "retail": {
+    "public": true,
+    "shop": "https://www.vas.am",
+    "note": {
+     "en": "Three own supermarkets in Yerevan (Khorenatsi 6, Gyurjyan 1/51) with a bonus card; no online shop",
+     "hy": "Երևանում երեք սեփական սուպերմարկետ (Խորենացի 6, Գյուրջյան 1/51), բոնուսային քարտ, առցանց խանութ չկա"
+    }
+   },
+   "checked": "2026-11-30"
   },
   {
    "name": {
@@ -712,13 +793,34 @@
    },
    "kind": "importer",
    "sells": {
-    "hy": "Սննդամթերք (կայքում մոտ 980 ապրանք, առանց գների)",
-    "en": "Food products (about 980 listed on its site, no prices)"
+    "en": "Importer, producer and distributor: cheese, dairy, yogurt, ice cream, whipping cream, bakery and pastry ingredients, sauces, toppings and syrups (Retail, Horeca, B2B channels)",
+    "hy": "Ներմուծող, արտադրող և բաշխող՝ պանիր, կաթնամթերք, յոգուրտ, պաղպաղակ, հարվածային սերուցք, հացաբուլկեղենի և հրուշակեղենի հումք, սոուսներ, թոփինգներ և օշարակներ (Retail, Horeca, B2B ուղղություններ)"
    },
+   "aisles": [
+    "dairy",
+    "frozen",
+    "bakery",
+    "grocery"
+   ],
+   "brands": [
+    "Leerdammer",
+    "Lactel",
+    "President",
+    "Galbani",
+    "Nesquik",
+    "Loko Moko",
+    "Joyjelato",
+    "Backaldrin",
+    "Irca",
+    "Ryaba",
+    "Fanni Yogurt",
+    "Artik Milk"
+   ],
    "site": "https://ardis.am",
    "contact": "https://ardis.am/en/contacts",
    "phones": [],
-   "emails": []
+   "emails": [],
+   "checked": "2026-11-30"
   },
   {
    "name": {
@@ -734,12 +836,27 @@
     "household",
     "hygiene"
    ],
+   "brands": [
+    "Tork",
+    "Libero",
+    "Libresse",
+    "Tena"
+   ],
    "site": "https://www.sdm.am/hy",
    "contact": "https://www.sdm.am/hy/contacts",
    "phones": [
     "+374 12 900 111"
    ],
-   "emails": []
+   "emails": [],
+   "retail": {
+    "public": true,
+    "shop": "https://www.sdm.am/hy/sdm/shop",
+    "note": {
+     "en": "Online shop with cart",
+     "hy": "Առցանց խանութ՝ զամբյուղով"
+    }
+   },
+   "checked": "2026-11-30"
   },
   {
    "name": {
@@ -799,6 +916,709 @@
    "contact": null,
    "phones": [],
    "emails": []
+  },
+  {
+   "name": {
+    "en": "Food Depot",
+    "hy": "Ֆուդ Դեպո"
+   },
+   "kind": "importer",
+   "sells": {
+    "en": "Imported food, drinks and household goods, about 2,800 products with prices",
+    "hy": "Ներմուծված սնունդ, ըմպելիք և կենցաղային ապրանքներ, մոտ 2800 ապրանք գներով"
+   },
+   "aisles": [
+    "grocery",
+    "sweets",
+    "coffee-tea",
+    "drinks",
+    "household"
+   ],
+   "site": "https://fooddepot.am",
+   "contact": null,
+   "phones": [
+    "+374 41 373 373"
+   ],
+   "emails": [
+    "info@fooddepot.am",
+    "sales@fooddepot.am"
+   ],
+   "retail": {
+    "public": true,
+    "shop": "https://fooddepot.am/shop",
+    "note": {
+     "en": "Online shop with prices",
+     "hy": "Առցանց խանութ՝ գներով"
+    }
+   },
+   "checked": "2026-11-30"
+  },
+  {
+   "name": {
+    "en": "Grand Candy",
+    "hy": "Գրանդ Քենդի"
+   },
+   "kind": "producer",
+   "sells": {
+    "en": "Chocolate, sweets, biscuits, ice cream, flour and bakery goods",
+    "hy": "Շոկոլադ, քաղցրավենիք, թխվածքաբլիթ, պաղպաղակ, ալյուր և հացաբուլկեղեն"
+   },
+   "aisles": [
+    "sweets",
+    "frozen",
+    "bakery",
+    "grocery",
+    "snacks"
+   ],
+   "brands": [
+    "Grand Candy",
+    "Գրանդ Քենդի"
+   ],
+   "site": "https://grandcandy.am",
+   "contact": "https://grandcandy.am/contact-us",
+   "phones": [
+    "+374 11 21 21 21",
+    "+374 10 44 56 63"
+   ],
+   "emails": [],
+   "retail": {
+    "public": true,
+    "shop": "https://grandcandy.am/shop",
+    "note": {
+     "en": "Online shop with prices and own stores (grandcandy.am/stores); 11 21 21 21 is online sales, 10 44 56 63 the sales department",
+     "hy": "Առցանց խանութ՝ գներով, և սեփական խանութներ (grandcandy.am/stores). 11 21 21 21՝ առցանց վաճառք, 10 44 56 63՝ վաճառքի բաժին"
+    }
+   },
+   "checked": "2026-11-30"
+  },
+  {
+   "name": {
+    "en": "Narim",
+    "hy": "Նարիմ"
+   },
+   "kind": "importer",
+   "sells": {
+    "en": "Imported household chemicals, hygiene and food products",
+    "hy": "Ներմուծված կենցաղային քիմիա, հիգիենայի և սննդի ապրանքներ"
+   },
+   "aisles": [
+    "household",
+    "hygiene",
+    "grocery"
+   ],
+   "site": "https://www.narim.am",
+   "contact": "https://www.narim.am/am/contact",
+   "phones": [
+    "+374 99 993376"
+   ],
+   "emails": [],
+   "retail": {
+    "public": true,
+    "shop": "https://www.narim.am/am/shops",
+    "note": {
+     "en": "Online shop with prices and own shops",
+     "hy": "Առցանց խանութ՝ գներով, և սեփական խանութներ"
+    }
+   },
+   "checked": "2026-11-30"
+  },
+  {
+   "name": {
+    "en": "Apache",
+    "hy": "Ապաչի"
+   },
+   "kind": "producer",
+   "sells": {
+    "en": "Snacks made in Abovyan: crackers, potato and corn chips, sunflower seeds, peanuts, corn sticks, salted sticks, biscuits, marshmallows, Top-Top dragees",
+    "hy": "Խորտիկներ Աբովյանից՝ կրեկերներ, կարտոֆիլային և եգիպտացորենի չիպսեր, արևածաղկի սերմեր, գետնանուշ, եգիպտացորենի ձողիկներ, աղի ձողիկներ, թխվածքաբլիթ, մարշմելոու, Top-Top դրաժե"
+   },
+   "aisles": [
+    "snacks"
+   ],
+   "brands": [
+    "Apache",
+    "Ապաչի",
+    "Top-Top",
+    "Թոփ-Թոփ",
+    "2Go"
+   ],
+   "site": "https://apache.am/am",
+   "contact": "https://apache.am/am/contacts",
+   "phones": [
+    "+374 93 330750"
+   ],
+   "emails": [
+    "info@apache.am"
+   ],
+   "checked": "2026-11-30"
+  },
+  {
+   "name": {
+    "en": "Mar Natural Snacks",
+    "hy": "Մար Նատուրալ Սնեքս"
+   },
+   "kind": "producer",
+   "sells": {
+    "en": "Sugar-free fruit chips, vegetable chips and fruit sour lavash made in Yerevan",
+    "hy": "Առանց շաքարի մրգային և բանջարեղենային չիպսեր և մրգային թթվածխորիզ (լավաշ), պատրաստված Երևանում"
+   },
+   "aisles": [
+    "snacks",
+    "produce"
+   ],
+   "brands": [
+    "Mar Natural Snacks",
+    "Մար Նատուրալ Սնեքս"
+   ],
+   "site": "https://marnaturalsnacks.com",
+   "contact": "https://marnaturalsnacks.com/index.php/en/contacts",
+   "phones": [
+    "+374 98 475335"
+   ],
+   "emails": [
+    "info@marnaturalsnacks.com"
+   ],
+   "checked": "2026-11-30"
+  },
+  {
+   "name": {
+    "en": "Humana Baby (Nutribaby)",
+    "hy": "Հումանա Բեյբի (Նուտրիբեյբի)"
+   },
+   "kind": "importer",
+   "sells": {
+    "en": "Official Humana baby formula, cereals, tea, milk desserts and Benelife vitamins in Armenia",
+    "hy": "Humana մանկական կաթնախառնուրդներ, ձավարեղեն, թեյ, կաթնային դեսերտներ և Benelife վիտամիններ Հայաստանում"
+   },
+   "aisles": [
+    "baby"
+   ],
+   "brands": [
+    "Humana",
+    "Հումանա",
+    "Benelife",
+    "Բենելայֆ"
+   ],
+   "site": "https://shop.humana-baby.am/en/",
+   "contact": "https://shop.humana-baby.am/en/",
+   "phones": [
+    "+374 91 013082",
+    "099 44 01 10",
+    "064 33 12 33"
+   ],
+   "emails": [
+    "info@humana-baby.am"
+   ],
+   "retail": {
+    "public": true,
+    "shop": "https://shop.humana-baby.am/en/shop/",
+    "note": {
+     "en": "Online shop with cart; office at 27/3 Azatutyan Ave, Yerevan; delivery terms on the site",
+     "hy": "Առցանց խանութ՝ զամբյուղով. գրասենյակ՝ Երևան, Ազատության պող. 27/3. առաքման պայմանները կայքում են"
+    }
+   },
+   "checked": "2026-11-30"
+  },
+  {
+   "name": {
+    "en": "ENEM & CO",
+    "hy": "ԷՆԵՄ ընդ Քո"
+   },
+   "kind": "importer",
+   "sells": {
+    "en": "Wholesale of European natural and organic hygiene and care products for newborns, babies, children and mothers",
+    "hy": "Նորածինների, երեխաների և մայրերի համար եվրոպական բնական և օրգանիկ հիգիենայի և խնամքի միջոցների մեծածախ մատակարարում"
+   },
+   "aisles": [
+    "baby",
+    "hygiene"
+   ],
+   "site": "https://enem.am/",
+   "contact": "https://enem.am/contact/",
+   "phones": [],
+   "emails": [
+    "info@enem.am"
+   ],
+   "retail": {
+    "public": false,
+    "note": {
+     "en": "Wholesale for shops, pharmacies and distributors only; no online shop. Office: 12 Gogol St, Yerevan",
+     "hy": "Միայն մեծածախ՝ խանութների, դեղատների և դիստրիբյուտորների համար, առցանց խանութ չկա։ Գրասենյակ՝ Երևան, Գոգոլի 12"
+    }
+   },
+   "checked": "2026-11-30"
+  },
+  {
+   "name": {
+    "en": "Natali Pharm",
+    "hy": "Նատալի Ֆարմ"
+   },
+   "kind": "importer",
+   "sells": {
+    "en": "Armenian representative of HiPP (named on HiPP's own site); pharmacy chain selling HiPP, Babynova, Meine Liebe and Merries baby food and diapers",
+    "hy": "HiPP-ի ներկայացուցիչը Հայաստանում (նշված HiPP-ի կայքում); դեղատների ցանց՝ HiPP, Babynova, Meine Liebe և Merries մանկական սնունդ և տակդիրներ"
+   },
+   "aisles": [
+    "baby"
+   ],
+   "brands": [
+    "HiPP",
+    "Հիփփ",
+    "Babynova",
+    "Meine Liebe",
+    "Merries"
+   ],
+   "site": "https://www.natalionline.am",
+   "contact": "https://www.natalionline.am/hy/contact",
+   "phones": [
+    "+374 41 333223",
+    "+374 55 333223",
+    "+374 55 720620"
+   ],
+   "emails": [],
+   "retail": {
+    "public": true,
+    "shop": "https://www.natalionline.am/hy/cart",
+    "note": {
+     "en": "120+ pharmacies across Armenia; online ordering and mobile app; delivery terms not stated",
+     "hy": "120+ դեղատուն ամբողջ Հայաստանում, առցանց պատվեր և բջջային հավելված, առաքման պայմանները նշված չեն"
+    }
+   },
+   "checked": "2026-11-30"
+  },
+  {
+   "name": {
+    "en": "Picant Ham",
+    "hy": "Պիկանտ Համ"
+   },
+   "kind": "producer",
+   "sells": {
+    "en": "Bakery: 30-40 kinds of bread, toast and sandwich bread, diet breads, pita, burger buns, bread sticks, cakes and pastries",
+    "hy": "Հացաբուլկեղեն՝ 30-40 տեսակի հաց, տոստի և սենդվիչի հաց, դիետիկ հաց, պիտա, բուրգերի բուլկի, ձողիկներ, տորթեր և խմորեղեն"
+   },
+   "aisles": [
+    "bakery"
+   ],
+   "brands": [
+    "Picant Ham",
+    "Պիկանտ Համ"
+   ],
+   "site": "https://picant.am",
+   "contact": "https://picant.am/contact",
+   "phones": [
+    "+374 10 252001",
+    "+374 10 254515",
+    "+374 91 254515"
+   ],
+   "emails": [
+    "sales@picant.am"
+   ],
+   "retail": {
+    "public": true,
+    "shop": "https://picant.am/cart",
+    "note": {
+     "en": "Online catalogue with cart; delivery in Yerevan or pick-up at the bakery (Babayan 3, Yerevan)",
+     "hy": "Առցանց կատալոգ՝ զամբյուղով. առաքում Երևանում կամ վերցնել արտադրամասից (Երևան, Բաբայան 3)"
+    }
+   },
+   "checked": "2026-11-30"
+  },
+  {
+   "name": {
+    "en": "Dan Dessert",
+    "hy": "Դան Դեսերտ"
+   },
+   "kind": "producer",
+   "sells": {
+    "en": "Cakes and pastries made in-house: wedding, children's and custom cakes, 85+ kinds",
+    "hy": "Սեփական արտադրության տորթեր և խմորեղեն՝ հարսանյաց, մանկական և պատվերով տորթեր, 85+ տեսակ"
+   },
+   "aisles": [
+    "bakery",
+    "sweets"
+   ],
+   "brands": [
+    "Dan Dessert",
+    "Դան Դեսերտ"
+   ],
+   "site": "https://dandessert.am",
+   "contact": "https://dandessert.am/%d5%b0%d5%a5%d5%bf%d5%a1%d5%a4%d5%a1%d6%80%d5%b1-%d5%af%d5%a1%d5%ba/",
+   "phones": [
+    "+374 77 390111",
+    "+374 10 390111",
+    "+374 96 390111"
+   ],
+   "retail": {
+    "public": true,
+    "shop": "https://dandessert.am/shop/",
+    "note": {
+     "en": "Online shop with delivery; flagship shop in Yerevan and 260+ sales points across Armenia",
+     "hy": "Առցանց խանութ՝ առաքմամբ. գլխավոր խանութ Երևանում և 260+ վաճառակետ ամբողջ Հայաստանում"
+    }
+   },
+   "emails": [],
+   "checked": "2026-11-30"
+  },
+  {
+   "name": {
+    "en": "Honey.am (Mer Sarer Holding)",
+    "hy": "Հանի.ամ (Մեր Սարեր Հոլդինգ)"
+   },
+   "kind": "producer",
+   "sells": {
+    "en": "Natural honey from Armenian highlands: raw, monofloral, polyfloral and cream honey, honey sticks, bee pollen, propolis, gift sets (26+ products)",
+    "hy": "Բնական մեղր Հայաստանի լեռնային շրջաններից՝ հում, միաբույս, բազմաբույս և կրեմ մեղր, մեղրի ձողիկներ, ծաղկափոշի, պրոպոլիս, նվերի հավաքածուներ (26+ արտադրանք)"
+   },
+   "aisles": [
+    "produce",
+    "grocery"
+   ],
+   "brands": [
+    "Honey.am",
+    "Հանի.ամ"
+   ],
+   "site": "https://honey.am",
+   "contact": "https://honey.am/contacts/",
+   "phones": [
+    "+374 77 526984"
+   ],
+   "emails": [
+    "sales@mersarer.com"
+   ],
+   "retail": {
+    "public": true,
+    "shop": "https://honey.am/online-shop/",
+    "note": {
+     "en": "Online shop with cart; delivery terms not stated",
+     "hy": "Առցանց խանութ՝ զամբյուղով, առաքման պայմանները նշված չեն"
+    }
+   },
+   "checked": "2026-11-30"
+  },
+  {
+   "name": {
+    "en": "Chirs.am",
+    "hy": "Չիրս.ամ"
+   },
+   "kind": "producer",
+   "sells": {
+    "en": "Armenian dried fruits and fruit kernels made in Araks village: apricot, peach, plum, berries, dried tomatoes, combo boxes, from 1 kg",
+    "hy": "Հայկական չրեր և կորիզներ՝ պատրաստված Արաքս գյուղում՝ ծիրան, դեղձ, սալոր, հատապտուղներ, չիր լոլիկ, կոմբո տուփեր, սկսած 1 կգ-ից"
+   },
+   "aisles": [
+    "produce"
+   ],
+   "brands": [
+    "Chirs",
+    "Չիրս"
+   ],
+   "site": "https://chirs.am",
+   "phones": [
+    "+374 94 301 358"
+   ],
+   "emails": [
+    "info@chirs.am"
+   ],
+   "retail": {
+    "public": true,
+    "shop": "https://chirs.am",
+    "note": {
+     "en": "Online cart, sold by weight from 1 kg; Yerevan delivery in 1–2 days for 1,000 ֏, free over 15,000 ֏ within Armenia",
+     "hy": "Առցանց զամբյուղ, վաճառվում է կշռով՝ 1 կգ-ից. առաքում Երևանում 1–2 օրում՝ 1000 ֏, 15000 ֏-ից ավելի պատվերի դեպքում՝ անվճար ամբողջ Հայաստանում"
+    }
+   },
+   "contact": null,
+   "checked": "2026-11-30"
+  },
+  {
+   "name": {
+    "en": "Ibari Group",
+    "hy": "Իբարի Գրուպ"
+   },
+   "kind": "producer",
+   "sells": {
+    "en": "Armenian jams and preserves, honey, dried fruits, teas, pomegranate wine and basmati rice under own brands",
+    "hy": "Հայկական մուրաբաներ և պահածոներ, մեղր, չրեր, թեյեր, նռան գինի և բասմատի բրինձ սեփական ապրանքանիշերով"
+   },
+   "aisles": [
+    "produce",
+    "grocery"
+   ],
+   "brands": [
+    "Beak Pick",
+    "Բիք Փիք",
+    "Coloreat",
+    "Wild Hive",
+    "Վայլդ Հայվ",
+    "Boon Bariq",
+    "Riceman",
+    "Mrgastan",
+    "Մրգաստան",
+    "RUBIN"
+   ],
+   "site": "https://ibari.am",
+   "contact": "https://ibari.am/?page_id=10576",
+   "phones": [
+    "+374 44 080109"
+   ],
+   "emails": [
+    "info@ibari.am"
+   ],
+   "checked": "2026-11-30"
+  },
+  {
+   "name": {
+    "en": "Gourmet Lab",
+    "hy": "Գուրմե Լաբ"
+   },
+   "kind": "producer",
+   "sells": {
+    "en": "Ararat Valley producer of dried fruits (additive-free apricots), sauces and appetizers, boiled and fire-grilled vegetables; retail and HoReCa lines",
+    "hy": "Արարատյան հովտի արտադրող՝ չրեր (առանց հավելումների ծիրան), սոուսներ և նախուտեստներ, եփած և կրակի վրա խորոված բանջարեղեն, մանրածախ և HoReCa շարքեր"
+   },
+   "aisles": [
+    "produce",
+    "grocery"
+   ],
+   "brands": [
+    "Gourmet Lab",
+    "Գուրմե Լաբ"
+   ],
+   "site": "https://gourmetlab.am",
+   "contact": "https://gourmetlab.am/en/contact",
+   "phones": [
+    "+374 77 081182"
+   ],
+   "emails": [
+    "info@gourmetlab.am"
+   ],
+   "checked": "2026-11-30"
+  },
+  {
+   "name": {
+    "en": "Sunkissed (ACMIN LLC)",
+    "hy": "Սանքիսդ (ԱԿՄԻՆ ՍՊԸ)"
+   },
+   "kind": "producer",
+   "sells": {
+    "en": "Hand-processed dried fruit (40+ kinds), dried vegetables and berries, alani, sujukh and candied cherries from Yeghegnadzor",
+    "hy": "Ձեռքով մշակված չրեր (40+ տեսակ), չորացրած բանջարեղեն և հատապտուղներ, ալանի, սուջուխ և մրգային կոնֆետներ Եղեգնաձորից"
+   },
+   "aisles": [
+    "produce"
+   ],
+   "brands": [
+    "Sunkissed",
+    "Սանքիսդ"
+   ],
+   "site": "http://sunkissed.am/",
+   "phones": [
+    "+374 91 384188"
+   ],
+   "emails": [
+    "sunkissed.arm@gmail.com"
+   ],
+   "retail": {
+    "public": false,
+    "note": {
+     "en": "Wholesale only: 3–5 kg boxes, price list on request; no online shop",
+     "hy": "Միայն մեծածախ՝ 3–5 կգ տուփեր, գնացուցակը՝ հարցմամբ, առցանց խանութ չկա"
+    }
+   },
+   "contact": null,
+   "checked": "2026-11-30"
+  },
+  {
+   "name": {
+    "en": "MANNA (Armenian Dried Fruits)",
+    "hy": "Մաննա (Հայկական չրեր)"
+   },
+   "kind": "producer",
+   "sells": {
+    "en": "Dried fruits direct from an Armavir producer: apricot, peach, apple, pear, plum, fig, raisins, cherry, quince, persimmon, apricot fruit leather; 14 kinds, 10 kg cartons",
+    "hy": "Չրեր անմիջապես Արմավիրի արտադրողից՝ ծիրան, դեղձ, խնձոր, տանձ, սալոր, թուզ, չամիչ, բալ, սերկևիլ, խուրմա, թթու լավաշ; 14 տեսակ, 10 կգ տուփեր"
+   },
+   "aisles": [
+    "produce"
+   ],
+   "brands": [
+    "MANNA",
+    "Մաննա"
+   ],
+   "site": "https://manna.am/en/",
+   "phones": [
+    "+374 94 318141"
+   ],
+   "emails": [
+    "infomannaexport@gmail.com"
+   ],
+   "retail": {
+    "public": false,
+    "note": {
+     "en": "Sold in 10 kg cartons, 10–14 days lead time, delivery agreed individually; no online shop",
+     "hy": "Վաճառվում է 10 կգ արկղերով, 10–14 օրում, առաքումը՝ պայմանավորվածությամբ, առցանց խանութ չկա"
+    }
+   },
+   "contact": null,
+   "checked": "2026-11-30"
+  },
+  {
+   "name": {
+    "en": "Atenk",
+    "hy": "Աթենք"
+   },
+   "kind": "producer",
+   "sells": {
+    "en": "Sausages (boiled, semi-smoked, raw-smoked), frankfurters, sujukh and basturma, frozen semi-finished meat products, canned meat, beer snacks; 250+ items",
+    "hy": "Երշիկներ (եփած, կիսաապխտած, հում ապխտած), նրբերշիկներ, սուջուխ և բաստուրմա, սառեցված մսային կիսաֆաբրիկատներ, պահածոներ, գարեջրի խորտիկներ, 250-ից ավելի անուն"
+   },
+   "aisles": [
+    "meat",
+    "frozen"
+   ],
+   "brands": [
+    "Atenk",
+    "Աթենք",
+    "Atenk Prime",
+    "Աթենք Պրայմ"
+   ],
+   "site": "https://atenk.am",
+   "contact": "https://atenk.am/contact",
+   "phones": [
+    "+374 60 434303"
+   ],
+   "emails": [
+    "info@atenk.am",
+    "sales@atenk.am"
+   ],
+   "retail": {
+    "public": true,
+    "shop": "https://atenk.am",
+    "note": {
+     "en": "37 own stores in Yerevan and the regions (10:00–21:00); orders on the site with Idram or card, delivery in Yerevan only",
+     "hy": "37 սեփական խանութ Երևանում և մարզերում (10:00–21:00). պատվեր կայքում՝ Idram-ով կամ քարտով, առաքում միայն Երևանում"
+    }
+   },
+   "checked": "2026-11-30"
+  },
+  {
+   "name": {
+    "en": "Bayazet Meat Products",
+    "hy": "Բայազետ Մսամթերք"
+   },
+   "kind": "producer",
+   "sells": {
+    "en": "Local-beef meat products from its own livestock farm: kyufta, sausages and other processed meat; online shop",
+    "hy": "Տեղական մսից մսամթերք սեփական անասնապահական տնտեսությունից՝ քյուֆթա, երշիկներ և այլ վերամշակված մսամթերք, առցանց խանութ"
+   },
+   "aisles": [
+    "meat"
+   ],
+   "brands": [
+    "Bayazet",
+    "Բայազետ"
+   ],
+   "site": "https://www.bayazet.am",
+   "contact": "https://www.bayazet.am/Contact",
+   "phones": [
+    "+374 11 555588",
+    "+374 93 004346"
+   ],
+   "emails": [
+    "info@bayazet.am",
+    "bayazetdelivery@gmail.com"
+   ],
+   "retail": {
+    "public": true,
+    "shop": "https://www.bayazet.am/Shop",
+    "note": {
+     "en": "Online shop with prices; delivery questions to bayazetdelivery@gmail.com; shops in Aramus (Kotayk) and Yerevan, Movses Khorenatsi 43/7",
+     "hy": "Առցանց խանութ՝ գներով. առաքման հարցերով՝ bayazetdelivery@gmail.com. Արամուս (Կոտայք) և Երևան, Մովսես Խորենացի 43/7"
+    }
+   },
+   "checked": "2026-11-30"
+  },
+  {
+   "name": {
+    "en": "Tamara Group",
+    "hy": "Թամարա"
+   },
+   "kind": "producer",
+   "sells": {
+    "en": "Ice cream (90+ kinds, cakes), deep-frozen semi-finished foods (dumplings and similar, beef-based), dairy, confectionery and biscuits",
+    "hy": "Պաղպաղակ (90-ից ավելի տեսակ, պաղպաղակ-տորթեր), խորը սառեցված կիսապատրաստվածքներ, կաթնամթերք, հրուշակեղեն և թխվածքաբլիթներ"
+   },
+   "aisles": [
+    "frozen",
+    "dairy",
+    "sweets"
+   ],
+   "brands": [
+    "Tamara",
+    "Թամարա",
+    "Tamara Food",
+    "Թամարա Ֆուդ",
+    "Bklik",
+    "Բկլիկ",
+    "Plombir",
+    "Պլոմբիր"
+   ],
+   "site": "https://tamaragroup.am",
+   "contact": "https://tamaragroup.am/contact",
+   "phones": [
+    "+374 10 251664",
+    "+374 93 949090"
+   ],
+   "emails": [
+    "info@tamaragroup.am",
+    "sales@tamaragroup.am"
+   ],
+   "retail": {
+    "public": true,
+    "shop": "https://tamaragroup.am/catalog",
+    "note": {
+     "en": "Online basket and quick order with delivery terms, but no prices shown: confirm by phone",
+     "hy": "Առցանց զամբյուղ և արագ պատվեր՝ առաքման պայմաններով, բայց գները նշված չեն. ճշտեք հեռախոսով"
+    }
+   },
+   "checked": "2026-11-30"
+  },
+  {
+   "name": {
+    "en": "Marila",
+    "hy": "Մարիլա"
+   },
+   "kind": "producer",
+   "sells": {
+    "en": "Sausages (doctor's, Gyumri, servelat, raw-smoked), basturma, smoked pork ribs, jerky, khinkali, chicken cutlets, plus dairy; made in Kapan, Syunik",
+    "hy": "Երշիկներ (բժշկական, գյումրի, սերվելատ, հում ապխտած), բաստուրմա, ապխտած խոզի կողեր, ջերկի, խինկալի, հավի կոտլետ, ինչպես նաև կաթնամթերք, արտադրվում է Կապանում, Սյունիք"
+   },
+   "aisles": [
+    "meat",
+    "dairy"
+   ],
+   "brands": [
+    "Marila",
+    "Մարիլա",
+    "Syunik",
+    "Սյունիք"
+   ],
+   "site": "https://marilallc.am",
+   "contact": "https://marilallc.am/contact/",
+   "phones": [
+    "+374 55 610004"
+   ],
+   "emails": [
+    "marilaltd@yandex.com"
+   ],
+   "retail": {
+    "public": false,
+    "note": {
+     "en": "Sold through partner shops only; no online shop. Call for the nearest outlet",
+     "hy": "Վաճառվում է միայն գործընկեր խանութներում, առցանց խանութ չկա։ Մոտակա վաճառակետը ճշտեք հեռախոսով"
+    }
+   },
+   "checked": "2026-11-30"
   }
  ]
 }

@@ -128,3 +128,53 @@ mark { background: var(--mark); color: inherit; border-radius: 2px; padding: 0 1
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 footer { margin-top: 32px; padding-bottom: 32px; }
 footer p { margin: 4px 0; }
+
+/* Page tabs shared by the supplier directory and the price search. */
+.tabs { display: flex; gap: 4px; margin-top: 14px; border-bottom: 1px solid var(--line); }
+.tabs a { padding: 8px 14px; margin-bottom: -1px; border-bottom: 3px solid transparent; font-weight: 600; text-decoration: none; color: var(--muted); }
+.tabs a:hover { color: var(--basalt); }
+.tabs a[aria-current="page"] { color: var(--teal); border-bottom-color: var(--teal); }
+
+.switch { display: inline-flex; align-items: center; gap: 10px; min-height: 34px; font-size: 0.875rem; cursor: pointer; }
+.switch[hidden] { display: none; }
+.switch input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.switch .track { flex: none; position: relative; width: 38px; height: 22px; border-radius: 999px; background: var(--line); transition: background 0.15s; }
+.switch .track::after { content: ""; position: absolute; top: 3px; left: 3px; width: 16px; height: 16px; border-radius: 50%; background: var(--card);
+  box-shadow: 0 1px 2px rgb(0 0 0 / 0.25); transition: transform 0.15s; }
+.switch input:checked + .track { background: var(--olive); }
+.switch input:checked + .track::after { transform: translateX(16px); }
+.switch input:focus-visible + .track { outline: 2px solid var(--teal); outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) { .switch .track, .switch .track::after { transition: none; } }
+
+.section-h { margin: 18px 0 8px; font-size: 0.8125rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); }
+/* Two scrollable rows on phones, a wrapping grid on wider screens. */
+.aisle-grid { display: grid; grid-auto-flow: column; grid-template-rows: repeat(2, auto); grid-auto-columns: 104px; gap: 8px;
+  overflow-x: auto; scrollbar-width: none; margin: 0 -16px; padding: 2px 16px 4px; }
+.aisle-grid::-webkit-scrollbar { display: none; }
+@media (min-width: 720px) {
+  .aisle-grid { grid-auto-flow: row; grid-template-rows: none; grid-template-columns: repeat(auto-fill, minmax(132px, 1fr)); overflow: visible; margin: 0; padding: 0; }
+}
+.aisle { display: grid; grid-template-columns: auto 1fr; grid-template-areas: "icon n" "name name"; align-items: center; gap: 2px 6px; text-align: left;
+  font: inherit; min-height: 64px; padding: 8px 10px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--card); color: var(--basalt); cursor: pointer; }
+.aisle:hover:not(:disabled) { border-color: var(--teal); }
+.aisle.on { background: var(--teal); border-color: var(--teal); color: var(--card); }
+.aisle:disabled { opacity: 0.45; cursor: default; }
+.aisle-icon { grid-area: icon; font-size: 1.375rem; line-height: 1; }
+.aisle-name { grid-area: name; font-size: 0.8125rem; font-weight: 600; line-height: 1.25; }
+.aisle .n { grid-area: n; justify-self: end; font-size: 0.75rem; font-variant-numeric: tabular-nums; opacity: 0.75; }
+
+.result-head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
+.link-btn { font: inherit; font-size: 0.8125rem; padding: 4px 0; border: 0; background: none; color: var(--teal); text-decoration: underline; cursor: pointer; }
+.link-btn[hidden] { display: none; }
+.price-link { display: inline-block; margin: 0 0 10px; font-weight: 600; }
+
+.supplier.home { border-color: color-mix(in srgb, var(--olive) 55%, var(--line)); }
+.badge { flex: none; font-size: 0.75rem; color: var(--muted); white-space: nowrap; }
+.badge::before { content: ""; display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 6px; }
+.tags { display: flex; flex-wrap: wrap; gap: 4px; margin: 2px 0; }
+.tag { font: inherit; font-size: 0.75rem; min-height: 26px; padding: 2px 8px; border: 0; border-radius: 999px; background: var(--teal-wash); color: var(--basalt); cursor: pointer; }
+.tag:hover { text-decoration: underline; }
+.retail { margin: 4px 0 0; font-size: 0.8125rem; color: var(--olive); }
+.retail.no { color: var(--muted); }
+.action.primary { background: var(--teal); border-color: var(--teal); color: var(--card); font-weight: 600; }
+.action.primary:hover { background: color-mix(in srgb, var(--teal) 85%, var(--basalt)); }
