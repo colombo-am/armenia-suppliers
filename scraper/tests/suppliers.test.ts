@@ -63,6 +63,14 @@ test("robots rules: named group, longest match, allow wins ties, wildcards", () 
   assert.equal(S.robotsAllows("User-agent: *\nAllow: /p\nDisallow: /p\n", "x", "/p"), true);
 });
 
+test("a site that shuts out ClaudeBot is not used (karg.am, 2026-11-30)", () => {
+  const karg = "User-agent: *\nAllow: /\nDisallow: /api/\nDisallow: /search?\n\nUser-agent: AhrefsBot\nDisallow: /\n\nUser-agent: ClaudeBot\nDisallow: /\n";
+  assert.equal(S.robotsAllows(karg, "colombo-am-research", "/company/1"), true);
+  assert.equal(S.allowedForUs(karg, "/company/1"), false);
+  assert.equal(S.allowedForUs("User-agent: *\nDisallow: /search?\n", "/company/1"), true);
+  assert.equal(S.allowedForUs("User-agent: *\nDisallow: /search?\n", "/search?q=x"), false);
+});
+
 test("robots sitemaps", () => {
   assert.deepEqual(S.robotsSitemaps("User-agent: *\nSitemap: https://x.am/sitemap.xml\nsitemap:https://x.am/s2.xml"), ["https://x.am/sitemap.xml", "https://x.am/s2.xml"]);
 });

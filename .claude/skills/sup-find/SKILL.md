@@ -17,7 +17,7 @@ The registry is `web/data/suppliers.json`; the page `web/suppliers.html` shows i
 | `validate` | Schema and duplicate check (same site host or same English name). Run it after every change. |
 | `gaps` | Suppliers per aisle, how many of them sell to private buyers, and entries with no aisle. Start here when no target is given. |
 | `leads [min] [category]` | Brands quoted in supermarket product names (Yerevan City and SAS data in `data/products.json`) that no registry entry names, with their top categories. For example, `leads 20 sausage`. Some quoted words are not brands (`«Բեկոն»`, `«Գունդ»`), so skip those. |
-| `check <url>` | Reads robots.txt, then, if robots.txt allows it, reads the page. Reports whether the site is already in the registry, the phones, emails and contact/about links it finds, shop links (cart, checkout) and the number of prices it found. Two requests at most. |
+| `check <url>` | Reads robots.txt, then, if robots.txt allows both our user agent and ClaudeBot (karg.am, for one, shuts ClaudeBot out), reads the page. Reports whether the site is already in the registry, the phones, emails and contact/about links it finds, shop links (cart, checkout) and the number of prices it found. Two requests at most. |
 | `add <file.json>` | Validates one entry or a list of entries and appends them. It stamps `checked` with today's date. It refuses the whole batch if anything is invalid. Write the file in the scratchpad, not in the repo. |
 
 `npm run check` runs the typecheck and all tests. Run it when you change code.
@@ -54,7 +54,10 @@ The registry is `web/data/suppliers.json`; the page `web/suppliers.html` shows i
    - "Made in Armenia" and export catalogues
    - news about factories opening
 4. **Supermarket labels.** A product page that names its importer or producer is a lead. Read only pages that robots.txt allows (check them with `check`).
-5. Compare every candidate with the registry by host (`check` reports `inRegistry`) and by name before you spend more time on it.
+5. **Official registers (dairy, meat, fish, eggs, honey).** The Food Safety Inspection Body lists every operator allowed to produce, process or store animal-origin food (snund.gov.am/ռեեստր → two Google Sheets, fetched as `export?format=csv` / `pub?output=csv`; docs.google.com allows it). `scraper/registers.ts` parses both, drops removed operators and feed, joins them on the taxpayer number and leaves out companies already in the registry (`taxId`, or a full name match). Names are in Russian: never publish an Armenian name transliterated from them; take both names from the company's own site.
+   Official Armenian names come from the state register: `scraper/eregister.ts` `lookup(taxId)` (e-register.moj.am; karg.am copies it but shuts out ClaudeBot, so never crawl karg.am). Drop companies the register marks as being wound up.
+6. **Spyur, for websites only.** Spyur's sitemap (`/sitemap/comp/cm/en/N.xml`) has every company's English slug, so register names can be matched offline (`translit.ts` `matchScore`). A company page then shows its website under "Site", and its activity links (`business_directory/bd/<id>`) are category pages listing every company in that category, which is how to reach aisles the registers do not cover. Crawl-delay is 10 s; paginated listings and search are disallowed. Never take phones or emails from Spyur.
+7. Compare every candidate with the registry by host (`check` reports `inRegistry`) and by name before you spend more time on it.
 
 You can work on several aisles at once by giving each subagent its own aisle. Each subagent returns entries plus the dead ends it found. Merge them yourself, then run `add` once.
 

@@ -19,7 +19,6 @@ import * as S from "./suppliers.ts";
 const ROOT = fileURLToPath(new URL("..", import.meta.url));
 const REGISTRY = `${ROOT}web/data/suppliers.json`;
 const PRODUCTS = `${ROOT}data/products.json`;
-const AGENT = "colombo-am-research";
 
 const readJson = <T>(path: string): T => JSON.parse(readFileSync(path, "utf8")) as T;
 const print = (v: unknown) => console.log(JSON.stringify(v, null, 1));
@@ -66,7 +65,7 @@ async function check(url: string | undefined): Promise<number> {
   const known = S.findByHost(readJson<S.Registry>(REGISTRY), url);
   const txt = await robots(page.origin);
   const report: Record<string, unknown> = { url, inRegistry: known?.name.en ?? null, robots: txt === null ? "unreadable" : txt ? "present" : "none" };
-  if (txt === null || !S.robotsAllows(txt, AGENT, page.pathname + page.search)) {
+  if (txt === null || !S.allowedForUs(txt, page.pathname + page.search)) {
     print({ ...report, allowed: txt === null ? "unknown" : false, note: "not fetched: robots.txt disallows it or could not be read" });
     return txt === null ? 1 : 0;
   }

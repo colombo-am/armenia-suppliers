@@ -1619,6 +1619,293 @@
     }
    },
    "checked": "2026-11-30"
+  },
+  {
+   "name": {
+    "en": "Borisovka",
+    "hy": "Բորիսովկա"
+   },
+   "kind": "producer",
+   "taxId": "09809491",
+   "sells": {
+    "en": "Cheese maker from Tsghuk village (Syunik): more than ten Armenian, Italian and Georgian cheeses (first Armenian mozzarella), dairy products, butter",
+    "hy": "Պանրագործ Ծղուկ գյուղից (Սյունիք)՝ տասից ավելի հայկական, իտալական և վրացական պանիրներ (Հայաստանում առաջին մոցարելլան), կաթնամթերք, կարագ"
+   },
+   "aisles": [
+    "dairy"
+   ],
+   "site": "https://borisovka.am",
+   "contact": null,
+   "phones": [
+    "+374 44 988300"
+   ],
+   "emails": [
+    "borisovka.disk@gmail.com"
+   ],
+   "retail": {
+    "public": true,
+    "note": {
+     "en": "Online catalogue with prices and a cart; delivers orders; office at Tumanyan St 12, Yerevan",
+     "hy": "Առցանց տեսականի գներով և զամբյուղով, առաքում; գրասենյակը՝ Երևան, Թումանյան 12"
+    },
+    "shop": "https://borisovka.am"
+   },
+   "checked": "2026-11-30"
+  },
+  {
+   "name": {
+    "en": "Alashkert Group",
+    "hy": "Ալաշկերտ Գրուպ"
+   },
+   "kind": "producer",
+   "taxId": "07201821",
+   "sells": {
+    "en": "Family cheese factory in Tashir (Lori): about fifteen cheeses — Lori, Alashkert, Chanakh, Chechil, Suluguni, Lalvar, Gouda, Maasdam",
+    "hy": "Ընտանեկան պանրագործարան Տաշիրում (Լոռի)՝ շուրջ տասնհինգ պանիր՝ Լոռի, Ալաշկերտ, Չանախ, Չեչիլ, Սուլուգունի, Լալվար, Գաուդա, Մաասդամ"
+   },
+   "aisles": [
+    "dairy"
+   ],
+   "brands": [
+    "Alashkert",
+    "Ալաշկերտ",
+    "Lalvar",
+    "Լալվար"
+   ],
+   "site": "https://www.alashkertgroup.info.am",
+   "contact": "https://www.alashkertgroup.info.am/contact/",
+   "phones": [
+    "+374 94 201594",
+    "+374 91 201594"
+   ],
+   "emails": [
+    "alashkertgroup@mail.ru"
+   ],
+   "checked": "2026-11-30"
+  },
+  {
+   "name": {
+    "en": "Bonilat",
+    "hy": "Բոնիլատ"
+   },
+   "kind": "producer",
+   "taxId": "05305089",
+   "sells": {
+    "en": "Dairy: milk, sour cream, cottage cheese, tan, kefir, yogurt, cream, matsun, strained matsun and cheeses",
+    "hy": "Կաթնամթերք՝ կաթ, թթվասեր, կաթնաշոռ, թան, կեֆիր, յոգուրտ, սերուցք, մածուն, քամած մածուն և պանիրներ"
+   },
+   "aisles": [
+    "dairy"
+   ],
+   "site": "https://bonilat.am",
+   "contact": "https://bonilat.am/contact-us/",
+   "phones": [
+    "+374 10 517707"
+   ],
+   "emails": [],
+   "checked": "2026-11-30"
+  },
+  {
+   "name": {
+    "en": "Sagati (Fish Armenia)",
+    "hy": "Սագատի (Fish Armenia)"
+   },
+   "kind": "producer",
+   "taxId": "03812527",
+   "sells": {
+    "en": "Rainbow trout farm in Sipanik village (Ararat): trout, ready fish products, also fry, fish feed and roe",
+    "hy": "Ծիածանափայլ իշխանի ձկնաբուծարան Սիփանիկ գյուղում (Արարատ)՝ իշխան, պատրաստի ձկնամթերք, նաև մանրաձուկ, ձկան կեր և ձկնկիթ"
+   },
+   "aisles": [
+    "fish"
+   ],
+   "site": "https://fisharmenia.am",
+   "contact": "https://fisharmenia.am/contact-us/",
+   "phones": [
+    "+374 60 610101"
+   ],
+   "emails": [
+    "info@fisharmenia.am"
+   ],
+   "checked": "2026-11-30"
+  },
+  {
+   "name": {
+    "en": "Spayka",
+    "hy": "Սպայկա"
+   },
+   "kind": "producer",
+   "taxId": "02228898",
+   "sells": {
+    "en": "Large exporter and grower: greenhouse vegetables, orchard fruit, a cheese factory; also freight transport",
+    "hy": "Խոշոր արտահանող և արտադրող՝ ջերմոցային բանջարեղեն, այգիների միրգ, պանրի գործարան; նաև բեռնափոխադրումներ"
+   },
+   "aisles": [
+    "produce",
+    "dairy"
+   ],
+   "site": "http://www.spayka.com",
+   "contact": null,
+   "phones": [
+    "+374 10 444 470"
+   ],
+   "emails": [
+    "spayka@spayka.com"
+   ],
+   "checked": "2026-11-30"
+  },
+  {
+   "name": {
+    "en": "Vanka (Vankafish)",
+    "hy": "Վանկա (Vankafish)"
+   },
+   "kind": "producer",
+   "taxId": "04725874",
+   "sells": {
+    "en": "Rainbow trout farm in Hovtashat (Ararat), about 600 t a year: chilled and frozen trout, mostly exported to Russia and the CIS",
+    "hy": "Ծիածանափայլ իշխանի ձկնաբուծարան Հովտաշատում (Արարատ), տարեկան մոտ 600 տ՝ սառեցրած և սառը իշխան, հիմնականում արտահանում Ռուսաստան և ԱՊՀ"
+   },
+   "aisles": [
+    "fish"
+   ],
+   "site": "https://vankafish.com",
+   "contact": "https://vankafish.com/contact/",
+   "phones": [
+    "+374 44 040040",
+    "+374 33 240024"
+   ],
+   "emails": [
+    "ceo@vankafish.com"
+   ],
+   "checked": "2026-11-30"
+  },
+  {
+   "name": {
+    "en": "Kara yev Karen",
+    "hy": "Կառա և Կարեն"
+   },
+   "kind": "producer",
+   "taxId": "06901249",
+   "sells": {
+    "en": "Vanadzor dairy: Narine probiotic sour-milk drink, tan, butter, strained matsun, sour cream, some cheese",
+    "hy": "Վանաձորի կաթնամթերք՝ «Նարինե» կաթնաթթվային մթերք, թան, կարագ, քամած մածուն, սեր, քիչ քանակով պանիր"
+   },
+   "aisles": [
+    "dairy"
+   ],
+   "brands": [
+    "Narine",
+    "Նարինե"
+   ],
+   "site": "https://www.karaevkaren.com",
+   "contact": "https://www.karaevkaren.com/contact-us/",
+   "phones": [
+    "+374 99 100319",
+    "+374 93 772080"
+   ],
+   "emails": [
+    "k_ghukasyan@yahoo.com"
+   ],
+   "checked": "2026-11-30"
+  },
+  {
+   "name": {
+    "en": "Art Fish",
+    "hy": "Art Fish"
+   },
+   "kind": "producer",
+   "sells": {
+    "en": "Armenian trout and sturgeon, red and black caviar: chilled and frozen whole fish, fillet and steaks, mainly for export and professional buyers",
+    "hy": "Հայկական իշխան և թառափ, կարմիր և սև ձկնկիթ՝ սառը և սառեցված ամբողջական ձուկ, ֆիլե և սթեյք, հիմնականում արտահանման և մասնագիտական գնորդների համար"
+   },
+   "aisles": [
+    "fish"
+   ],
+   "site": "https://artfish.am",
+   "contact": "https://artfish.am/en/contacts",
+   "phones": [
+    "+374 55 627007",
+    "+374 55 827007"
+   ],
+   "emails": [
+    "artyomt043@gmail.com",
+    "svet.fish3@gmail.com"
+   ],
+   "checked": "2026-11-30"
+  },
+  {
+   "name": {
+    "en": "Armimport",
+    "hy": "Արմիմպորտ"
+   },
+   "kind": "importer",
+   "sells": {
+    "en": "Food importer from the USA and EU since 2014, wholesale to supermarkets and HoReCa: avocado and olive oil, nuts, energy drinks and more",
+    "hy": "Սննդամթերքի ներմուծող ԱՄՆ-ից և ԵՄ-ից 2014-ից, մեծածախ՝ սուպերմարկետներին և HoReCa-ին՝ ավոկադոյի և ձիթապտղի յուղ, ընկույզ, էներգետիկ ըմպելիքներ և այլն"
+   },
+   "aisles": [
+    "grocery",
+    "snacks",
+    "drinks"
+   ],
+   "brands": [
+    "Blue Diamond",
+    "Բլյու Դայմոնդ",
+    "Bragg",
+    "Բրեգ",
+    "C4",
+    "Սի4"
+   ],
+   "site": "https://armimport.com",
+   "contact": "https://armimport.com/pages/contact",
+   "phones": [
+    "+374 94 93 93 63"
+   ],
+   "emails": [
+    "info@armimport.com"
+   ],
+   "checked": "2026-11-30"
+  },
+  {
+   "name": {
+    "en": "Marnik",
+    "hy": "Մառնիկ"
+   },
+   "kind": "importer",
+   "taxId": "05304525",
+   "sells": {
+    "en": "Exclusive importer of Finnish Valio dairy (butter, cream cheese, processed cheese, cream) and maker of the Armenian Finny brand",
+    "hy": "Ֆիննական Valio կաթնամթերքի (կարագ, սերուցքային և հալած պանիր, սերուցք) բացառիկ ներմուծող և հայկական Finny ապրանքանիշի արտադրող"
+   },
+   "aisles": [
+    "dairy"
+   ],
+   "brands": [
+    "Valio",
+    "Վալիո",
+    "Finny",
+    "Ֆիննի",
+    "Oltermanni",
+    "Օլտերմաննի"
+   ],
+   "site": "https://marnik.am",
+   "contact": null,
+   "phones": [
+    "+374 60 711711",
+    "+374 60 722722",
+    "+374 99 276911"
+   ],
+   "emails": [
+    "info@marnik.am"
+   ],
+   "retail": {
+    "public": true,
+    "note": {
+     "en": "Brand shop at Hakob Hakobyan St 1/3 (+374 99 276911); office in Mayakovski village, Kotayk",
+     "hy": "Ֆիրմային խանութ՝ Հակոբ Հակոբյան 1/3 (+374 99 276911); գրասենյակը՝ Մայակովսկի գյուղ, Կոտայք"
+    }
+   },
+   "checked": "2026-11-30"
   }
  ]
 }

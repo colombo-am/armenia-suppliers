@@ -32,6 +32,8 @@ export interface Supplier {
   phones: string[];
   emails: string[];
   retail?: Retail;
+  /** Armenian taxpayer number (ՀՎՀՀ, 8 digits) as the official registers give it; joins entries with register rows. */
+  taxId?: string;
   /** Date (YYYY-MM-DD) the entry was last checked on the supplier's own site. */
   checked?: string;
 }
@@ -90,6 +92,7 @@ export function supplierProblems(s: unknown): string[] {
     out.push(`aisles must be a non-empty list from: ${AISLES.join(", ")}`);
   }
   if (s.brands !== undefined && (!Array.isArray(s.brands) || !s.brands.every(isText))) out.push("brands must be non-empty texts");
+  if (s.taxId !== undefined && !(typeof s.taxId === "string" && /^\d{8}$/u.test(s.taxId))) out.push("taxId must be 8 digits");
   if (s.checked !== undefined && !(typeof s.checked === "string" && DATE.test(s.checked))) out.push("checked must be YYYY-MM-DD");
   return [...out, ...retailProblems(s.retail)];
 }
@@ -177,6 +180,17 @@ export function robotsAllows(txt: string, agent: string, path: string): boolean 
   }
   return best?.allow ?? true;
 }
+
+/** Agents whose robots.txt rules all apply to this project: its own user agent and the crawler Claude runs as. */
+export const AGENTS = ["colombo-am-research", "ClaudeBot"];
+
+/**
+ * Whether robots.txt lets every one of `AGENTS` fetch `path`; a site that shuts out ClaudeBot is not
+ * used even though the project sends its own user agent.
+ *
+ * @example allowedForUs("User-agent: ClaudeBot\nDisallow: /", "/") // false
+ */
+export const allowedForUs = (txt: string, path: string): boolean => AGENTS.every((a) => robotsAllows(txt, a, path));
 
 /** Sitemap URLs that robots.txt names. */
 export const robotsSitemaps = (txt: string): string[] => [...txt.matchAll(/^\s*sitemap\s*:\s*(\S+)/gimu)].map((m) => m[1]!);

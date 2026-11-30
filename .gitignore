@@ -4,3 +4,4 @@ __pycache__/
 scraper/.cache_*/
 node_modules/
 web/js/
+data/leads/
