@@ -11,6 +11,9 @@
     "hy": "Կաթնամթերք",
     "en": "Dairy"
    },
+   "aisles": [
+    "dairy"
+   ],
    "site": "https://ashtarakkat.am",
    "contact": "https://ashtarakkat.am/contacts/",
    "phones": [
@@ -28,6 +31,9 @@
     "hy": "Կաթնամթերք",
     "en": "Dairy"
    },
+   "aisles": [
+    "dairy"
+   ],
    "site": "https://dili.am",
    "contact": "https://dili.am/hy/contacts",
    "phones": [
@@ -46,6 +52,9 @@
     "hy": "Կաթնամթերք",
     "en": "Dairy"
    },
+   "aisles": [
+    "dairy"
+   ],
    "site": "https://mariannadairy.com",
    "contact": "https://mariannadairy.com/contacts",
    "phones": [
@@ -63,6 +72,9 @@
     "hy": "Գարեջուր",
     "en": "Beer"
    },
+   "aisles": [
+    "alcohol"
+   ],
    "site": "https://kilikia.am",
    "contact": null,
    "phones": [
@@ -84,6 +96,9 @@
     "hy": "Հանքային ջուր",
     "en": "Mineral water"
    },
+   "aisles": [
+    "drinks"
+   ],
    "site": "https://jermukgroup.am",
    "contact": "https://jermukgroup.am/contact/",
    "phones": [],
@@ -99,6 +114,9 @@
     "hy": "Ալյուր (մեծածախ և մանրածախ)",
     "en": "Flour (wholesale and retail)"
    },
+   "aisles": [
+    "grocery"
+   ],
    "site": "https://tamgrain.am",
    "contact": "https://tamgrain.am/hy/contact",
    "phones": [
@@ -118,6 +136,9 @@
     "hy": "Ալյուր, կեր",
     "en": "Flour, animal feed"
    },
+   "aisles": [
+    "grocery"
+   ],
    "site": "https://modusgranum.am",
    "contact": null,
    "phones": [],
@@ -148,6 +169,9 @@
     "hy": "Սուրճ",
     "en": "Coffee"
    },
+   "aisles": [
+    "coffee-tea"
+   ],
    "site": "https://www.kaffa.am",
    "contact": null,
    "phones": [
@@ -169,6 +193,9 @@
     "hy": "Սուրճ",
     "en": "Coffee"
    },
+   "aisles": [
+    "coffee-tea"
+   ],
    "site": "https://royalarmenia.coffee",
    "contact": "https://royalarmenia.coffee/en/contact-us/",
    "phones": [
@@ -186,6 +213,9 @@
     "hy": "Լվացող և մաքրող միջոցներ",
     "en": "Detergents and cleaning products"
    },
+   "aisles": [
+    "household"
+   ],
    "site": "https://grom.am",
    "contact": "https://grom.am/contact/",
    "phones": [
@@ -203,6 +233,9 @@
     "hy": "Մաքրող և ախտահանող միջոցներ",
     "en": "Cleaning and disinfecting products"
    },
+   "aisles": [
+    "household"
+   ],
    "site": "https://lilus.am",
    "contact": "https://lilus.am/arm/Հետադարձ-Կապ",
    "phones": [
@@ -222,6 +255,10 @@
     "hy": "Փաթեթավորում, տնային ապրանքներ",
     "en": "Packaging, household goods"
    },
+   "aisles": [
+    "homeware",
+    "household"
+   ],
    "site": "https://www.ecoform.am",
    "contact": "https://www.ecoform.am/hy/contact-us",
    "phones": [],
@@ -237,6 +274,11 @@
     "hy": "Nestlé-ի բաշխում՝ սուրճ, փաթիլներ, շոկոլադ",
     "en": "Nestlé distribution: coffee, cereals, chocolate"
    },
+   "aisles": [
+    "coffee-tea",
+    "grocery",
+    "sweets"
+   ],
    "site": "https://premierfoods.am",
    "contact": null,
    "phones": [],
@@ -267,6 +309,10 @@
     "hy": "HoReCa. իտալական, ռուսական, իսպանական մթերք և գինի",
     "en": "HoReCa: Italian, Russian, Spanish food and wine"
    },
+   "aisles": [
+    "grocery",
+    "alcohol"
+   ],
    "site": "http://foodservice.am",
    "contact": "http://foodservice.am#contact",
    "phones": [
@@ -287,6 +333,10 @@
     "hy": "Հացահատիկ, համեմունք, թեյ",
     "en": "Grains, spices, tea"
    },
+   "aisles": [
+    "grocery",
+    "coffee-tea"
+   ],
    "site": "https://www.maranik.am",
    "contact": "https://www.maranik.am#contact",
    "phones": [],
@@ -321,6 +371,9 @@
     "hy": "Առանց գլյուտենի և դիետիկ մթերք (Schär, Nordic)",
     "en": "Gluten-free and dietary food (Schär, Nordic)"
    },
+   "aisles": [
+    "grocery"
+   ],
    "site": "https://sedarsgroup.com/en/",
    "contact": "https://sedarsgroup.com/en/contacts",
    "phones": [
@@ -338,6 +391,10 @@
     "hy": "P&G ապրանքանիշեր (Ariel, Fairy, Always), շարժիչի յուղեր",
     "en": "P&G brands (Ariel, Fairy, Always), engine oils"
    },
+   "aisles": [
+    "household",
+    "hygiene"
+   ],
    "site": "https://arge.am",
    "contact": "https://arge.am/contact/",
    "phones": [
@@ -355,6 +412,10 @@
     "hy": "Կենցաղային քիմիա, տնային ապրանքներ",
     "en": "Household chemicals, home goods"
    },
+   "aisles": [
+    "household",
+    "homeware"
+   ],
    "site": "https://gava.am",
    "contact": "https://gava.am/hy/contact",
    "phones": [
@@ -373,6 +434,9 @@
     "hy": "Զովացուցիչ ըմպելիքներ, հյութեր",
     "en": "Soft drinks, juices"
    },
+   "aisles": [
+    "drinks"
+   ],
    "site": "https://am.coca-colahellenic.com",
    "contact": "https://am.coca-colahellenic.com/hy/contact-us",
    "phones": [],
@@ -388,6 +452,9 @@
     "hy": "Շոկոլադ, հրուշակեղեն",
     "en": "Chocolate, confectionery"
    },
+   "aisles": [
+    "sweets"
+   ],
    "site": "https://www.ycc.am/en",
    "contact": "https://www.ycc.am/en/contact",
    "phones": [
@@ -405,6 +472,9 @@
     "hy": "Սուրճ, նաև գնորդի սեփական պիտակով",
     "en": "Coffee, also under the buyer's own label"
    },
+   "aisles": [
+    "coffee-tea"
+   ],
    "site": "http://www.cafedubrazil.am",
    "contact": "http://www.cafedubrazil.am/Home/Contact",
    "phones": [],
@@ -420,6 +490,9 @@
     "hy": "Թեյ, բուսական թեյեր",
     "en": "Tea, herbal teas"
    },
+   "aisles": [
+    "coffee-tea"
+   ],
    "site": "https://mountea.am",
    "contact": "https://mountea.am/#contact",
    "phones": [
@@ -439,6 +512,11 @@
     "hy": "Հրուշակեղեն, սուրճ, թեյ, ալկոհոլային խմիչքներ",
     "en": "Confectionery, coffee, tea, alcoholic drinks"
    },
+   "aisles": [
+    "sweets",
+    "coffee-tea",
+    "alcohol"
+   ],
    "site": "https://www.sovrano.am",
    "contact": "https://www.sovrano.am/contact-us/",
    "phones": [
@@ -458,6 +536,9 @@
     "hy": "Ալկոհոլային խմիչքներ",
     "en": "Alcoholic drinks"
    },
+   "aisles": [
+    "alcohol"
+   ],
    "site": "https://andaco.am",
    "contact": "https://andaco.am/#contact",
    "phones": [
@@ -475,6 +556,10 @@
     "hy": "Ալկոհոլային և զովացուցիչ ըմպելիքներ",
     "en": "Spirits and soft drinks"
    },
+   "aisles": [
+    "alcohol",
+    "drinks"
+   ],
    "site": "https://spirits.azabutrading.com",
    "contact": "https://spirits.azabutrading.com/contact-us/",
    "phones": [],
@@ -492,6 +577,9 @@
     "hy": "Ձուկ և ծովամթերք (ներմուծում և վերամշակում)",
     "en": "Fish and seafood (imports and processes)"
    },
+   "aisles": [
+    "fish"
+   ],
    "site": "https://www.oceanfish.am",
    "contact": "https://www.oceanfish.am/HY/ContactUs",
    "phones": [
@@ -509,6 +597,10 @@
     "hy": "Կաթնամթերք և այլ փաթեթավորված սննդամթերք",
     "en": "Dairy and other packaged food"
    },
+   "aisles": [
+    "dairy",
+    "grocery"
+   ],
    "site": "https://novexgroup.am",
    "contact": "https://novexgroup.am/hy/contact",
    "phones": [
@@ -528,6 +620,10 @@
     "hy": "Շոկոլադ, սուրճ",
     "en": "Chocolate, coffee"
    },
+   "aisles": [
+    "sweets",
+    "coffee-tea"
+   ],
    "site": "https://marseral.am",
    "contact": "https://marseral.am/contact-us/",
    "phones": [],
@@ -545,6 +641,9 @@
     "hy": "Սուրճ, սրճեփ մեքենաներ",
     "en": "Coffee, coffee machines"
    },
+   "aisles": [
+    "coffee-tea"
+   ],
    "site": "https://sangatrade.com",
    "contact": "https://sangatrade.com/contact/",
    "phones": [
@@ -564,6 +663,9 @@
     "hy": "Հրուշակեղեն (KDV խումբ, կայքը խմբինն է)",
     "en": "Confectionery (KDV group; site is the group's)"
    },
+   "aisles": [
+    "sweets"
+   ],
    "site": "https://kdv-group.com/ru",
    "contact": "https://kdv-group.com/ru/contacts",
    "phones": [],
@@ -579,6 +681,10 @@
     "hy": "Թեյ, կոսմետիկա",
     "en": "Tea, cosmetics"
    },
+   "aisles": [
+    "coffee-tea",
+    "hygiene"
+   ],
    "site": "http://www.esting.am",
    "contact": "http://www.esting.am/contacts.html",
    "phones": [],
@@ -624,6 +730,10 @@
     "hy": "Կենցաղային և հիգիենայի ապրանքներ (Tork)",
     "en": "Household and hygiene supplies (Tork)"
    },
+   "aisles": [
+    "household",
+    "hygiene"
+   ],
    "site": "https://www.sdm.am/hy",
    "contact": "https://www.sdm.am/hy/contacts",
    "phones": [
@@ -641,6 +751,9 @@
     "hy": "Սանիտարական և հիգիենայի ապրանքներ",
     "en": "Sanitary and hygiene products"
    },
+   "aisles": [
+    "hygiene"
+   ],
    "site": "https://arvaprof.am",
    "contact": "https://arvaprof.am/contact-us/",
    "phones": [
@@ -660,6 +773,10 @@
     "hy": "Սափրվելու, հիգիենայի և տնային ապրանքներ",
     "en": "Shaving, hygiene and household goods"
    },
+   "aisles": [
+    "hygiene",
+    "household"
+   ],
    "site": "https://starke-asia.com/en",
    "contact": "https://starke-asia.com/en/contact",
    "phones": [],
@@ -675,6 +792,9 @@
     "hy": "Հիգիենայի ապրանքներ, կոսմետիկա",
     "en": "Hygiene products, cosmetics"
    },
+   "aisles": [
+    "hygiene"
+   ],
    "site": "https://www.cfcom.am",
    "contact": null,
    "phones": [],
