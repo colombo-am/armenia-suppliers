@@ -10,7 +10,7 @@ from Armenian **importers and producers**:
   catalogue (its own imports can't be told apart). Items are never merged by name: each result is one
   seller's listing, linked to its page.
 
-Not published; see `SOURCES.md` for which sources are used and why.
+Published at https://colombo-am.github.io/armenia-suppliers/ (deployed from `develop` by `.github/workflows/pages.yml`); see `SOURCES.md` for which sources are used and why.
 
 To grow the registry, start Claude Code in this folder and run `/sup-find [product | brand | aisle]`
 (`.claude/skills/sup-find/`).
