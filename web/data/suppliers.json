@@ -1906,6 +1906,757 @@
     }
    },
    "checked": "2026-11-30"
+  },
+  {
+   "name": {
+    "en": "Eraskh Wine Factory",
+    "hy": "Eraskh Wine Factory"
+   },
+   "kind": "producer",
+   "sells": {
+    "en": "Brandy, vodka, wine, whisky, liqueur",
+    "hy": "Կոնյակ, օղի, գինի, վիսկի, լիկյոր"
+   },
+   "aisles": [
+    "alcohol"
+   ],
+   "site": "https://eraskhwine.com",
+   "contact": "https://eraskhwine.com/kontaktyi/",
+   "phones": [
+    "+374 94 449084",
+    "+374 94 405767",
+    "+374 93 405767"
+   ],
+   "emails": [
+    "info@eraskhwine.com"
+   ],
+   "checked": "2026-12-01"
+  },
+  {
+   "name": {
+    "en": "Ararat Wine Factory",
+    "hy": "Արարատի գինու կոնյակի գործարան"
+   },
+   "kind": "producer",
+   "sells": {
+    "en": "Brandy and vodka",
+    "hy": "Կոնյակ, օղի"
+   },
+   "aisles": [
+    "alcohol"
+   ],
+   "site": "https://araratwinecognac.com",
+   "contact": "https://araratwinecognac.com/am/contact/index.php",
+   "phones": [
+    "+374 98 454548",
+    "+374 93 703377",
+    "+374 77 454508"
+   ],
+   "emails": [
+    "sales@araratwinecognac.com",
+    "marketing@araratwinecognac.com",
+    "support@araratwinecognac.com"
+   ],
+   "checked": "2026-12-01"
+  },
+  {
+   "name": {
+    "en": "Avshar Wine Factory",
+    "hy": "Ավշարի գինու գործարան"
+   },
+   "kind": "producer",
+   "sells": {
+    "en": "Vodka and brandy",
+    "hy": "Օղի, կոնյակ"
+   },
+   "aisles": [
+    "alcohol"
+   ],
+   "site": "https://avshar-wine.am",
+   "contact": null,
+   "phones": [
+    "+374 10 577852"
+   ],
+   "emails": [
+    "contact@avshar-wine.am"
+   ],
+   "checked": "2026-12-01"
+  },
+  {
+   "name": {
+    "en": "Vedi Alco",
+    "hy": "Վեդի Ալկո"
+   },
+   "kind": "producer",
+   "sells": {
+    "en": "Wine, brandy, vodka",
+    "hy": "Գինի, կոնյակ, օղի"
+   },
+   "aisles": [
+    "alcohol"
+   ],
+   "site": "https://www.vedi-alco.am",
+   "contact": "https://www.vedi-alco.am/hy/contact",
+   "phones": [
+    "+374 10 547401",
+    "+374 10 547402",
+    "+374 10 547403"
+   ],
+   "emails": [],
+   "checked": "2026-12-01"
+  },
+  {
+   "name": {
+    "en": "Gyumri-Garejour",
+    "hy": "Գյումրի-Գարեջուր"
+   },
+   "kind": "producer",
+   "sells": {
+    "en": "Beer (Gyumri, Ararat, Aleksandrapol)",
+    "hy": "Գարեջուր (Գյումրի, Արարատ, Ալեքսանդրապոլ)"
+   },
+   "aisles": [
+    "alcohol",
+    "drinks"
+   ],
+   "site": "https://www.gyumribeer.am",
+   "contact": null,
+   "phones": [
+    "+374 10 319350",
+    "+374 31 242722"
+   ],
+   "emails": [
+    "info@gyumribeer.am"
+   ],
+   "checked": "2026-12-01"
+  },
+  {
+   "name": {
+    "en": "Kellers",
+    "hy": "Kellers"
+   },
+   "kind": "producer",
+   "sells": {
+    "en": "Beer from the Sevan brewery",
+    "hy": "Գարեջուր Սևանի գարեջրատնից"
+   },
+   "aisles": [
+    "alcohol",
+    "drinks"
+   ],
+   "site": "https://kellers.am",
+   "contact": "https://kellers.am/hy/contacts",
+   "phones": [
+    "+374 55 350011",
+    "+374 55 360011"
+   ],
+   "emails": [
+    "info@kellers.am"
+   ],
+   "checked": "2026-12-01"
+  },
+  {
+   "name": {
+    "en": "Lusarev",
+    "hy": "Lusarev"
+   },
+   "kind": "producer",
+   "sells": {
+    "en": "Organic grape wine and sparkling wine",
+    "hy": "Օրգանական խաղողից գինի, փրփրուն գինի"
+   },
+   "aisles": [
+    "alcohol"
+   ],
+   "site": "https://lusarev.am",
+   "contact": null,
+   "phones": [
+    "+374 95 880004",
+    "+374 95 880880"
+   ],
+   "emails": [],
+   "checked": "2026-12-01"
+  },
+  {
+   "name": {
+    "en": "Artashat-Vincon",
+    "hy": "Արտաշատ-Վինկոն"
+   },
+   "kind": "producer",
+   "sells": {
+    "en": "Brandy, vodka, wine",
+    "hy": "Կոնյակ, օղի, գինի"
+   },
+   "aisles": [
+    "alcohol"
+   ],
+   "site": "https://www.artashat-vincon.am",
+   "contact": null,
+   "phones": [
+    "+374 60 656066",
+    "+374 60 655030"
+   ],
+   "emails": [],
+   "checked": "2026-12-01"
+  },
+  {
+   "name": {
+    "en": "Manukyan Brandy",
+    "hy": "Մանուկյան Բրենդի"
+   },
+   "kind": "producer",
+   "sells": {
+    "en": "Wine and brandy",
+    "hy": "Գինի, կոնյակ"
+   },
+   "aisles": [
+    "alcohol"
+   ],
+   "site": "https://manukyanbrandy.am",
+   "contact": "https://manukyanbrandy.am/hy/contact",
+   "phones": [
+    "+374 93 999930"
+   ],
+   "emails": [
+    "info@manukyanbrandy.am"
+   ],
+   "checked": "2026-12-01"
+  },
+  {
+   "name": {
+    "en": "Adamium",
+    "hy": "Ադամիում"
+   },
+   "kind": "importer",
+   "sells": {
+    "en": "Imported alcoholic drinks, wine, beer, vodka",
+    "hy": "Ներմուծված ալկոհոլային խմիչքներ, գինի, գարեջուր, օղի"
+   },
+   "aisles": [
+    "alcohol",
+    "drinks"
+   ],
+   "site": "https://www.adamium.com",
+   "contact": "https://www.adamium.com/contact",
+   "phones": [
+    "+374 60 434538",
+    "+374 60 434526",
+    "+374 60 434503"
+   ],
+   "emails": [
+    "info@adamium.com",
+    "import@adamium.com"
+   ],
+   "retail": {
+    "public": true,
+    "shop": "https://www.adamium.com/shops",
+    "note": {
+     "en": "own branded stores in Yerevan",
+     "hy": "սեփական ֆիրմային խանութներ Երևանում"
+    }
+   },
+   "checked": "2026-12-01"
+  },
+  {
+   "name": {
+    "en": "SISNatural",
+    "hy": "SISNatural"
+   },
+   "kind": "producer",
+   "sells": {
+    "en": "Juices, jams, canned vegetables",
+    "hy": "Հյութեր, ջեմեր, բանջարեղենային պահածոներ"
+   },
+   "aisles": [
+    "drinks",
+    "grocery"
+   ],
+   "site": "https://www.sisnatural.am",
+   "contact": "https://www.sisnatural.am/am/contact-us",
+   "phones": [
+    "+374 11 650650"
+   ],
+   "emails": [
+    "info@sisnatural.am"
+   ],
+   "checked": "2026-12-01"
+  },
+  {
+   "name": {
+    "en": "Bio-Chem",
+    "hy": "Բիո-Քիմ"
+   },
+   "kind": "producer",
+   "sells": {
+    "en": "Hair dye, bleach, shampoos, cosmetic milk",
+    "hy": "Մազերի ներկ, գունաթափիչ, շամպուններ, կոսմետիկ կաթ"
+   },
+   "aisles": [
+    "hygiene"
+   ],
+   "site": "https://www.biochem.am",
+   "contact": "https://www.biochem.am/hy/contacts",
+   "phones": [
+    "+374 10 425679",
+    "+374 10 425667"
+   ],
+   "emails": [
+    "info@biochem.am"
+   ],
+   "checked": "2026-12-01"
+  },
+  {
+   "name": {
+    "en": "Borbor Aqua",
+    "hy": "Բոռբոռ Ակվա"
+   },
+   "kind": "producer",
+   "sells": {
+    "en": "Bottled natural spring water (0.33 L to 19 L), including a children's water",
+    "hy": "Շշալցված բնական աղբյուրի ջուր (0.33-ից 19 լիտր), այդ թվում՝ մանկական"
+   },
+   "aisles": [
+    "drinks"
+   ],
+   "brands": [
+    "Borbor Aqua",
+    "Բոռբոռ Ակվա"
+   ],
+   "site": "https://borboraqua.com",
+   "contact": null,
+   "phones": [
+    "+374 33 000401",
+    "+374 41 012004"
+   ],
+   "emails": [
+    "info@borboraqua.am",
+    "borboraqua.am@gmail.com"
+   ],
+   "retail": {
+    "public": true,
+    "shop": "https://borboraqua.com",
+    "note": {
+     "en": "online shop with cart and delivery line",
+     "hy": "առցանց խանութ զամբյուղով և առաքման գիծ"
+    }
+   },
+   "checked": "2026-12-01"
+  },
+  {
+   "name": {
+    "en": "Zovq Water",
+    "hy": "Զովք"
+   },
+   "kind": "producer",
+   "sells": {
+    "en": "Zovq drinking water (19 L and smaller); online shop also sells coffee, tea, sweets, juices and household goods",
+    "hy": "«Զովք» խմելու ջուր (19 լ և փոքր տարողություններ); առցանց խանութում նաև սուրճ, թեյ, քաղցրավենիք, հյութեր և տնտեսական ապրանքներ"
+   },
+   "aisles": [
+    "drinks"
+   ],
+   "brands": [
+    "Zovq",
+    "Զովք"
+   ],
+   "site": "https://zovqwater.am",
+   "contact": "https://zovqwater.am/contact-us/",
+   "phones": [
+    "+374 41 515515"
+   ],
+   "emails": [
+    "info@zovqwater.am"
+   ],
+   "retail": {
+    "public": true,
+    "shop": "https://zovqwater.am/shop/",
+    "note": {
+     "en": "online shop with cart",
+     "hy": "առցանց խանութ զամբյուղով"
+    }
+   },
+   "checked": "2026-12-01"
+  },
+  {
+   "name": {
+    "en": "Marmara Tea",
+    "hy": "Marmara Tea"
+   },
+   "kind": "producer",
+   "sells": {
+    "en": "Armenian-made organic herbal teas and natural cosmetics",
+    "hy": "Հայկական արտադրության օրգանական թեյեր և բնական կոսմետիկա"
+   },
+   "aisles": [
+    "coffee-tea",
+    "hygiene"
+   ],
+   "brands": [
+    "Marmara Tea"
+   ],
+   "site": "https://marmara.am",
+   "contact": "https://marmara.am/contact-us/",
+   "phones": [
+    "+374 99 991533"
+   ],
+   "emails": [
+    "info@marmara.am"
+   ],
+   "retail": {
+    "public": true,
+    "shop": "https://marmara.am/shop/",
+    "note": {
+     "en": "online shop with cart",
+     "hy": "առցանց խանութ զամբյուղով"
+    }
+   },
+   "checked": "2026-12-01"
+  },
+  {
+   "name": {
+    "en": "SIL",
+    "hy": "SIL"
+   },
+   "kind": "producer",
+   "sells": {
+    "en": "Table mineral waters (SIL, Ararat) and lemonades",
+    "hy": "Սեղանի հանքային ջրեր (SIL, Ararat) և լիմոնադներ"
+   },
+   "aisles": [
+    "drinks"
+   ],
+   "brands": [
+    "SIL",
+    "Ararat"
+   ],
+   "site": "https://sil.am",
+   "contact": null,
+   "phones": [
+    "+374 10 529433"
+   ],
+   "emails": [
+    "sil@sil.am"
+   ],
+   "checked": "2026-12-01"
+  },
+  {
+   "name": {
+    "en": "Daroink",
+    "hy": "Դարոյնք"
+   },
+   "kind": "producer",
+   "sells": {
+    "en": "Biscuits, wafers, croissants, cakes, sticks, crackers, marmalade and sweets",
+    "hy": "Թխվածքաբլիթ, վաֆլի, կրուասան, կեքս, աղի ձողիկ, կրեկեր, մարմելադ և կոնֆետ"
+   },
+   "aisles": [
+    "sweets",
+    "snacks"
+   ],
+   "brands": [
+    "Daroink",
+    "Դարոյնք"
+   ],
+   "site": "http://www.daroink.am",
+   "contact": "http://www.daroink.am/contact-us",
+   "phones": [
+    "+374 55 447510"
+   ],
+   "emails": [
+    "daroink@daroink.com"
+   ],
+   "checked": "2026-12-01"
+  },
+  {
+   "name": {
+    "en": "Noyan",
+    "hy": "Noyan"
+   },
+   "kind": "producer",
+   "sells": {
+    "en": "Juices and nectars, preserves, canned vegetables, compotes, dried fruit, purees",
+    "hy": "Հյութեր և նեկտարներ, մուրաբաներ, պահածոյացված բանջարեղեն, կոմպոտներ, չրեր, խյուսներ"
+   },
+   "aisles": [
+    "drinks",
+    "produce",
+    "grocery"
+   ],
+   "brands": [
+    "Noyan"
+   ],
+   "site": "https://noyan.am",
+   "contact": "https://noyan.am/en/contact-us/",
+   "phones": [],
+   "emails": [
+    "info@noyan.am"
+   ],
+   "checked": "2026-12-01"
+  },
+  {
+   "name": {
+    "en": "Sipan",
+    "hy": "Սիփան"
+   },
+   "kind": "producer",
+   "sells": {
+    "en": "Natural juices, compotes, jams, marmalades, canned vegetables, sauces, soft drinks and waters",
+    "hy": "Բնական հյութեր, կոմպոտներ, մուրաբաներ, պահածոյացված բանջարեղեն, սոուսներ, զովացուցիչ ըմպելիքներ և ջրեր"
+   },
+   "aisles": [
+    "drinks",
+    "produce",
+    "grocery"
+   ],
+   "brands": [
+    "Sipan",
+    "Սիփան"
+   ],
+   "site": "http://www.sipan.am",
+   "contact": "http://www.sipan.am/en/contacts",
+   "phones": [
+    "+374 95 696590",
+    "+374 93 318787"
+   ],
+   "emails": [
+    "info@sipan.am"
+   ],
+   "checked": "2026-12-01"
+  },
+  {
+   "name": {
+    "en": "Ani Product",
+    "hy": "Անի"
+   },
+   "kind": "producer",
+   "sells": {
+    "en": "Dairy products",
+    "hy": "Կաթնամթերք"
+   },
+   "aisles": [
+    "dairy"
+   ],
+   "brands": [
+    "Ani",
+    "Անի"
+   ],
+   "site": "http://www.ani.am",
+   "contact": "http://www.ani.am/contact-us",
+   "phones": [
+    "+374 60 449449"
+   ],
+   "emails": [
+    "info@ani.am"
+   ],
+   "checked": "2026-12-01"
+  },
+  {
+   "name": {
+    "en": "Aragats Food",
+    "hy": "Արագած Ֆուդ"
+   },
+   "kind": "producer",
+   "sells": {
+    "en": "Canned fruit and vegetables",
+    "hy": "Պահածոյացված մրգեր և բանջարեղեն"
+   },
+   "aisles": [
+    "produce",
+    "grocery"
+   ],
+   "brands": [
+    "Aragats Food",
+    "Արագած Ֆուդ"
+   ],
+   "site": "http://www.aragatsfood.am",
+   "contact": "http://www.aragatsfood.am/am/contact-us",
+   "phones": [
+    "+374 60 659900"
+   ],
+   "emails": [
+    "info@aragatsfood.am"
+   ],
+   "checked": "2026-12-01"
+  },
+  {
+   "name": {
+    "en": "Millkat (Elnor)",
+    "hy": "Միլլկաթ (Էլնոր)"
+   },
+   "kind": "producer",
+   "sells": {
+    "en": "Butter and dairy products",
+    "hy": "Կարագ և կաթնամթերք"
+   },
+   "aisles": [
+    "dairy"
+   ],
+   "brands": [
+    "Elnor",
+    "Էլնոր",
+    "Katnarat",
+    "Կաթնառատ"
+   ],
+   "site": "http://www.elnor.am",
+   "contact": "http://www.elnor.am/contact",
+   "phones": [
+    "+374 10 209960"
+   ],
+   "emails": [
+    "info1@elnor.am"
+   ],
+   "checked": "2026-12-01"
+  },
+  {
+   "name": {
+    "en": "Lia Food",
+    "hy": "Լիա Ֆուդ"
+   },
+   "kind": "importer",
+   "sells": {
+    "en": "Imported groceries: oil, canned milk, instant noodles and other foods",
+    "hy": "Ներմուծվող սննդամթերք՝ ձեթ, խտացրած կաթ, արագ պատրաստվող արիշտա և այլն"
+   },
+   "aisles": [
+    "grocery",
+    "dairy"
+   ],
+   "brands": [
+    "Sloboda",
+    "Слобода",
+    "EFKO",
+    "ЭФКО",
+    "Doshirak"
+   ],
+   "site": "https://www.liafood.am",
+   "contact": null,
+   "phones": [
+    "+374 10 297137"
+   ],
+   "emails": [
+    "info@liafood.am"
+   ],
+   "checked": "2026-12-01"
+  },
+  {
+   "name": {
+    "en": "Original Coffee",
+    "hy": "Original coffee"
+   },
+   "kind": "importer",
+   "sells": {
+    "en": "Imported meat, poultry, fish, pulses and groceries; coffee",
+    "hy": "Ներմուծվող միս, թռչնամիս, ձկնեղեն, նպարեղեն և սուրճ"
+   },
+   "aisles": [
+    "meat",
+    "fish",
+    "grocery",
+    "coffee-tea"
+   ],
+   "brands": [
+    "Original coffee"
+   ],
+   "site": "http://www.originalcoffee.am",
+   "contact": "http://www.originalcoffee.am/Home/Contact",
+   "phones": [
+    "+374 22 230040",
+    "+374 91 403935"
+   ],
+   "emails": [
+    "info@originalcoffee.am"
+   ],
+   "retail": {
+    "public": true,
+    "note": {
+     "en": "own supermarket at the Abovyan base",
+     "hy": "սեփական սուպերմարկետ Աբովյանի բազայում"
+    }
+   },
+   "checked": "2026-12-01"
+  },
+  {
+   "name": {
+    "en": "Venda",
+    "hy": "Venda"
+   },
+   "kind": "producer",
+   "sells": {
+    "en": "Roasted coffee and tea, own brands, European coffee and tea brands",
+    "hy": "Բրված սուրճ և թեյ, սեփական բրենդներ, եվրոպական սուրճի և թեյի բրենդներ"
+   },
+   "aisles": [
+    "coffee-tea"
+   ],
+   "brands": [
+    "Montecc",
+    "Teida",
+    "ChaiKoff"
+   ],
+   "site": "https://venda.am",
+   "contact": "https://venda.am/en/contact/",
+   "phones": [],
+   "emails": [
+    "info@venda.am",
+    "export@venda.am",
+    "business@venda.am"
+   ],
+   "checked": "2026-12-01"
+  },
+  {
+   "name": {
+    "en": "SAV Holding",
+    "hy": "ՍԱՎ Հոլդինգ"
+   },
+   "kind": "importer",
+   "sells": {
+    "en": "Household goods: aluminium foil trays, disposable gloves, food wrap and juice straws; also labels and thermal paper",
+    "hy": "Տնտեսական ապրանքներ՝ ալյումինե տարաներ, մեկանգամյա ձեռնոցներ, սննդի թաղանթ և հյութի ձողիկներ, նաև պիտակներ և ջերմային թղթեր"
+   },
+   "aisles": [
+    "homeware"
+   ],
+   "site": "https://sav.am",
+   "contact": "https://sav.am/contact-us/",
+   "phones": [
+    "+374 98 770808"
+   ],
+   "emails": [
+    "info.savgroup@gmail.com",
+    "sav.group@mail.ru"
+   ],
+   "retail": {
+    "public": true,
+    "shop": "https://sav.am/product-category/sav-group/tntesakan-apranqner/",
+    "note": {
+     "en": "online shop with cart, prices in AMD; retail and wholesale",
+     "hy": "առցանց խանութ զամբյուղով, գները՝ դրամով, մանրածախ և մեծածախ"
+    }
+   },
+   "checked": "2026-12-01"
+  },
+  {
+   "name": {
+    "en": "Sevan Bread Factory",
+    "hy": "Սևանի հացի գործարան"
+   },
+   "kind": "producer",
+   "sells": {
+    "en": "Bread and lavash; branches in Sevan and Yerevan",
+    "hy": "Հաց և լավաշ, մասնաճյուղեր Սևանում և Երևանում"
+   },
+   "aisles": [
+    "bakery"
+   ],
+   "site": "https://www.sevanihac.am",
+   "contact": "https://www.sevanihac.am/contact.php",
+   "phones": [
+    "+374 261 26629"
+   ],
+   "emails": [
+    "info@sevanihac.am"
+   ],
+   "checked": "2026-12-01"
   }
  ]
 }
