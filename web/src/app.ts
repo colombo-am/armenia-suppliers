@@ -6,7 +6,7 @@ const EXAMPLES = { hy: ["սուրճ", "մակարոն", "ձեթ", "պանիր", 
 const TEXT = {
   hy: {
     home: "← Colombo նախագծեր", other: "EN", tabSuppliers: "Մատակարարներ", tabPrices: "Գներ",
-    title: "Գների որոնում",
+    title: "Գներ՝ արտադրողներից և ներմուծողներից",
     lead: "Ներմուծողների, արտադրողների և սուպերմարկետների հրապարակած գները մեկ տեղում։ Համեմատեք մեկ կգ-ի կամ լիտրի գինը։",
     search: "Որոնել ապրանք", placeholder: "Ապրանք, ապրանքանիշ կամ վաճառող…", clear: "Մաքրել",
     sortLabel: "Դասավորել", sort: { unit: "Էժան՝ մեկ կգ/լ", price: "Էժան՝ մեկ հատ", name: "Ըստ անվան" },
@@ -23,7 +23,7 @@ const TEXT = {
   },
   en: {
     home: "← Colombo projects", other: "ՀՅ", tabSuppliers: "Suppliers", tabPrices: "Prices",
-    title: "Price search",
+    title: "Prices from producers and importers",
     lead: "Prices published by Armenian importers, producers and supermarkets in one place. Compare the price per kg or litre.",
     search: "Search products", placeholder: "Product, brand or seller…", clear: "Clear",
     sortLabel: "Sort", sort: { unit: "Cheapest per kg/l", price: "Cheapest per item", name: "Name" },
