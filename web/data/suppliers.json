@@ -264,17 +264,36 @@
    },
    "kind": "producer",
    "sells": {
-    "hy": "Փաթեթավորում, տնային ապրանքներ",
-    "en": "Packaging, household goods"
+    "hy": "Փաթեթավորում, տնային ապրանքներ, Mister Jin կենցաղային քիմիա",
+    "en": "Packaging, household goods, Mister Jin household chemicals"
    },
    "aisles": [
     "homeware",
-    "household"
+    "household",
+    "hygiene"
    ],
    "site": "https://www.ecoform.am",
    "contact": "https://www.ecoform.am/hy/contact-us",
-   "phones": [],
-   "emails": []
+   "phones": [
+    "+374 41 889988",
+    "+374 99 889988"
+   ],
+   "emails": [
+    "misterjin@gmail.com",
+    "mr-jin@gmail.com"
+   ],
+   "brands": [
+    "Mister Jin"
+   ],
+   "retail": {
+    "public": true,
+    "shop": "https://www.mrjin.am/en/products",
+    "note": {
+     "en": "Mister Jin online shop with prices",
+     "hy": "Mister Jin առցանց խանութ՝ գներով"
+    }
+   },
+   "checked": "2026-12-02"
   },
   {
    "name": {
@@ -586,18 +605,45 @@
    },
    "kind": "importer",
    "sells": {
-    "hy": "Ալկոհոլային խմիչքներ",
-    "en": "Alcoholic drinks"
+    "en": "Imported food and drinks from 200+ international brands (cheese, meat, pasta, sweets, ice cream, bakery, spirits, beer, coffee and tea, juice, wine), distributed to hotels, restaurants and shops",
+    "hy": "Ներմուծված սնունդ և խմիչքներ՝ 200+ միջազգային բրենդներից (պանիր, միս, մակարոնեղեն, քաղցրավենիք, պաղպաղակ, հացաբուլկեղեն, ոգելից խմիչքներ, գարեջուր, սուրճ և թեյ, հյութ, գինի)՝ հյուրանոցներին, ռեստորաններին և խանութներին"
    },
    "aisles": [
-    "alcohol"
+    "alcohol",
+    "drinks",
+    "coffee-tea",
+    "dairy",
+    "meat",
+    "grocery",
+    "sweets",
+    "frozen",
+    "bakery"
    ],
    "site": "https://andaco.am",
    "contact": "https://andaco.am/#contact",
    "phones": [
     "+37410560046"
    ],
-   "emails": []
+   "emails": [
+    "info@andaco.am"
+   ],
+   "brands": [
+    "Barilla",
+    "Բարիլլա",
+    "Starbucks",
+    "Սթարբաքս",
+    "Martini",
+    "Մարտինի",
+    "Hendrick's",
+    "Հենդրիքս",
+    "Bahlsen",
+    "Բալսեն",
+    "St. Dalfour",
+    "Սենտ Դալֆուր",
+    "Molino Spadoni",
+    "Մոլինո Սպադոնի"
+   ],
+   "checked": "2026-12-02"
   },
   {
    "name": {
@@ -2657,6 +2703,336 @@
     "info@sevanihac.am"
    ],
    "checked": "2026-12-01"
+  },
+  {
+   "name": {
+    "en": "Nairian",
+    "hy": "Nairian"
+   },
+   "kind": "producer",
+   "sells": {
+    "en": "Natural skin care, body care, soaps, hair care and a men's line under its own Nairian brand",
+    "hy": "Բնական մաշկի և մարմնի խնամքի միջոցներ, օճառներ, մազերի խնամք և տղամարդկանց շարք Nairian սեփական ապրանքանիշով"
+   },
+   "aisles": [
+    "hygiene"
+   ],
+   "brands": [
+    "Nairian"
+   ],
+   "site": "https://www.nairian.am",
+   "contact": "https://www.nairian.am/en",
+   "phones": [
+    "+374 60 445 445",
+    "+374 41 455 445",
+    "+374 11 200 300"
+   ],
+   "emails": [
+    "info@nairian.com"
+   ],
+   "retail": {
+    "public": true,
+    "shop": "https://www.nairian.am/en/shop",
+    "note": {
+     "en": "Online shop plus own stores (Tumanyan 34, Dalma Garden Mall, Mega Mall); free delivery over 10,000 AMD",
+     "hy": "Առցանց խանութ և սեփական խանութներ (Թումանյան 34, Դալմա Գարդեն Մոլ, Մեգա Մոլ); անվճար առաքում 10000 ֏-ից"
+    }
+   },
+   "checked": "2026-12-02"
+  },
+  {
+   "name": {
+    "en": "Trigon Matrix",
+    "hy": "Trigon Matrix"
+   },
+   "kind": "producer",
+   "sells": {
+    "en": "Household cleaners, laundry care, hygiene and car-care liquids made in Armenia",
+    "hy": "Հայաստանում արտադրված կենցաղային մաքրող, լվացքի խնամքի, հիգիենայի և ավտոխնամքի հեղուկներ"
+   },
+   "aisles": [
+    "household",
+    "hygiene"
+   ],
+   "brands": [
+    "Froya",
+    "Fibra",
+    "Evia",
+    "Trigon Med",
+    "Trigon Car"
+   ],
+   "site": "https://trigonmatrix.am",
+   "contact": "https://trigonmatrix.am/contact-us",
+   "phones": [
+    "+374 11 555 505",
+    "+374 94 065 522"
+   ],
+   "emails": [
+    "matrixtrigon@gmail.com"
+   ],
+   "retail": {
+    "public": false,
+    "note": {
+     "en": "Sold through retail chains and HoReCa; no own online shop found (Wildberries page linked)",
+     "hy": "Վաճառվում է առևտրային ցանցերով և HoReCa-ով; սեփական առցանց խանութ չկա"
+    }
+   },
+   "checked": "2026-12-02"
+  },
+  {
+   "name": {
+    "en": "Unichem",
+    "hy": "Յունիքիմ"
+   },
+   "kind": "importer",
+   "sells": {
+    "en": "Chemical raw materials, paints, household washing, cleaning and disinfecting products, car-care products",
+    "hy": "Քիմիական հումք, ներկեր, կենցաղային լվացող, մաքրող և ախտահանող միջոցներ, ավտոքիմիա"
+   },
+   "aisles": [
+    "household"
+   ],
+   "brands": [
+    "Unix",
+    "Domestos"
+   ],
+   "site": "https://unichem.am",
+   "contact": "https://unichem.am/%d5%b0%d5%a5%d5%bf%d5%a1%d5%a4%d5%a1%d6%80%d5%b1-%d5%af%d5%a1%d5%ba/",
+   "phones": [
+    "+374 43 497 799",
+    "+374 11 487 799",
+    "+374 99 257 799",
+    "+374 99 787 799"
+   ],
+   "emails": [
+    "info@unichem.am",
+    "info@unichemllc.com"
+   ],
+   "retail": {
+    "public": true,
+    "shop": "https://unichem.am/online-order/",
+    "note": {
+     "en": "Online order page and cart, but prices are on request; has a shop line and a wholesale line; Artashat Highway 11, Yerevan",
+     "hy": "Առցանց պատվեր և զամբյուղ, գները՝ հարցմամբ; կա խանութ և մեծածախ բաժին; Արտաշատի խճուղի 11, Երևան"
+    }
+   },
+   "checked": "2026-12-02"
+  },
+  {
+   "name": {
+    "en": "Armlab",
+    "hy": "Armlab"
+   },
+   "kind": "producer",
+   "sells": {
+    "en": "Own-formulation household chemicals, personal care, polymer chemicals and pharmaceutical ingredients",
+    "hy": "Սեփական բաղադրատոմսերով կենցաղային քիմիա, անձնական խնամքի միջոցներ, պոլիմերային քիմիա և դեղագործական բաղադրիչներ"
+   },
+   "aisles": [
+    "household",
+    "hygiene"
+   ],
+   "site": "https://arm-lab.info",
+   "contact": "https://arm-lab.info/en/about/",
+   "phones": [
+    "+374 55 887 388"
+   ],
+   "emails": [
+    "armlab.llc@gmail.com"
+   ],
+   "checked": "2026-12-02"
+  },
+  {
+   "name": {
+    "en": "Vino&Vino",
+    "hy": "Վինո Վինո"
+   },
+   "kind": "importer",
+   "sells": {
+    "en": "Importer of about 500 wine and spirits brands; official representative of Ararat brandy and the Pernod Ricard portfolio; online shop with prices, own shops in Yerevan and Gyumri",
+    "hy": "Շուրջ 500 գինու և ալկոհոլային խմիչքի բրենդի ներմուծող; «Արարատ» կոնյակի և Պեռնո Ռիկարի պորտֆելի պաշտոնական ներկայացուցիչ; առցանց խանութ գներով, սեփական խանութներ Երևանում և Գյումրիում"
+   },
+   "aisles": [
+    "alcohol",
+    "drinks",
+    "grocery"
+   ],
+   "brands": [
+    "Ararat",
+    "Արարատ",
+    "Pernod Ricard",
+    "Penfolds",
+    "Absolut",
+    "Chartron et Trebuchet",
+    "Victor Berard",
+    "Italo Cescon",
+    "Val d'Oca",
+    "Hans Baer"
+   ],
+   "site": "https://vinovino.am",
+   "contact": "https://vinovino.am/en/contact-us",
+   "phones": [
+    "+374 10 500028",
+    "+374 44 507000",
+    "+374 10 229650"
+   ],
+   "emails": [
+    "e-shop@vinovino.am"
+   ],
+   "retail": {
+    "public": true,
+    "shop": "https://vinovino.am/en/catalog/alcohol",
+    "note": {
+     "en": "Online shop with prices; free delivery in Yerevan, no minimum order; individuals order online, companies call +374 41 500028; shops in Yerevan and Gyumri",
+     "hy": "Առցանց խանութ գներով; անվճար առաքում Երևանում, նվազագույն պատվեր չկա; ֆիզիկական անձինք պատվիրում են կայքից, ընկերությունները՝ զանգով +374 41 500028; խանութներ Երևանում և Գյումրիում"
+    }
+   },
+   "checked": "2026-12-02"
+  },
+  {
+   "name": {
+    "en": "Nero Bean",
+    "hy": "Նեռո Բին"
+   },
+   "kind": "producer",
+   "sells": {
+    "en": "Coffee roastery in Yerevan (first in Armenia per its site); roasted coffee in several blends and single origins, sold in its espresso bars and in online shops Yeraz and Black Label",
+    "hy": "Սուրճի բովարան Երևանում; բովված սուրճ տարբեր խառնուրդներով և մեկ ծագման սորտերով, վաճառվում է սեփական էսպրեսո բարերում և Yeraz ու Black Label առցանց խանութներում"
+   },
+   "aisles": [
+    "coffee-tea"
+   ],
+   "brands": [
+    "Nero Bean",
+    "Նեռո Բին",
+    "Yeraz",
+    "Black Label"
+   ],
+   "site": "https://nerobean.am",
+   "contact": "https://nerobean.am/contact-us/",
+   "phones": [
+    "+374 55 955597",
+    "+374 43 024024"
+   ],
+   "emails": [
+    "info@nerobean.am"
+   ],
+   "retail": {
+    "public": true,
+    "shop": "https://yeraz.nerobean.am/shop",
+    "note": {
+     "en": "Online shop Yeraz with prices and cart (250 g and 1 kg bags, choice of grind); two shops in Yerevan (Adonts 6/1, Vazgen Sargsyan 10)",
+     "hy": "Yeraz առցանց խանութ գներով և զամբյուղով (250 գ և 1 կգ փաթեթներ, աղացման ընտրություն); երկու խանութ Երևանում (Ադոնցի 6/1, Վազգեն Սարգսյանի 10)"
+    }
+   },
+   "checked": "2026-12-02"
+  },
+  {
+   "name": {
+    "en": "Gradient Roastery",
+    "hy": "Gradient Roastery"
+   },
+   "kind": "producer",
+   "sells": {
+    "en": "Small-batch specialty coffee roasted in Yerevan; single-origin beans in 200 g and 1 kg bags, drip bags, subscription; wholesale on request",
+    "hy": "Երևանում փոքր խմբաքանակով բովված սպեշիալթի սուրճ; մեկ ծագման հատիկներ 200 գ և 1 կգ փաթեթներով, drip փաթեթներ, բաժանորդագրություն; մեծածախ՝ հարցման դեպքում"
+   },
+   "aisles": [
+    "coffee-tea"
+   ],
+   "brands": [
+    "Gradient",
+    "Gradient Roastery"
+   ],
+   "site": "https://gradientroastery.am",
+   "contact": "https://gradientroastery.am/contact",
+   "phones": [],
+   "emails": [
+    "info@gradientroastery.am"
+   ],
+   "retail": {
+    "public": true,
+    "shop": "https://gradientroastery.am/shop",
+    "note": {
+     "en": "Online shop with prices; delivery in Yerevan within 2 hours, 500-900 AMD; wholesale page on the site",
+     "hy": "Առցանց խանութ գներով; առաքում Երևանում 2 ժամվա ընթացքում, 500-900 ֏; կայքում կա մեծածախի էջ"
+    }
+   },
+   "checked": "2026-12-02"
+  },
+  {
+   "name": {
+    "en": "Baby-Sim",
+    "hy": "Բեյբի-Սիմ"
+   },
+   "kind": "importer",
+   "sells": {
+    "en": "Imports baby formula and baby food (Similac, Bebi) and supplies pharmacy chains",
+    "hy": "Ներմուծում է մանկական խառնուրդներ և մանկական սնունդ (Similac, Bebi) և մատակարարում դեղատների ցանցերին"
+   },
+   "aisles": [
+    "baby"
+   ],
+   "brands": [
+    "Similac",
+    "Bebi"
+   ],
+   "site": "http://www.babysim.am",
+   "contact": "http://www.babysim.am/about.php",
+   "phones": [
+    "+374 10 491705",
+    "+374 10 491706",
+    "+374 99 491705"
+   ],
+   "emails": [
+    "info@babysim.am"
+   ],
+   "retail": {
+    "public": false,
+    "note": {
+     "en": "No online shop or prices; goods reach households through pharmacy chains and the partner baby store KONSO (G. Nzhdeh 4/44, Yerevan, +374 10 460490)",
+     "hy": "Առցանց խանութ և գներ չկան. ապրանքը հասնում է տնային տնտեսություններին դեղատների ցանցերով և գործընկեր KONSO մանկական խանութով (Գ. Նժդեհի 4/44, Երևան, +374 10 460490)"
+    }
+   },
+   "checked": "2026-12-02"
+  },
+  {
+   "name": {
+    "en": "NG Pharm",
+    "hy": "NG Pharm"
+   },
+   "kind": "importer",
+   "sells": {
+    "en": "Pharmacy chain: baby care, diapers and baby food, hygiene, vitamins",
+    "hy": "Դեղատների ցանց՝ մանկական խնամք, տակդիրներ և մանկական սնունդ, հիգիենա, վիտամիններ"
+   },
+   "aisles": [
+    "baby",
+    "hygiene"
+   ],
+   "brands": [
+    "Pampers",
+    "Պամպերս",
+    "NUK",
+    "Lansinoh"
+   ],
+   "site": "https://ngpharm.am",
+   "contact": "https://ngpharm.am/contact-us/",
+   "phones": [
+    "+374 33 114114"
+   ],
+   "emails": [
+    "info@ngpharm.am"
+   ],
+   "retail": {
+    "public": true,
+    "shop": "https://ngpharm.am/cart/",
+    "note": {
+     "en": "Online pharmacy with prices and home delivery; a pharmacy retailer, its site does not say it imports",
+     "hy": "Առցանց դեղատուն՝ գներով և առաքումով տուն. դեղատնային մանրածախ, կայքում ներմուծման մասին նշված չէ"
+    }
+   },
+   "checked": "2026-12-02"
   }
  ]
 }
