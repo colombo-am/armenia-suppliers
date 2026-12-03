@@ -3,7 +3,7 @@ name: pages
 on:
   push:
     branches: [develop]
-    paths: ["web/**", "package.json", "package-lock.json", ".github/workflows/pages.yml"]
+    paths: ["web/**", "scraper/seo.ts", "package.json", "package-lock.json", ".github/workflows/pages.yml"]
   workflow_dispatch:
 
 permissions:
@@ -33,8 +33,14 @@ jobs:
       - run: npm run build
       - name: Site files only
         run: mkdir site && cp -r web/index.html web/suppliers.html web/styles.css web/js web/data site/
+      - name: Search and LLM files
+        run: node scraper/seo.ts site site
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site
       - id: deploy
         uses: actions/deploy-pages@v4
+      # Lets Bing, Yandex and the other IndexNow engines recrawl at once; the sitemap still covers a failure.
+      - name: Notify IndexNow
+        continue-on-error: true
+        run: node scraper/seo.ts indexnow site
